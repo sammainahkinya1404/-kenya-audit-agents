@@ -10,7 +10,7 @@
 
 ## Week 2: the target schema and a gold test set
 - [x] Draft the category list from the titles: 15 categories + other, in [docs/categories.md](docs/categories.md), with rules for hard cases. Keyword baseline (`python -m audit.categories`): 5% left as other, about 85% right on a hand-read sample of 40.
-- [ ] Labelling pilot: label 50 findings from the full text with the guide; settle the open questions (climate change, legal liabilities, municipalities); freeze the categories as v1.0 before labelling the test set.
+- [ ] Labelling pilot (sheet ready: `data/labels/pilot.csv`, 50 findings from 34 counties; how-to in docs/categories.md): label 50 findings from the full text with the guide; settle the open questions (climate change, legal liabilities, municipalities); freeze the categories as v1.0 before labelling the test set.
 - [ ] Fields per finding: category, amount in question (not just any amount mentioned), law or regulation cited, department, and whether it repeats from a prior year.
 - [ ] Hand-label about 300 findings across at least 15 counties as the test set. Write the labelling rules down before starting, then label a second time a week later to measure your own consistency.
 

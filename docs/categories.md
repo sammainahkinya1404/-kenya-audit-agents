@@ -43,6 +43,26 @@ title. Many titles ("Department of Health", "Level 4 Hospitals", "Signing of Con
    be confirmed" usually means financial reporting; "Management was in breach of the law" means a compliance
    finding; "value for money ... could not be confirmed" usually means projects.
 
+## The other fields
+
+| Column | What to write |
+|---|---|
+| `primary`, `secondary` | Category keys from the table above, exactly as written. `secondary` is optional. |
+| `amount_in_question` | The single amount in Kshs that the finding questions, as a plain number (`19566952`, no commas or "Kshs"). Not the context amounts: in "use of goods and services of Kshs.3,575,821,135 includes Kshs.19,566,952 not supported", it is 19566952. If several amounts are questioned separately, write their total and say so in `notes`. If the finding questions no amount (a missing policy), write `none`. |
+| `law_cited` | The law or regulation the report says was broken, as cited: `PFM (County Governments) Regulations, 2015, Regulation 25(1)(b)`. Several: separate with `;`. None cited: leave empty. |
+| `department` | The county department responsible, if the text names one (`Health`, `Roads`, `Water`). Otherwise empty. |
+| `repeat_finding` | `yes` if the text says this was raised in a previous year, `no` if it reads as new, `unclear` otherwise. Judge from this finding's text only. |
+| `notes` | Anything that made the label hard. Every `other` needs a note. |
+
+## How to run the pilot
+
+1. Open `data/labels/pilot.csv` in Excel or Google Sheets. Keep the PDF open at the pages listed when a
+   finding refers to a table.
+2. Label all 50 without looking at the keyword baseline's answers.
+3. Time yourself. The minutes per finding tells us whether 300 is realistic.
+4. Run `python -m audit.label check pilot` to catch typos.
+5. Note every finding where the guide didn't decide it for you. Those notes become v1.0 of the guide.
+
 ## Open questions for the labelling pilot
 
 - Several leftovers are about **climate change** regulations, funds and reports (6+ findings, many counties).
