@@ -1,0 +1,143 @@
+"""Split an Auditor-General county volume into one record per audit finding.
+
+  python -m audit.parse data/raw/county-executives-2023-24.pdf
+
+This is the structural layer, not the research: it uses the reports' own numbering ("637.", "639.1") and section
+headings, so it needs no model. Every record keeps its page numbers, so any later claim can be traced back to
+the report. Output: data/findings/<pdf name>.jsonl
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FINDINGS = ROOT / "data" / "findings"
+
+ENTITY = re.compile(r"^COUNTY (EXECUTIVE|ASSEMBLY) OF (.+?)\s*[-–]?\s*NO\.?\s*(\d+)\s*$", re.I)
+PARTS = [  # (pattern, part); first match wins
+    (re.compile(r"^REPORT ON (THE )?FINANCIAL STATEMENTS?$", re.I), "financial_statements"),
+    (re.compile(r"^REPORT ON LAWFULNESS", re.I), "lawfulness"),
+    (re.compile(r"^REPORT ON (THE )?EFFECTIVENESS OF INTERNAL CONTROLS", re.I), "internal_controls"),
+]
+SUBSECTION = re.compile(r"^(Basis for (Qualified |Adverse |Disclaimer of )?(Opinion|Conclusion)|Emphasis of Matters?|Other Matters?|Key Audit Matters?)$", re.I)
+HEADING = re.compile(r"^(\d{1,4})\.(\d{1,2})?\.?\s+([A-Z(].*)$")
+AMOUNT = re.compile(r"Kshs?\.?\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)", re.I)
+BARE_NUMBER = re.compile(r"^\d{1,4}\.(\d{1,2})?\.?$")
+DANGLING = re.compile(r"(\b(and|of|for|the|in|on|to|at|by|with|from)|[-–,&])$", re.I)
+
+
+def clean(line):
+    return " ".join(line.split())
+
+
+def parse_pages(pages, source=""):
+    """pages: list of page texts. Returns a list of finding dicts."""
+    findings, cur = [], None
+    entity = part = subsection = None
+    last_top = None
+
+    def close():
+        nonlocal cur
+        if cur:
+            cur["text"] = " ".join(cur.pop("lines")).strip()
+            cur["amounts_kshs"] = [float(a.replace(",", "")) for a in AMOUNT.findall(cur["title"] + " " + cur["text"])]
+            findings.append(cur)
+        cur = None
+
+    for pno, page in enumerate(pages, 1):
+        lines = [clean(l) for l in page.splitlines()]
+        lines = [l for l in lines if l]
+        # page numbers sit alone on the first or last line
+        if lines and lines[-1].isdigit():
+            lines.pop()
+        if lines and lines[0].isdigit():
+            lines.pop(0)
+        # some headings put the number alone on a line ("23.") and the title on the next
+        joined = []
+        for l in lines:
+            if joined and BARE_NUMBER.match(joined[-1]):
+                joined[-1] += " " + l
+            else:
+                joined.append(l)
+        lines = joined
+        i = 0
+        while i < len(lines):
+            line = lines[i]
+            m = ENTITY.match(line)
+            if m:
+                close()
+                entity = {"type": m.group(1).lower(), "name": _name(m.group(2)), "number": int(m.group(3))}
+                part = subsection = last_top = None
+                i += 1
+                continue
+            hit = next((p for rx, p in PARTS if rx.match(line)), None)
+            if hit:
+                close()
+                part, subsection = hit, None
+                i += 1
+                continue
+            if SUBSECTION.match(line):
+                close()
+                subsection = line
+                i += 1
+                continue
+            m = HEADING.match(line)
+            if m and entity and _plausible(m, last_top):
+                top, sub, title = int(m.group(1)), m.group(2), m.group(3)
+                # a heading that ends mid-phrase continues on the next line
+                while DANGLING.search(title) and i + 1 < len(lines) and not HEADING.match(lines[i + 1]):
+                    i += 1
+                    title += " " + lines[i]
+                close()
+                if not sub:
+                    last_top = top
+                cur = {"source": source, "entity": entity["name"], "entity_type": entity["type"],
+                       "county_no": entity["number"], "part": part, "subsection": subsection,
+                       "para": f"{top}.{sub}" if sub else str(top), "parent": str(top) if sub else None,
+                       "title": title.strip(), "pages": [pno], "lines": []}
+                i += 1
+                continue
+            if cur:
+                cur["lines"].append(line)
+                if cur["pages"][-1] != pno:
+                    cur["pages"].append(pno)
+            i += 1
+    close()
+    return findings
+
+
+def _name(s):
+    """MURANG'A -> Murang'a, NAIROBI CITY -> Nairobi City, TAITA/TAVETA -> Taita/Taveta"""
+    return re.sub(r"[A-Za-z]+('[A-Za-z]+)?", lambda w: w.group(0).capitalize(), s.strip())
+
+
+def _plausible(m, last_top):
+    """Paragraph numbers rise through a volume; this rejects numbered list items and stray numbers in tables."""
+    top, sub = int(m.group(1)), m.group(2)
+    if sub:
+        return top == last_top
+    return last_top is None or last_top < top <= last_top + 10
+
+
+def main(argv=None):
+    import pymupdf
+    argv = argv or sys.argv[1:]
+    if not argv:
+        raise SystemExit(__doc__)
+    pdf = Path(argv[0])
+    doc = pymupdf.open(pdf)
+    findings = parse_pages([p.get_text() for p in doc], source=pdf.name)
+    FINDINGS.mkdir(parents=True, exist_ok=True)
+    out = FINDINGS / f"{pdf.stem}.jsonl"
+    with open(out, "w", encoding="utf-8") as f:
+        for r in findings:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    entities = {(r["entity_type"], r["entity"]) for r in findings}
+    print(f"{pdf.name}: {doc.page_count} pages, {len(entities)} entities, {len(findings)} findings -> {out}")
+    for p in ("financial_statements", "lawfulness", "internal_controls", None):
+        print(f"  {p or 'no part (check)'}: {sum(r['part'] == p for r in findings)}")
+
+
+if __name__ == "__main__":
+    main()

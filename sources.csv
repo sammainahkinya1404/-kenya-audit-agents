@@ -1,0 +1,4 @@
+file,year,volume,url,note
+county-executives-2023-24.pdf,2023/24,County Executives Vol 1,https://www.muranga.go.ke/documents/63d79a49c49c9c5b97c450c0834a291f.pdf,mirror on the Murang'a county site; 555 pages; all 47 counties
+county-executives-2022-23.pdf,2022/23,County Executives Vol 1,https://www.oagkenya.go.ke/wp-content/uploads/2024/04/GREEN-BOOK-COUNTY-EXECUTIVES-VOL-1-2022-2023-1.pdf,oagkenya.go.ke blocks scripts: download in a browser and save under data/raw with this file name
+county-assemblies-2022-23.pdf,2022/23,County Assemblies Vol 2,https://www.oagkenya.go.ke/wp-content/uploads/2024/04/GREEN-BOOK-COUNTY-ASSEMBLIES-VOL.-2-2022-2023.pdf,oagkenya.go.ke blocks scripts: download in a browser

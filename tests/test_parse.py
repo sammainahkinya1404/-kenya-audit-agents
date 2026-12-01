@@ -1,0 +1,54 @@
+import unittest
+
+from audit.parse import parse_pages
+
+PAGE1 = """
+COUNTY EXECUTIVE OF MURANG'A - NO.21
+REPORT ON THE FINANCIAL STATEMENTS
+Basis for Qualified Opinion
+637. Undisclosed Decrease in Retention Money
+The statement of cash flows reflects Nil balance. Note 18 reflects a decrease of
+Kshs.104,985,718 not disclosed.
+638.
+Irregularities in the Use of Goods and
+Services
+638.1 Unsupported Training Expenses
+An amount of Kshs.93,316,938 was not supported.
+1. this numbered list item is not a heading
+326
+"""
+PAGE2 = """
+327
+continued text on the next page.
+REPORT ON LAWFULNESS AND EFFECTIVENESS IN THE USE OF PUBLIC
+Basis for Conclusion
+639. Delay in Implementation of Projects
+2020. The year in a sentence must not become a heading
+"""
+
+
+class ParseTest(unittest.TestCase):
+    def setUp(self):
+        self.f = parse_pages([PAGE1, PAGE2], source="t.pdf")
+
+    def test_paragraphs_and_titles(self):
+        self.assertEqual([r["para"] for r in self.f], ["637", "638", "638.1", "639"])
+        self.assertEqual(self.f[1]["title"], "Irregularities in the Use of Goods and Services")
+        self.assertEqual(self.f[2]["parent"], "638")
+
+    def test_entity_and_sections(self):
+        r = self.f[0]
+        self.assertEqual((r["entity"], r["entity_type"], r["county_no"]), ("Murang'a", "executive", 21))
+        self.assertEqual((r["part"], r["subsection"]), ("financial_statements", "Basis for Qualified Opinion"))
+        self.assertEqual(self.f[3]["part"], "lawfulness")
+
+    def test_amounts_pages_and_noise(self):
+        self.assertEqual(self.f[0]["amounts_kshs"], [104985718.0])
+        self.assertEqual(self.f[2]["pages"], [1, 2])
+        self.assertIn("list item", self.f[2]["text"])
+        self.assertNotIn("326", self.f[2]["text"])
+        self.assertIn("2020. The year", self.f[3]["text"])
+
+
+if __name__ == "__main__":
+    unittest.main()

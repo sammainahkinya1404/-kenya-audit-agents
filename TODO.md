@@ -1,0 +1,24 @@
+# To do
+
+## Week 1: data and the structural layer
+- [x] Parser for the County Executives volume: 47 counties, 1,685 findings, no gaps in the paragraph numbering (2023/24)
+- [x] Tests for the parser
+- [ ] Download the earlier volumes by hand (2022/23, 2021/22, 2020/21 County Executives; at least one County Assemblies volume) and parse them. Fix whatever breaks in the older layouts.
+- [ ] Spot-check 30 random findings against the PDF: title, county, section, pages. Record the error rate.
+- [ ] Read FinAuditing, AuditFraudBench and AuditWen in full. Search again for public-sector audit + LLM work, especially in Africa (Nigeria, South Africa and Ghana publish similar reports).
+
+## Week 2: the target schema and a gold test set
+- [ ] Define the category list from the reports themselves (e.g. unsupported expenditure, pending bills, stalled projects, procurement, payroll, unremitted deductions, revenue, assets without ownership documents). Draft it from the 1,685 titles, then check it on a sample.
+- [ ] Fields per finding: category, amount in question (not just any amount mentioned), law or regulation cited, department, and whether it repeats from a prior year.
+- [ ] Hand-label about 300 findings across at least 15 counties as the test set. Write the labelling rules down before starting, then label a second time a week later to measure your own consistency.
+
+## Week 3: models and agents
+- [ ] Baselines on the test set: regex + rules, a small local model in one pass (Qwen3 1.7B/4B, Gemma, Phi, quantised on CPU), and a large model as the upper bound.
+- [ ] Agent version: the model can open pages, use a calculator and must cite a span for every number; outputs failing the schema are retried.
+- [ ] Measure field accuracy, invented numbers, time per finding and peak RAM on the laptop.
+
+## Week 4: across years, and writing up
+- [ ] Link findings across years for the same county; evaluate against the "Unresolved Prior Year Matters" paragraphs.
+- [ ] Error analysis: where small models fail (tables, long findings, several amounts).
+- [ ] Release the code, the parsed findings and the labelled test set; write the paper.
+- [ ] LinkedIn post: one striking, carefully worded finding from the data (quoted and cited), plus what small local models can and can't do with it.
