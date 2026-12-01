@@ -46,21 +46,23 @@ def parse_pages(pages, source=""):
         cur = None
 
     for pno, page in enumerate(pages, 1):
-        lines = [clean(l) for l in page.splitlines()]
-        lines = [l for l in lines if l]
+        # a page is plain text, or a list of (line, is_bold) from the PDF; bold tells headings from body text
+        pairs = [(l, None) for l in page.splitlines()] if isinstance(page, str) else page
+        pairs = [(clean(l), b) for l, b in pairs if clean(l)]
         # page numbers sit alone on the first or last line
-        if lines and lines[-1].isdigit():
-            lines.pop()
-        if lines and lines[0].isdigit():
-            lines.pop(0)
+        if pairs and pairs[-1][0].isdigit():
+            pairs.pop()
+        if pairs and pairs[0][0].isdigit():
+            pairs.pop(0)
         # some headings put the number alone on a line ("23.") and the title on the next
         joined = []
-        for l in lines:
-            if joined and BARE_NUMBER.match(joined[-1]):
-                joined[-1] += " " + l
+        for l, b in pairs:
+            if joined and BARE_NUMBER.match(joined[-1][0]):
+                joined[-1] = (joined[-1][0] + " " + l, b)
             else:
-                joined.append(l)
-        lines = joined
+                joined.append((l, b))
+        lines = [l for l, _ in joined]
+        bold = [b for _, b in joined]
         i = 0
         while i < len(lines):
             line = lines[i]
@@ -85,8 +87,10 @@ def parse_pages(pages, source=""):
             m = HEADING.match(line)
             if m and entity and _plausible(m, last_top):
                 top, sub, title = int(m.group(1)), m.group(2), m.group(3)
-                # a heading that ends mid-phrase continues on the next line
-                while DANGLING.search(title) and i + 1 < len(lines) and not HEADING.match(lines[i + 1]):
+                # a long heading wraps onto the next line: with the PDF's bold flags, the next line belongs to the
+                # title if it is bold too; with plain text, if the title ends mid-phrase ("... and")
+                while i + 1 < len(lines) and not _starts_something(lines[i + 1]) and (
+                        bold[i + 1] if bold[i + 1] is not None else DANGLING.search(title)):
                     i += 1
                     title += " " + lines[i]
                 close()
@@ -105,6 +109,28 @@ def parse_pages(pages, source=""):
             i += 1
     close()
     return findings
+
+
+def _starts_something(line):
+    """True when a line can't be the rest of a title: another heading, or a bold table header ("Item", "(Kshs)")."""
+    if line in ("Item", "No.", "S/No.") or "Kshs" in line:
+        return True
+    return bool(HEADING.match(line) or ENTITY.match(line) or SUBSECTION.match(line) or any(rx.match(line) for rx, _ in PARTS))
+
+
+def pdf_pages(doc):
+    """Each page as a list of (line text, is_bold). A line counts as bold when all its visible text is bold."""
+    pages = []
+    for page in doc:
+        lines = []
+        for block in page.get_text("dict")["blocks"]:
+            for line in block.get("lines", []):
+                spans = [sp for sp in line["spans"] if sp["text"].strip()]
+                if spans:
+                    text = "".join(sp["text"] for sp in line["spans"])
+                    lines.append((text, all(sp["flags"] & 16 or "Bold" in sp["font"] for sp in spans)))
+        pages.append(lines)
+    return pages
 
 
 def _name(s):
@@ -127,7 +153,7 @@ def main(argv=None):
         raise SystemExit(__doc__)
     pdf = Path(argv[0])
     doc = pymupdf.open(pdf)
-    findings = parse_pages([p.get_text() for p in doc], source=pdf.name)
+    findings = parse_pages(pdf_pages(doc), source=pdf.name)
     FINDINGS.mkdir(parents=True, exist_ok=True)
     out = FINDINGS / f"{pdf.stem}.jsonl"
     with open(out, "w", encoding="utf-8") as f:

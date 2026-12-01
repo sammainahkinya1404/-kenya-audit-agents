@@ -1,0 +1,31 @@
+﻿idx,entity,para,part,pages,title,heading,amounts,end,n_amounts,verdict,notes
+4,True,5,financial_statements,16,Unsupported Domestic Travel and Subsistence,True,True,True,6,correct,
+58,True,43,lawfulness,34,Irregular Procurement of Internet Services,True,True,True,3,correct,
+129,True,90,financial_statements,55,Unresolved Prior Year Matters,True,True,True,0,correct,
+192,True,123.7,lawfulness,74,Retention of Employees in Service Beyond Mandatory Retirement Age,True,True,True,0,correct,
+241,True,144,lawfulness,85,Irregular Operation of Standing Imprest Account,True,True,True,1,correct,
+275,True,169,lawfulness,94,Failure to Operationalize Climate Change Fund,True,True,True,3,correct,
+429,True,276,lawfulness,145-146,Non-Compliance with the One-Third Rule of Basic Salary Rule,True,True,True,0,correct,
+468,True,303,lawfulness,157,Non-Functional Solar and Battery Backup Projects,True,True,True,6,correct,
+522,True,341,lawfulness,174,Projects Implementation,True,True,True,0,correct,content is in sub-paragraphs
+545,True,356,financial_statements,182,Delayed Exchequer Disbursements,True,True,True,2,correct,
+777,True,491.4,lawfulness,256,Irregular Recruitment of New Staff,True,True,True,0,correct,
+798,True,507,internal_controls,262,Inefficiencies in the New County Revenue Software Collection System,True,True,True,1,correct,
+886,True,567,internal_controls,295,Weaknesses in the Audit Committee,True,True,True,0,correct,"intro sentence only; content is in 567.1, 567.2"
+912,True,580.9,lawfulness,303-304,Un-authorized Payment of Hardship Allowance,True,True,True,3,correct,
+920,True,581.2,lawfulness,306,Failure to Remit National Industrial Training Authority (NITA) Training Levy,True,True,True,2,correct after fix,"title was cut before ""Levy""; fixed by reading bold text"
+967,True,609,lawfulness,323,Delayed Implementation of Infrastructure Projects,True,True,True,4,correct,
+999,True,634.2,internal_controls,332,Action on Internal and External Audit Reports by the Audit Committee,True,True,True,0,correct,
+1014,True,640.3,financial_statements,335,Misclassification Purchase of Office Furniture and General Equipment Expenses,True,True,True,3,correct after fix,"title was cut before ""Expenses""; fixed"
+1165,True,764,lawfulness,385,Irregularities in the Supply and Delivery of Heavy Road Maintenance Machinery,True,True,True,0,correct after fix,"title was cut before ""Machinery""; fixed. Content is in 764.1, 764.2"
+1244,True,815,financial_statements,410,Unaccounted for Other Grants and Transfers,True,True,True,2,correct,
+1334,True,873,financial_statements,437,Pending Bills,True,True,True,4,correct,
+1425,True,933,lawfulness,468,Incomplete Construction of Buildings,True,True,True,1,correct,intro sentence only; details follow in a list or sub-paragraphs
+1477,True,964,internal_controls,483,Lack of Segregation of Duties in the Processing of Payments of Salary Arrears,True,True,True,1,correct after fix,"title was cut before ""Arrears""; fixed"
+1558,True,1001,lawfulness,509,Delayed Completion of Projects,True,True,True,0,correct,content is in sub-paragraphs
+1561,True,1001.3,lawfulness,509-510,Delayed Completion of Twin Staff House at Motagara Health Centre,True,True,True,2,correct,
+1564,True,1001.6,lawfulness,510,Delayed Completion of Twin Staff House at Emenyenche Health Centre,True,True,True,2,correct,
+1571,True,1002,lawfulness,513,Grounded Motor Vehicles and Machinery,True,True,True,0,correct,
+1615,True,1017.2,lawfulness,526,Grounded Vehicles,True,True,True,0,correct,
+1642,True,1031,lawfulness,536,Payment for Construction of ECDE Centre at Ngunyumu Primary School,True,True,True,2,correct,
+1643,True,1032,lawfulness,536-537,Irregular Procurement of Events Management Services,True,True,True,4,correct,

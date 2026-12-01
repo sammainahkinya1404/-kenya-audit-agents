@@ -4,7 +4,8 @@
 - [x] Parser for the County Executives volume: 47 counties, 1,685 findings, no gaps in the paragraph numbering (2023/24)
 - [x] Tests for the parser
 - [ ] Download the earlier volumes by hand (2022/23, 2021/22, 2020/21 County Executives; at least one County Assemblies volume) and parse them. Fix whatever breaks in the older layouts.
-- [ ] Spot-check 30 random findings against the PDF: title, county, section, pages. Record the error rate.
+- [x] Spot-check 30 random findings against the PDF (`python -m audit.spotcheck`, seed 1; results in `data/spotcheck-county-executives-2023-24-seed1.csv`). Counties, sections, pages and amounts were right in 30/30. Titles were cut short in 4/30 when they wrapped onto a second line; fixed by reading bold text from the PDF, and a guard stops bold table headers joining a title. Now 30/30.
+- [x] Fresh sample after the fix (seed 2, not used for fixing): 30/30 correct on title, county, section, pages and amounts. 0 errors in 30. With a sample this size the true error rate could still be up to about 10% (rule of three), so check again when labelling the gold set.
 - [ ] Read FinAuditing, AuditFraudBench and AuditWen in full. Search again for public-sector audit + LLM work, especially in Africa (Nigeria, South Africa and Ghana publish similar reports).
 
 ## Week 2: the target schema and a gold test set

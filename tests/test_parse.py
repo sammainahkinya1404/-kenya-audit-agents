@@ -50,5 +50,22 @@ class ParseTest(unittest.TestCase):
         self.assertIn("2020. The year", self.f[3]["text"])
 
 
+class BoldTitleTest(unittest.TestCase):
+    """With the PDF's bold flags, a wrapped title is joined even when it doesn't end mid-phrase,
+    and a bold table header right after it is not."""
+
+    def test_wrapped_title_and_table_header(self):
+        page = [("COUNTY EXECUTIVE OF NANDI - NO.29", True), ("REPORT ON LAWFULNESS AND EFFECTIVENESS IN USE OF PUBLIC", True),
+                ("581. Failure to Remit National Industrial Training Authority (NITA) Training", True), ("Levy", True),
+                ("Included in the expenditure is Kshs.12,146,367.", False),
+                ("582. Variances between the Statement of Cashflows and IFMIS Reports", True), ("Item", True),
+                ("Cash (Kshs)", True), ("1,000", False)]
+        f = parse_pages([page])
+        self.assertEqual(f[0]["title"], "Failure to Remit National Industrial Training Authority (NITA) Training Levy")
+        self.assertTrue(f[0]["text"].startswith("Included"))
+        self.assertEqual(f[1]["title"], "Variances between the Statement of Cashflows and IFMIS Reports")
+        self.assertTrue(f[1]["text"].startswith("Item"))
+
+
 if __name__ == "__main__":
     unittest.main()
