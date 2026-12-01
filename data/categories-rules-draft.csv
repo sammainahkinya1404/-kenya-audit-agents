@@ -1,0 +1,1559 @@
+﻿entity,para,part,category_rules,title
+Mombasa,1,financial_statements,financial_reporting,Inaccuracies in the Financial Statements
+Mombasa,2,financial_statements,financial_reporting,Unexplained Voided Transactions
+Mombasa,3,financial_statements,financial_reporting,Unexplained Variances in Cash and Cash Equivalents
+Mombasa,4,financial_statements,financial_reporting,Long Outstanding Bank Reconciliation Transactions
+Mombasa,5,financial_statements,unsupported_expenditure,Unsupported Domestic Travel and Subsistence
+Mombasa,6,financial_statements,budget_execution,Budgetary Control and Performance
+Mombasa,7,financial_statements,pending_bills,Pending Bills
+Mombasa,8,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Mombasa,9.1,lawfulness,staffing_compliance,Retention of Employees in Service above the Mandatory Retirement Age
+Mombasa,9.2,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bill
+Mombasa,9.3,lawfulness,staffing_compliance,Irregular Promotion
+Mombasa,9.4,lawfulness,wage_bill_payroll,Non-Compliance with Law on One-Third of Basic Salary Rule
+Mombasa,9.5,lawfulness,staffing_compliance,Irregular Appointment in Acting Positions
+Mombasa,10,lawfulness,unsupported_expenditure,Avoidable Legal Expenses
+Mombasa,11,lawfulness,projects,Delayed Completion of Early Childhood Development (ECD) Centre
+Mombasa,12,lawfulness,projects,Incomplete Surveillance System Contract
+Mombasa,13,lawfulness,cash_imprest_banking,Irregular Opening of Bank Accounts
+Mombasa,14,lawfulness,cash_imprest_banking,Outstanding Imprests
+Mombasa,15,internal_controls,governance_controls,Lack of Approved Information Communication Technology Security Policy and Disaster Recovery Plan
+Mombasa,16,internal_controls,projects,Incomplete Project Implementation Status Report
+Kwale,17,financial_statements,financial_reporting,Inaccurate Expenditure on Acquisition of Assets
+Kwale,18,financial_statements,financial_reporting,Unsupported Voided Transactions
+Kwale,19,financial_statements,cash_imprest_banking,Irregular Charge on the Cash Vote
+Kwale,20,financial_statements,budget_execution,Budgetary Control and Performance
+Kwale,21,financial_statements,prior_year_matters,Unresolved Prior Year’s Audit Matters
+Kwale,22.1,lawfulness,staffing_compliance,Non-Compliance with the Law on Ethnic Composition in Recruitment and Overall Staff Composition
+Kwale,22.2,lawfulness,staffing_compliance,Failure to Meet Recruitment Thresholds for Persons with Disabilities
+Kwale,23,lawfulness,transfers_grants,Irregular Payment to the Council of Governors
+Kwale,24,lawfulness,projects,Lack of Ownership Documents for Construction of Early Childhood Development Education Centers
+Kwale,25.1,lawfulness,projects,Construction of Wholesale Market at Kombani
+Kwale,25.2,lawfulness,projects,Proposed Construction of Maji Moto Eco Resort Phase III
+Kwale,25.3,lawfulness,revenue,Fruit Processing Plant Phase III
+Kwale,25.4,lawfulness,projects,Incomplete Construction of Governor’s Residence
+Kwale,25.5,lawfulness,projects,Delays in the Construction of Twin Workshop in Mwabila Technical and Vocational Training Center
+Kwale,26,internal_controls,cash_imprest_banking,Dormant Bank Accounts
+Kwale,27,internal_controls,staffing_compliance,Lack of Approved County Staff Establishment
+Kilifi,28,financial_statements,budget_execution,Inaccuracies in the Statement of Comparison of Budget and Actual Amounts
+Kilifi,29,financial_statements,financial_reporting,Inaccuracies in Transfers from County Revenue Fund
+Kilifi,30,financial_statements,wage_bill_payroll,Inaccuracies in Compensation of Employees
+Kilifi,31,financial_statements,cash_imprest_banking,Unsupported Long Outstanding Imprests and Advances Balance
+Kilifi,32,financial_statements,financial_reporting,Inaccuracies in Deposits and Retentions Balance
+Kilifi,33,financial_statements,pending_bills,Inaccuracies in Pending Bills Balance
+Kilifi,34,financial_statements,unsupported_expenditure,Unsupported Payments on Emergency Relief and Refugee Assistance
+Kilifi,35,financial_statements,projects,Unsupported Payments on Construction and Civil Works
+Kilifi,36,financial_statements,budget_execution,Budgetary Control and Performance
+Kilifi,37,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kilifi,38.1,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Kilifi,38.2,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Rule on Basic Pay
+Kilifi,38.3,lawfulness,staffing_compliance,Irregular Promotion of Staff
+Kilifi,38.4,lawfulness,staffing_compliance,Irregular Retention of Employees Beyond Retirement Age
+Kilifi,39,lawfulness,unsupported_expenditure,Irregular Training Expenses
+Kilifi,40,lawfulness,unsupported_expenditure,Irregular Legal Services Payments
+Kilifi,41,lawfulness,procurement,Irregular Procurement of Works on Construction of Roads
+Kilifi,42,lawfulness,procurement,Irregular Procurement of Consultancy Services
+Kilifi,43,lawfulness,procurement,Irregular Procurement of Internet Services
+Kilifi,44,lawfulness,transfers_grants,Irregular Payments to Council of Governors
+Kilifi,45.1,lawfulness,projects,Failure to Mobilize Resources for Construction of County Aggregation and Industrial Park
+Kilifi,45.2,lawfulness,projects,Irregular Payments for Construction of Mtwapa Law Courts
+Kilifi,46.1,lawfulness,projects,Failure to Fully Implement County Integrated Hospital Management Information System
+Kilifi,46.2,lawfulness,projects,Irregular Advance Payment for Supply and Delivery of Computed Tomography (CT) Scan Machine
+Kilifi,46.3,lawfulness,projects,Unutilized Incinerator and X-Ray Machine
+Kilifi,47,lawfulness,transfers_grants,"Irregular Payments on Other Current Transfers, Grants and Subsidies"
+Kilifi,48,lawfulness,assets,Unserviceable Motor Vehicles and Equipment
+Kilifi,49,lawfulness,unsupported_expenditure,Irregular Payments on Office Furniture and General Equipment
+Kilifi,50,internal_controls,governance_controls,Failure to Act on Internal Audit Reports
+Tana River,51,financial_statements,financial_reporting,Unreconciled Variances Between Financial Statements and IFMIS Ledgers
+Tana River,52,financial_statements,budget_execution,Inaccuracies in the Budget Execution by Programs and Sub-Programs
+Tana River,53,financial_statements,wage_bill_payroll,Inaccuracies in Compensation of Employees
+Tana River,54,financial_statements,wage_bill_payroll,Unsupported Payments on Domestic Travel and Subsistence Allowances
+Tana River,55,financial_statements,wage_bill_payroll,Irregular Payment of Foreign Travel and Subsistence Allowances
+Tana River,56,financial_statements,projects,Irregular Payments of Hospitality Supplies and Services Expenses
+Tana River,57,financial_statements,assets,Unsupported Payment of Insurance Costs
+Tana River,58,financial_statements,unsupported_expenditure,"Unaccounted for Fuel, Oil and Lubricants Expenditure"
+Tana River,59,financial_statements,unsupported_expenditure,Irregular Payments of Legal Expenses
+Tana River,60,financial_statements,assets,Undelivered Motor Vehicle
+Tana River,61,financial_statements,unsupported_expenditure,Unsupported Payment for Office Furniture
+Tana River,62,financial_statements,financial_reporting,Unsupported Deposits and Retentions Balance
+Tana River,63,financial_statements,pending_bills,Unsupported Pending Bills
+Tana River,64,financial_statements,unsupported_expenditure,Unauthorized Expenditure
+Tana River,65,financial_statements,budget_execution,Budgetary Control and Performance
+Tana River,66,financial_statements,prior_year_matters,Unresolved Prior Year Audit Matters
+Tana River,67.1,lawfulness,staffing_compliance,Non-Compliance with Law on Recruitment of Persons with Disabilities
+Tana River,67.2,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Tana River,67.3,lawfulness,wage_bill_payroll,Violation of One-Third Rule on Basic Salary
+Tana River,68.1,lawfulness,procurement,Irregular Procurement of Non-Pharmaceuticals
+Tana River,68.2,lawfulness,procurement,Irregular Procurement of Animal Vaccines and Drugs
+Tana River,69.1,lawfulness,projects,Irregularities in the Construction of Tana River Aggregation and Industrial Park in Chifiri
+Tana River,69.2,lawfulness,projects,Delayed Completion of County Headquarters
+Tana River,69.3,lawfulness,projects,Delayed Construction of the Deputy Governor’s Residence
+Tana River,69.4,lawfulness,projects,Delayed Construction of Madogo Water Supply Improvement Project
+Tana River,69.5,lawfulness,projects,Delayed Construction of Kamudhe - Dukanotu Cluster Water Project
+Tana River,69.6,lawfulness,procurement,Irregular Procurement of Rehabilitation of B89-Sera Road in Garsen North Ward
+Tana River,69.7,lawfulness,procurement,Irregular Procurement of Rehabilitation of JCT B89-Makere Road at Kinakomba Ward
+Tana River,69.8,lawfulness,projects,Uninstalled Medical Equipment
+Tana River,69.9,lawfulness,projects,"Supply, Installation and Testing of Solar Street Lights in Hola Town"
+Tana River,69.10,lawfulness,projects,Stalled Construction of Early Childhood Development Centre at Chamwanamuma at Kipini West Ward
+Tana River,69.11,lawfulness,procurement,Irregular Procurement of Consultancy Services
+Tana River,69.12,lawfulness,procurement,Procurement of Consultancy Services
+Tana River,70,lawfulness,financial_reporting,Non-Submission of Financial Statements for Level Four Hospitals
+Tana River,71,lawfulness,pending_bills,Failure to Pay Pending Bills as First Charge
+Tana River,72,lawfulness,cash_imprest_banking,Long Outstanding Imprests
+Tana River,73,lawfulness,budget_execution,Budget Variations above Threshold
+Tana River,74,lawfulness,projects,Incomplete Project Implementation Status Report
+Tana River,75,lawfulness,unsupported_expenditure,Avoidable Tax Penalties and Arrears
+Tana River,76,internal_controls,projects,Incomplete Assets Register
+Tana River,77,internal_controls,governance_controls,Lack of Risk Management Policy
+Tana River,78,internal_controls,prior_year_matters,Failure to Implement Audit Recommendations
+Tana River,79,internal_controls,projects,Poor Management and Storage of Drugs at Hola Level Four Hospital
+Tana River,80,internal_controls,cash_imprest_banking,Weakness in Accounting of Standing Imprests
+Lamu,81,financial_statements,financial_reporting,Inaccuracies in the Cash and Cash Equivalents Balance
+Lamu,82,financial_statements,financial_reporting,Long Outstanding Deposits and Retention Balance
+Lamu,83,financial_statements,financial_reporting,Misclassification of Payments on Other Grants and Transfers
+Lamu,84,financial_statements,financial_reporting,Overstatement of Receipts
+Lamu,85.1,financial_statements,financial_reporting,Variances between the Statement of Assets and Liabilities and IFMIS
+Lamu,85.2,financial_statements,financial_reporting,Variances between the Statement of Cashflows and IFMIS Reports
+Lamu,86,financial_statements,financial_reporting,Inaccuracies in the Acquisition of Assets Amount
+Lamu,87,financial_statements,budget_execution,Budgetary Control and Performance
+Lamu,88,financial_statements,budget_execution,Late Exchequer Releases
+Lamu,89,financial_statements,pending_bills,Failure to Clear Long Outstanding Pending Bills
+Lamu,90,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Lamu,91,financial_statements,projects,Project Implementation Status on Acquisition of Assets
+Lamu,92.1,lawfulness,wage_bill_payroll,Failure to Adhere to Fiscal Responsibility Principles on Wage Bill
+Lamu,92.2,lawfulness,wage_bill_payroll,Payment of Salaries Outside the Integrated Payroll and Personnel Database (IPPD)
+Lamu,92.3,lawfulness,staffing_compliance,Non-Competitive Hiring of Interns
+Lamu,92.4,lawfulness,staffing_compliance,Non-Compliance with Law on Mandatory Retirement Age
+Lamu,93.1,lawfulness,procurement,"Procurement of Fuel, Oil and Lubricants"
+Lamu,93.2,lawfulness,procurement,Procurement of Food Stuffs
+Lamu,93.3,lawfulness,procurement,Procurement of Consultancy Services
+Lamu,94,lawfulness,unsupported_expenditure,Irregular Payment of Subscription Fees to County Public Service Board National Consultative Forum
+Lamu,95,lawfulness,transfers_grants,Irregular Payments to Council of Governors and Frontier Counties
+Lamu,96,lawfulness,transfers_grants,Payment of Scholarships Outside the Mandate of the County Government
+Lamu,97.1,lawfulness,projects,Delayed Road Construction Project
+Lamu,97.2.1,lawfulness,projects,Delay in Completion of Pipeline Extension Works at Mokowe
+Lamu,97.2.2,lawfulness,projects,Dormant Manda Yawi-Raskitau Water Project
+Lamu,97.2.3,lawfulness,procurement,Irregular Variations of Contract on Construction Works for Faza Desalination Plant
+Lamu,97.3,lawfulness,projects,Delay in the Construction of the Governor’s Residence
+Lamu,97.4,lawfulness,projects,Stalled Construction of Lamu County Headquarters
+Lamu,97.5,lawfulness,projects,Delay in Completion of Faza Sub-County Headquarters
+Lamu,97.6,lawfulness,procurement,"Procurement Anomalies on the Purchase of Computers, Laptops, Printers and Photocopiers"
+Lamu,97.7,lawfulness,procurement,"Irregular Procurement of Certified Seeds, Breeding Stock and Live Animals"
+Lamu,98,lawfulness,governance_controls,Non-Compliance with the Law on the Establishment of the Office of County Attorney
+Lamu,99,internal_controls,staffing_compliance,Understaffing of Internal Audit Unit
+Lamu,100,internal_controls,assets,Grounded Motor Vehicles and Transport Equipment
+Taita/Taveta,101,financial_statements,financial_reporting,Variances in Transfer to Other Government Entities
+Taita/Taveta,102,financial_statements,revenue,Transactions in System Payments but not Processed in Payment Details
+Taita/Taveta,103,financial_statements,financial_reporting,"Misclassification of Expenditure - Fuel, Oil and Lubricants"
+Taita/Taveta,104,financial_statements,financial_reporting,Unexplained Variances on Statutory Contributions
+Taita/Taveta,105.1,financial_statements,other,"Purchase of Certified Seeds, Breeding Stock and Live Animals"
+Taita/Taveta,105.2,financial_statements,assets,Routine Maintenance – Vehicles and Other Transport Equipment
+Taita/Taveta,105.3,financial_statements,other,"Printing, Advertising and Information Supplies and Services"
+Taita/Taveta,106.1,financial_statements,projects,Murraming of Ebenezer Kilimanjaro Konoike Road
+Taita/Taveta,106.2,financial_statements,projects,Gravelling and Murraming of Mata Ward Feeder Roads
+Taita/Taveta,106.3.1,financial_statements,projects,Routine Maintenance for Kaloleni Ward Roads
+Taita/Taveta,106.3.2,financial_statements,projects,Routine Maintenance for Mata Ward Roads
+Taita/Taveta,106.3.3,financial_statements,projects,Routine Maintenance for Mboghoni Ward Roads
+Taita/Taveta,106.4,financial_statements,projects,Unsupported Provisional Sum on Rehabilitation of Ngambenyi Bungule Road
+Taita/Taveta,107,financial_statements,budget_execution,Budgetary Control and Performance
+Taita/Taveta,108,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Taita/Taveta,109,lawfulness,unsupported_expenditure,Unsupported Pending Payables
+Taita/Taveta,110.1,lawfulness,other,Unlicensed Mining Sites
+Taita/Taveta,110.2,lawfulness,financial_reporting,Undisclosed Information on Volume and Revenue Generated from Mining
+Taita/Taveta,111,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Wage Bill
+Taita/Taveta,112,lawfulness,projects,Incomplete Project Documentation
+Taita/Taveta,113,lawfulness,projects,"Incomplete, Stalled and Abandoned Projects"
+Taita/Taveta,114,lawfulness,staffing_compliance,Lack of Human Resource and Recruitment Plans
+Taita/Taveta,115,internal_controls,assets,Lack of Ownership Documents
+Garissa,116,financial_statements,unsupported_expenditure,Unsupported Locum Payments
+Garissa,117,financial_statements,unsupported_expenditure,Unaccounted Pharmaceuticals Supplies
+Garissa,118,financial_statements,unsupported_expenditure,Unsupported Finance Costs
+Garissa,119,financial_statements,revenue,Unsupported Kenya Revenue Authority Agency Payments
+Garissa,120,financial_statements,pending_bills,Accumulation of Pending Accounts Payables
+Garissa,121,financial_statements,budget_execution,Budgetary Control and Performance
+Garissa,122,financial_statements,prior_year_matters,Unresolved Prior year Matters
+Garissa,123.1,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Wage Bill
+Garissa,123.2,lawfulness,wage_bill_payroll,Irregular Payment of Special House Allowances
+Garissa,123.3,lawfulness,staffing_compliance,Failure to Maintain Staff Establishment
+Garissa,123.4,lawfulness,staffing_compliance,Non-Conformity with Law on Recruitment of Persons with Disabilities
+Garissa,123.5,lawfulness,staffing_compliance,Irregular Engagement of Casual Employees
+Garissa,123.6,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of the Basic Salary Rule
+Garissa,123.7,lawfulness,staffing_compliance,Retention of Employees in Service Beyond Mandatory Retirement Age
+Garissa,123.8,lawfulness,wage_bill_payroll,Processing of Salaries Outside the Integrated Payroll and Personnel Database
+Garissa,124.1,lawfulness,projects,Failure to Label County Projects
+Garissa,124.2,lawfulness,projects,Stalled Projects
+Garissa,124.3,lawfulness,projects,Completed Projects Not Put into Use
+Garissa,124.4,lawfulness,projects,Incomplete Equipping and Extension of Baraki and Maalimin Water Pipeline
+Garissa,124.5,lawfulness,projects,Incomplete Construction of Garissa County Referral Hospital Medical Records Offices
+Garissa,124.6,lawfulness,projects,Incomplete Construction of Parking and Fencing at Qorahey
+Garissa,124.7,lawfulness,projects,Incomplete Fencing of Agricultural Training Centre
+Garissa,124.8,lawfulness,projects,Upgrading to Bitumen Standard of Bulla Madina - Dobale Road
+Garissa,125,lawfulness,cash_imprest_banking,Irregular Operation of Bank Accounts
+Garissa,126.1,lawfulness,procurement,Procurement of Food Donations
+Garissa,126.2,lawfulness,procurement,Procurement of Street Lighting for Garissa Township Municipality
+Garissa,126.3,lawfulness,procurement,Procurement of Items for Garissa Water and Sewerage Company and Masalani Water Supply Project from Recurrent Vote
+Garissa,127,lawfulness,transfers_grants,Irregular Payments to the Frontier Counties Development Council
+Garissa,128,lawfulness,financial_reporting,Failure to Submit Financial Statement for County Entities
+Garissa,129,lawfulness,procurement,Failure to Publish and Publicize Procurement Contracts
+Garissa,130,lawfulness,procurement,Failure to Implement E-Procurement
+Garissa,131,internal_controls,staffing_compliance,Failure to Appoint County Chief Officers
+Garissa,132,internal_controls,governance_controls,Lack of Substantive County Public Service Board Chairman
+Garissa,133,internal_controls,assets,Unconfirmed Existence of County Motor Vehicles
+Garissa,134,internal_controls,governance_controls,Ineffective Internal Audit Unit and Audit Committee
+Wajir,135.1,financial_statements,assets,Unsupported Distribution of Medical Drugs
+Wajir,135.2,financial_statements,unsupported_expenditure,Wasteful Expenditure on Repair of Generator
+Wajir,136,financial_statements,governance_controls,Unconfirmed Delivery of ICT Equipment
+Wajir,137,financial_statements,unsupported_expenditure,Irregular Expenditure on Other County Entities
+Wajir,138,financial_statements,governance_controls,Failure to Achieve Performance Objectives
+Wajir,139,financial_statements,budget_execution,Budgetary Control and Performance
+Wajir,140,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Wajir,141.1,lawfulness,wage_bill_payroll,Employees Earning Less than One-Third of Basic Salary
+Wajir,141.2,lawfulness,staffing_compliance,Irregular Engagement of Staff on Interim Basis
+Wajir,141.3,lawfulness,staffing_compliance,Irregular Engagement of Casual Employees
+Wajir,141.4,lawfulness,staffing_compliance,Non-Compliance with Engagement of Persons with Disabilities Requirement
+Wajir,141.5,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Compensation of Employees
+Wajir,142.1,lawfulness,transfers_grants,Irregular Payments to the Council of Governors and Frontier Counties Development Council Limited
+Wajir,142.2,lawfulness,unsupported_expenditure,"Unsupported Fuel, Oil and Lubricants"
+Wajir,142.3,lawfulness,assets,Unserviceable Motor Vehicles and Equipment
+Wajir,142.4,lawfulness,procurement,Irregular Lease of Office for Nairobi Liaison Office
+Wajir,143.1,lawfulness,transfers_grants,Irregular Expenditure on National Government Functions
+Wajir,143.2,lawfulness,projects,Completed International Abattoir but not in Use
+Wajir,143.3,lawfulness,projects,Incomplete Construction of Perimeter Wall at Wajir Waste Disposal Site
+Wajir,143.4,lawfulness,projects,Delay in Construction of Wagalla Road
+Wajir,143.5,lawfulness,projects,Unconfirmed Farm Groups Projects
+Wajir,144,lawfulness,cash_imprest_banking,Irregular Operation of Standing Imprest Account
+Wajir,145.1,lawfulness,pending_bills,Accumulation of Pending Accounts Payables
+Wajir,145.2,lawfulness,pending_bills,Payments Outside the Disclosed List of Pending Bills
+Wajir,146,lawfulness,governance_controls,Lack of Sectoral Planning
+Wajir,147,lawfulness,procurement,Failure to Implement E-Procurement
+Wajir,148,lawfulness,projects,Lack of Project Implementation Status Report
+Wajir,149,internal_controls,budget_execution,Lack of Project Specifications in the Budget
+Wajir,150,internal_controls,wage_bill_payroll,Use of Manual Payroll
+Wajir,151,internal_controls,assets,Weaknesses in Management of Non-Current Assets
+Wajir,152,internal_controls,assets,Lack of Inventory Management System for Drugs and Medical Supplies
+Wajir,153,internal_controls,governance_controls,Lack of Fire Suppression Systems
+Wajir,154,internal_controls,governance_controls,Lack of Effectiveness in the Internal Audit Unit and Audit Committee
+Mandera,155,financial_statements,revenue,Unsupported Direct Payments to Kenya Revenue Authority
+Mandera,156,financial_statements,unsupported_expenditure,Unsupported Payments on Pharmaceutical and Non-Pharmaceutical Supplies
+Mandera,157,financial_statements,financial_reporting,Unsupported Deposits and Retentions
+Mandera,158.1,financial_statements,unsupported_expenditure,Unsupported Payment for Consultancy Services
+Mandera,158.2,financial_statements,unsupported_expenditure,Unsupported Provision of Legal Services
+Mandera,159,financial_statements,budget_execution,Budgetary Control and Performance
+Mandera,160,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Mandera,161,financial_statements,budget_execution,Late Disbursement of Exchequer Issues
+Mandera,162,lawfulness,budget_execution,Non-Compliance with Budgetary Limits and Reporting Requirements
+Mandera,163,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Mandera,164,lawfulness,wage_bill_payroll,Non-Compliance with Law on Fiscal Responsibility Principle on Wage Bill
+Mandera,165.1,lawfulness,unsupported_expenditure,Irregular Subscriptions to Two (2) Entities
+Mandera,165.2,lawfulness,procurement,Irregular Procurement of Supply and Delivery of Business Start-up Kits
+Mandera,166.1,lawfulness,projects,Unutilized Regional Livestock Market
+Mandera,166.2,lawfulness,projects,Anomalies in Construction of Classrooms
+Mandera,166.3,lawfulness,transfers_grants,Expenditure incurred on National Government Functions
+Mandera,167,lawfulness,pending_bills,Accumulation of Pending Accounts Payables
+Mandera,168,lawfulness,transfers_grants,Failure to Operationalize Emergency Fund
+Mandera,169,lawfulness,transfers_grants,Failure to Operationalize Climate Change Fund
+Mandera,170,internal_controls,wage_bill_payroll,Payment of Salaries Outside the Integrated Payroll and Personnel Database
+Mandera,171,internal_controls,governance_controls,Failure to Publish Finance Manual
+Mandera,172,internal_controls,assets,Failure to Insure County Buildings
+Mandera,173,internal_controls,assets,Weaknesses in Management of Fixed Assets
+Mandera,174,internal_controls,governance_controls,Lack of Risk Management Policy
+Marsabit,175,financial_statements,other,Non-Acknowledgement of Funds Transferred to Other Government Agencies
+Marsabit,176,financial_statements,unsupported_expenditure,Unsupported Legal Fees
+Marsabit,177,financial_statements,assets,Irregular Motor Vehicle Insurance Payments
+Marsabit,178,financial_statements,wage_bill_payroll,Irregular Payment of Special House Allowances
+Marsabit,179.1,financial_statements,unsupported_expenditure,Other Operating Expenses
+Marsabit,179.2,financial_statements,transfers_grants,Other Grants and Transfers
+Marsabit,180,financial_statements,pending_bills,Inaccuracies in Accounts Payables
+Marsabit,181,financial_statements,budget_execution,Budgetary Control and Performance
+Marsabit,182,financial_statements,prior_year_matters,Prior Year Unresolved Issues
+Marsabit,183,lawfulness,unsupported_expenditure,Wasteful Expenditure on Foreign Travel and Subsistence
+Marsabit,184,lawfulness,wage_bill_payroll,Non-Compliance with the Fiscal Responsibility Principle on Wage Bill
+Marsabit,185,lawfulness,budget_execution,Irregular Commitments for Supply of Goods and Services
+Marsabit,186.1,lawfulness,projects,Supply and Delivery of 5000 Litres Water Tanks to Households
+Marsabit,186.2,lawfulness,projects,Construction of Level 4 Hospital at Sololo-Makutano
+Marsabit,186.3,lawfulness,projects,Irregularities in the Drilling and Equipping of New Godoma Community Borehole
+Marsabit,186.4,lawfulness,other,Solid Waste Management Services in Saku Central
+Marsabit,186.5,lawfulness,projects,Upgrading of Moyale Town Roads to Bitumen Standard
+Marsabit,186.6,lawfulness,projects,"Stalled, Incomplete and Unused Projects"
+Marsabit,187.1,lawfulness,procurement,Irregularities in the Procurement of Supply and Delivery of Cereals
+Marsabit,187.2,lawfulness,procurement,Irregular Procurement of Consultancy Services for the Development and Review of County Integrated Development Plan 2023-2027
+Marsabit,187.3,lawfulness,procurement,Irregularities in Procurement of Routine Maintenance of Motor Vehicles and Other Equipment
+Marsabit,187.4,lawfulness,wage_bill_payroll,Un-Approved Expenditure on Comprehensive Staff Medical Cover
+Marsabit,188,lawfulness,transfers_grants,Irregular Funding of National Government Functions
+Marsabit,189,lawfulness,budget_execution,Non-Compliance with Budget Formulation and Expenditure Classification Requirements
+Marsabit,190,lawfulness,assets,Irregularities in the Management of County Government Vehicles and Fire Equipment
+Marsabit,191,lawfulness,financial_reporting,Non-Compliance with the Public Sector Accounting Standards Board Requirements
+Marsabit,192,lawfulness,projects,Project Implementation Status
+Marsabit,193,internal_controls,assets,Failure to Maintain an Updated Fixed Assets Register
+Marsabit,194,internal_controls,wage_bill_payroll,Use of Manual Payroll
+Marsabit,195,internal_controls,other,"Information, Communication and Technology Environment"
+Marsabit,196,internal_controls,governance_controls,Lack of Risk Management Policy
+Marsabit,197,internal_controls,governance_controls,Lack of a Functioning Audit Committee
+Marsabit,198,internal_controls,governance_controls,Lack of Operational and Functional Independence of Internal Audit Department
+Isiolo,199,financial_statements,pending_bills,Long Outstanding Pending Accounts Payables
+Isiolo,200,financial_statements,wage_bill_payroll,Irregular Payment of Overtime and Extraneous Allowances
+Isiolo,201,financial_statements,prior_year_matters,Prior Year Unresolved Issues
+Isiolo,202.1,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Isiolo,202.2,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility on Wage Bill
+Isiolo,202.3,lawfulness,staffing_compliance,Retention of Staff Aged Over Sixty Years
+Isiolo,202.4,lawfulness,wage_bill_payroll,Over Commitment of Salaries
+Isiolo,202.5,lawfulness,staffing_compliance,"Lack of Human Resource, Skills Inventory and Succession Management Plans"
+Isiolo,202.6.1,lawfulness,revenue,Engagement of Excess Advisors
+Isiolo,202.6.2,lawfulness,staffing_compliance,Excess County Chief Officers and Deputy County Secretaries
+Isiolo,203.1,lawfulness,procurement,Non-Compliance with Reporting Requirements for Contract Awards
+Isiolo,203.2,lawfulness,procurement,Irregularities in the Award of Contract for the Development of Isiolo County Spatial Plan 2023/2033
+Isiolo,203.3,lawfulness,projects,Delay in Completion of Isiolo Municipality Market
+Isiolo,203.4.1,lawfulness,unsupported_expenditure,Irregular Appointments
+Isiolo,203.4.2,lawfulness,unsupported_expenditure,Irregular Notifications of Award and Regret Letters
+Isiolo,203.5,lawfulness,procurement,Irregular Procurement of Cleaning Services
+Isiolo,203.6,lawfulness,procurement,Irregularities in Sourcing and Award of Security Services Contract
+Isiolo,204,lawfulness,cash_imprest_banking,Irregularities in Imprest Management
+Isiolo,205.1,lawfulness,projects,Stalled Construction of Isiolo Municipal Stadium Phase I
+Isiolo,205.2,lawfulness,projects,Stalled Construction of Isiolo County Headquarters
+Isiolo,206,lawfulness,projects,Anomalies in Projects Implementation
+Isiolo,207,lawfulness,projects,Anomalies in Construction of Accident and Emergency Centre at Isiolo County Referral Hospital
+Isiolo,208,lawfulness,financial_reporting,Non-Preparation and Submission Financial Statements
+Isiolo,209,lawfulness,procurement,Anomalies in Award of Contract for Construction of Isiolo Fire station
+Isiolo,210,lawfulness,wage_bill_payroll,Irregular Allowances for Land Adjudication Process
+Isiolo,211,lawfulness,projects,Project Implementation Status
+Isiolo,212,internal_controls,financial_reporting,Failure to Adhere to Guidelines on Migration to New Accounting Framework
+Isiolo,213,internal_controls,assets,Improper Management and Control of Motor Vehicles
+Isiolo,214,internal_controls,staffing_compliance,Understaffing in Internal Audit Unit
+Isiolo,215.1,internal_controls,assets,Lack of Land Ownership Documents
+Isiolo,215.2,internal_controls,financial_reporting,"Undisclosed Values for Office Equipment, Furniture, and Fittings"
+Isiolo,215.3,internal_controls,financial_reporting,Undisclosed Details for ICT Equipment
+Isiolo,215.4,internal_controls,assets,Failure to Dispose Unserviceable Machinery and Equipment
+Meru,216,financial_statements,financial_reporting,Unreconciled Transfers from the County Government
+Meru,217,financial_statements,unsupported_expenditure,Unsupported Assets
+Meru,218,financial_statements,financial_reporting,Failure to Reconcile Kenya Power Debt
+Meru,219,financial_statements,unsupported_expenditure,Unsupported Finance Costs
+Meru,220,financial_statements,procurement,Leasing of Medical Equipment Amount
+Meru,221,financial_statements,budget_execution,Budgetary Control and Performance
+Meru,222,financial_statements,financial_reporting,Contingent Liability
+Meru,223,financial_statements,prior_year_matters,Prior Year Audit Matters
+Meru,224,financial_statements,pending_bills,Long Outstanding Accounts Payable
+Meru,225,lawfulness,projects,Failure to Provide Project Status
+Meru,226.1,lawfulness,projects,County Headquarter Network Restructuring – Incomplete Inspection and Acceptance Committee
+Meru,226.2,lawfulness,unsupported_expenditure,Unjustified Purchase of Fiber Cabling
+Meru,227,lawfulness,projects,Stalled Projects
+Meru,228.1,lawfulness,wage_bill_payroll,Non-compliance with the Law on Fiscal Responsibility – Wage Bill
+Meru,228.2,lawfulness,governance_controls,"Non-Compliance with County Governments Act, 2012"
+Meru,228.3,lawfulness,wage_bill_payroll,Non-Adherence to One Third Basic Salary Requirement
+Meru,229,lawfulness,projects,Delayed Implementation of Second Informal Settlements Improvements Project Phase 2
+Meru,230,internal_controls,financial_reporting,Voided Transactions
+Meru,231,internal_controls,assets,Failure to Tag Fixed and Movable Assets
+Meru,232,internal_controls,transfers_grants,Long Outstanding Retentions and Deposits Refund
+Meru,233,internal_controls,staffing_compliance,Lack of an Approved Staff Establishment
+Tharaka-Nithi,234,financial_statements,financial_reporting,Misclassification of Expenditure
+Tharaka-Nithi,235,financial_statements,financial_reporting,Un-Accounted for Contractors Retention Money
+Tharaka-Nithi,236,financial_statements,financial_reporting,Variance in Acquisition of Assets
+Tharaka-Nithi,237,financial_statements,pending_bills,Variance in Pending Bills
+Tharaka-Nithi,238,financial_statements,budget_execution,Budgetary Control and Performance
+Tharaka-Nithi,239,financial_statements,prior_year_matters,Unresolved Prior Year Audit Matters
+Tharaka-Nithi,240,lawfulness,financial_reporting,Failure to Submit Financial Statements
+Tharaka-Nithi,241,lawfulness,projects,Delayed Upgrading of Kambandi-Cheera-Ruguti Road
+Tharaka-Nithi,242,lawfulness,projects,Delayed Upgrading of Karandini-Kithioroni Road
+Tharaka-Nithi,243,lawfulness,projects,Delayed Upgrading of Tunyai - Ntaara Road
+Tharaka-Nithi,244,lawfulness,projects,Delayed Construction of Ndagani Market
+Tharaka-Nithi,245,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of Basic Salary Rule
+Tharaka-Nithi,246,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Tharaka-Nithi,247,lawfulness,wage_bill_payroll,Non-Compliance with the Fiscal Responsibility Principle on Wage Bill
+Tharaka-Nithi,248,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principle on Development Expenditure
+Tharaka-Nithi,249,lawfulness,transfers_grants,Irregular Payment to Council of Governors
+Tharaka-Nithi,250,lawfulness,financial_reporting,Voided Transactions
+Tharaka-Nithi,251,internal_controls,wage_bill_payroll,Personal Emoluments Paid Outside the Payroll System
+Embu,252.1,financial_statements,financial_reporting,Unreconciled Pending Payables
+Embu,252.2,financial_statements,financial_reporting,Unexplained Variance in Pending Payables
+Embu,253,financial_statements,projects,Incomplete Asset Register
+Embu,254,financial_statements,procurement,Unsupported Leasing of Medical Equipment Amount
+Embu,255,financial_statements,pending_bills,Long Outstanding and Unsupported Accounts Payables
+Embu,256,financial_statements,budget_execution,Budgetary Control and Performance
+Embu,257,financial_statements,prior_year_matters,Unresolved Prior Year Audit Matters
+Embu,258.1,lawfulness,revenue,Embu County Revenue Authority
+Embu,258.2,lawfulness,projects,Level 4 Hospitals
+Embu,259,lawfulness,transfers_grants,Irregular Payments to Council of Governors
+Embu,260,lawfulness,budget_execution,"Late Approval of the Embu County Government Appropriation Act, 2023"
+Embu,261,lawfulness,budget_execution,Unbudgeted Transfers to the Embu Level 5 Hospital
+Embu,262,lawfulness,projects,Stalled Project - Governor’s Official Residence
+Embu,263.1,lawfulness,wage_bill_payroll,Non-Compliance with the Fascial Responsibility Requirements – Wage Bill
+Embu,263.2,lawfulness,wage_bill_payroll,Non - Adherence to One-Third Basic Salary Requirement
+Embu,263.3,lawfulness,statutory_deductions,Failure to Remit Payroll Deductions
+Embu,263.4,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Embu,263.5,lawfulness,staffing_compliance,Irregularities in the Recruitment Processes
+Embu,264,lawfulness,cash_imprest_banking,Outstanding Imprest
+Embu,265,lawfulness,projects,Incomplete Renovation Works at Manyatta Market
+Embu,266,lawfulness,projects,Unutilized Milk Cooler Shed
+Embu,267,lawfulness,transfers_grants,Irregular Implementation of National Government Functions
+Embu,268,lawfulness,financial_reporting,Anomalies in Presentation of the Financial Statements
+Embu,269,internal_controls,financial_reporting,Voided Transactions
+Embu,270.1,internal_controls,assets,Lack of Ownership Documents
+Embu,270.2,internal_controls,assets,Failure to Tag Fixed and Movable Assets
+Embu,270.3,internal_controls,assets,Failure to Update Vehicle Register
+Kitui,271,financial_statements,financial_reporting,Inaccuracies in Cash and Cash Equivalents Balance
+Kitui,272,financial_statements,revenue,Unconfirmed Revenue
+Kitui,273,financial_statements,financial_reporting,Variances Between Financial Statements and Integrated Financial Management Information System Balances
+Kitui,274,financial_statements,pending_bills,Pending Accounts Payables
+Kitui,275,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kitui,276,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Rule of Basic Salary Rule
+Kitui,277,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Kitui,278,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility - Wage Bill
+Kitui,279.1.1,lawfulness,projects,Storey-Maternity Ward at Kitui County Referral Hospital
+Kitui,279.1.2,lawfulness,projects,Proposed Completion of X-ray Building at Kauwi Hospital
+Kitui,279.1.3,lawfulness,projects,Oxygen Plant Machine - Kitui County Referral Hospital
+Kitui,280,lawfulness,projects,Kabati Slaughterhouse
+Kitui,281.1,lawfulness,projects,Construction of Livestock Office Block
+Kitui,281.2,lawfulness,projects,Construction of a Snake Pit at Mutomo Reptile Park
+Kitui,281.3,lawfulness,projects,Sumpwell and Civil Works at Tyaa River
+Kitui,282,lawfulness,statutory_deductions,Non-Compliance with the Law on Statutory Dues
+Kitui,283,lawfulness,governance_controls,Lack of County Attorney
+Kitui,284,lawfulness,financial_reporting,Late Submission of Climate Change Financial Statements
+Kitui,285,lawfulness,financial_reporting,Failure to Submit Financial Statements for Kitui Municipality
+Kitui,286,lawfulness,transfers_grants,Irregular Funding of National Government Functions
+Kitui,287,lawfulness,transfers_grants,Irregular Payments to Council of Governors
+Kitui,288,internal_controls,governance_controls,Internal Audit and Audit Committee
+Kitui,289,internal_controls,assets,Weakness in Management of Assets
+Machakos,290,financial_statements,financial_reporting,Variances in the Financial Statements
+Machakos,291,financial_statements,financial_reporting,Variances Between Financial Statements and IFMIS Payment Details
+Machakos,292,financial_statements,transfers_grants,Unexplained Other Grants and Transfers
+Machakos,293,financial_statements,financial_reporting,Variances in Transfers to Other Government Units
+Machakos,294,financial_statements,unsupported_expenditure,Unsupported Use of Goods and Services
+Machakos,295,financial_statements,unsupported_expenditure,Unsupported Acquisition of Assets
+Machakos,296,financial_statements,financial_reporting,Variances in Legal Expenses
+Machakos,297,financial_statements,budget_execution,Budgetary Control and Performance
+Machakos,298,financial_statements,pending_bills,Pending Bills
+Machakos,299,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Machakos,300.1,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Machakos,300.2,lawfulness,staffing_compliance,Non-Compliance with the Law on People Living with Disabilities
+Machakos,300.3,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bill
+Machakos,300.4,lawfulness,wage_bill_payroll,Non -Compliance with the One-Third of Basic Salary Rule
+Machakos,300.5,lawfulness,wage_bill_payroll,Payment of Salaries Outside the Integrated Payroll and Personnel Database
+Machakos,300.6,lawfulness,wage_bill_payroll,Outstanding Medical Insurance Cover
+Machakos,300.7,lawfulness,staffing_compliance,Unsupported Recruitment of Staff
+Machakos,300.8,lawfulness,staffing_compliance,Lack of an Approved Staff Establishment
+Machakos,301,lawfulness,projects,Lack of Utilities at Kaewa Dispensary
+Machakos,302,lawfulness,projects,Anomalies in the Construction of Kathiani Livestock Market Sell Yard
+Machakos,303,lawfulness,projects,Non-Functional Solar and Battery Backup Projects
+Machakos,304,lawfulness,projects,Anomalies in Proposed Construction of Kathalani- Kaviani Nzaikoni Roads
+Machakos,305,lawfulness,projects,Anomalies in Upgrading of Kincar Airways-Zebra and Muungano Police Station Road Phase
+Machakos,306,lawfulness,projects,Irregular Contract for Routine Maintenance of Kathaianioni- Kwa Kavatha- Muli Kaese Road
+Machakos,307,lawfulness,unsupported_expenditure,Unsupported Payments for Consultancy Services for Development of Spatial Plan 2023/2024
+Machakos,308,lawfulness,assets,Un-Approved Payment for Consultancy Services for Development of Land Use Plan for Machakos Municipality
+Machakos,309,lawfulness,projects,Stalled Projects
+Machakos,310,lawfulness,projects,Full Payments for Incomplete Integrated Health Management System
+Machakos,311,internal_controls,governance_controls,Lack of an Audit Committee
+Machakos,312,internal_controls,projects,Idle Staff
+Makueni,313,financial_statements,financial_reporting,Misclassification of Expenditure
+Makueni,314,financial_statements,financial_reporting,Failure to Observe End of the Year Cut-Off Procedures
+Makueni,315,financial_statements,budget_execution,Budgetary Control and Performance
+Makueni,316,financial_statements,pending_bills,Pending Accounts Payables
+Makueni,317,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Makueni,318.1,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Rule of Basic Salary Rule
+Makueni,318.2,lawfulness,staffing_compliance,Non-Compliance with the Law on Staff Ethnic Diversity
+Makueni,318.3,lawfulness,staffing_compliance,Failure to Meet Recruitment Threshold on Persons with Disabilities
+Makueni,318.4,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Requirements on Wage Bill
+Makueni,319.1,lawfulness,projects,Delay in Project Operationalization - Kyumbuni and Kalawani Post Harvesting Facilities
+Makueni,319.2,lawfulness,projects,Delay in Full Operationalization of Kilungu Post Harvesting Facility Project
+Makueni,319.3,lawfulness,procurement,Delay in Procurement and Operationalization of Kasikeu Grain Milling Facility
+Makueni,319.4,lawfulness,projects,Stalled Project for Mulima Water Project
+Makueni,319.5,lawfulness,projects,Project Implementation Status
+Makueni,320,lawfulness,transfers_grants,Irregular Payments to the Council of Governors
+Makueni,321,internal_controls,governance_controls,Under Staffing of the Internal Audit Function
+Nyandarua,322,financial_statements,budget_execution,Variances in the Statement of Comparison of Budget and Actual Amounts – Recurrent and Development Combined
+Nyandarua,323,financial_statements,financial_reporting,Expenditures Incurred After the End of the Financial Year
+Nyandarua,324,financial_statements,financial_reporting,Variances Between Financial Statements Balances and Integrated Financial Management Information System (IFMIS) Report
+Nyandarua,325,financial_statements,budget_execution,Variances Between Appropriation Account and Payment Details
+Nyandarua,326,financial_statements,budget_execution,Unsupported Budget Adjustments
+Nyandarua,327,financial_statements,financial_reporting,Unreconciled Other Grants and Transfers
+Nyandarua,328,financial_statements,pending_bills,Unreconciled Pending Bills
+Nyandarua,329,financial_statements,financial_reporting,Unexplained Voided Transactions
+Nyandarua,330,financial_statements,budget_execution,Budgetary Control and Performance
+Nyandarua,331,financial_statements,budget_execution,Late Exchequer Releases
+Nyandarua,332,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Nyandarua,333.1,lawfulness,staffing_compliance,Lack of an Approved Staff Establishment
+Nyandarua,333.2,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Nyandarua,333.3,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility - Wage Bill
+Nyandarua,333.4,lawfulness,wage_bill_payroll,Payment of Salary Outside IPPD System
+Nyandarua,334,lawfulness,staffing_compliance,Failure to Recruit a Solicitor General
+Nyandarua,335,lawfulness,unsupported_expenditure,Irregular Engagement of Consultants for Legal Services
+Nyandarua,336,lawfulness,budget_execution,Non-Adherence to the Stipulated Budget Process Timelines
+Nyandarua,337,lawfulness,budget_execution,Excessive Budgetary Allocation to the County Assembly
+Nyandarua,338,lawfulness,revenue,Irregular Revenue Collection and Management System Extension
+Nyandarua,339,lawfulness,transfers_grants,Irregular Payments of Subscription to the Council of Governors
+Nyandarua,340.1,lawfulness,pending_bills,Non-Settlement of Pending Bills
+Nyandarua,340.2,lawfulness,unsupported_expenditure,Irregular Expenditure on Designated Departments
+Nyandarua,340.3,lawfulness,budget_execution,Irregular Commitments for Supply of Goods and Services
+Nyandarua,341.1,lawfulness,budget_execution,Incomplete and Low Absorption in Projects Implementation Status Report
+Nyandarua,341.2,lawfulness,projects,Stalled Construction of the County Headquarters at Ol Kalou
+Nyandarua,341.3,lawfulness,projects,Irregularities in the Proposed Construction of County Aggregation and Industrial Parks
+Nyandarua,341.4,lawfulness,projects,Irregularities in the Proposed Construction of Medical Complex
+Nyandarua,341.5,lawfulness,projects,Governor’s Official Residence
+Nyandarua,341.6,lawfulness,projects,Irregularities in the Installation and Maximization of Transformers
+Nyandarua,342,lawfulness,statutory_deductions,Un-Remitted and Withheld Taxes
+Nyandarua,343,internal_controls,governance_controls,Lack of Information Technology Systems Interface
+Nyandarua,344.1,internal_controls,governance_controls,Lack of an Audit Committee
+Nyandarua,344.2,internal_controls,governance_controls,Weaknesses in Internal Audit Function
+Nyandarua,345,internal_controls,governance_controls,Lack of Risk Management Policy
+Nyandarua,346,internal_controls,unsupported_expenditure,Weaknesses in the Legal Department
+Nyandarua,347,internal_controls,assets,Lack of Logbooks and Vehicle Status
+Nyandarua,348,internal_controls,wage_bill_payroll,Failure to Adhere to Vote Control Guidelines on Subsistence Allowance
+Nyandarua,349,internal_controls,procurement,Irregularities in Leasing of the Medical Equipment Services
+Nyandarua,350,internal_controls,assets,Lack of an Updated Fixed Assets Register
+Nyeri,351,financial_statements,financial_reporting,Receipts and Payments Outside the Financial Reporting Period
+Nyeri,352,financial_statements,cash_imprest_banking,Irregular Charge of Bank Accounts
+Nyeri,353,financial_statements,financial_reporting,Irregularity of Voided Payments
+Nyeri,354,financial_statements,cash_imprest_banking,Staff Sharing Bank Account
+Nyeri,355,financial_statements,budget_execution,Budgetary Control and Performance
+Nyeri,356,financial_statements,budget_execution,Delayed Exchequer Disbursements
+Nyeri,357,financial_statements,pending_bills,Pending Bills
+Nyeri,358.1,lawfulness,wage_bill_payroll,Non-Compliance with the Fiscal Responsibility Requirements on Wage Bill
+Nyeri,358.2,lawfulness,statutory_deductions,Unremitted Payroll Deductions
+Nyeri,358.3,lawfulness,staffing_compliance,Non-Compliance to the Law on Staff Ethnic Diversity
+Nyeri,358.4,lawfulness,wage_bill_payroll,Non-Compliance with a Third of Basic Salary Rule
+Nyeri,358.5,lawfulness,staffing_compliance,Failure to Meet Recruitment Thresholds for Persons with Disabilities
+Nyeri,358.6,lawfulness,wage_bill_payroll,Salaries Paid Outside the Integrated Payroll and Personnel Database
+Nyeri,359,lawfulness,prior_year_matters,Failure to Adhere to the Effectiveness of Implementation of Audit Recommendations
+Nyeri,360,lawfulness,budget_execution,Non-Compliance with the Law on Development Expenditure
+Nyeri,361,lawfulness,other,High Cost of Electricity for Street Lights
+Nyeri,362,lawfulness,other,Use of Asbestos for Roofing of the County Rental Houses
+Nyeri,363,lawfulness,transfers_grants,Irregular Payments to the Council of Governors
+Nyeri,364,lawfulness,assets,Motor Vehicle Assessment Reports for Insurance
+Nyeri,365,lawfulness,financial_reporting,Debt Management Statement Timelines
+Nyeri,366,lawfulness,budget_execution,Performance of County Budget and Economic Forum
+Nyeri,367,lawfulness,projects,Lack of Approved Building Plans
+Nyeri,368,lawfulness,projects,Idle Medical Equipment at Narumoru Level 4 Hospital
+Nyeri,369,lawfulness,financial_reporting,Failure to Submit Financial Statements for Donor Funded Projects
+Nyeri,370,internal_controls,assets,Failure to Maintain an Updated Fixed Assets Register
+Nyeri,371,internal_controls,governance_controls,Failure to Implement Risk Management Policy
+Kirinyaga,372,financial_statements,financial_reporting,Variances Between Financial Statements Balances and Integrated Financial Management Information System (IFMIS) Report
+Kirinyaga,373.1,financial_statements,wage_bill_payroll,Irregular Payment of Revenue Collector’s Allowances
+Kirinyaga,373.2,financial_statements,unsupported_expenditure,Unsupported Training Expenses
+Kirinyaga,374,financial_statements,pending_bills,Lack of Age Analysis for Accounts Payables
+Kirinyaga,375,financial_statements,financial_reporting,Non-Disclosure of Bank Balances
+Kirinyaga,376,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kirinyaga,377.1,lawfulness,wage_bill_payroll,Non-Adherence to Fiscal Responsibility Principle on Wage Bill
+Kirinyaga,377.2,lawfulness,wage_bill_payroll,Non-Compliance with One-Third of Basic Salary Rule
+Kirinyaga,377.3,lawfulness,staffing_compliance,Irregular Engagement of Casual Workers
+Kirinyaga,377.4,lawfulness,staffing_compliance,"Non-Compliance With National Cohesion and Integration Act, 2008"
+Kirinyaga,378.1,lawfulness,projects,Construction of Three Storey Medical Complex in Kianyaga Sub-County Hospital
+Kirinyaga,378.2,lawfulness,projects,Construction of Three-Storey Medical Complex at Kimbimbi Sub County Hospital
+Kirinyaga,378.3,lawfulness,projects,Incomplete Ndaba Dispensary at Kagai Ward
+Kirinyaga,379,lawfulness,projects,Incomplete Hospital Management Information System
+Kirinyaga,380,lawfulness,unsupported_expenditure,Ineffective Utilization of Public Resources for Legal Expenditure
+Kirinyaga,381,lawfulness,projects,Delay in Construction of Fire Station Project
+Kirinyaga,382.1,lawfulness,projects,Irregularities in Proposed Construction of County Aggregation and Industrial Parks
+Kirinyaga,382.2,lawfulness,procurement,Irregularities in the Tender for Extra Works for Proposed Construction of County Aggregation and Industrial Parks
+Kirinyaga,383,lawfulness,pending_bills,Long Outstanding Pending Bills
+Kirinyaga,384,internal_controls,governance_controls,Lack of Internal Audit Reports
+Kirinyaga,385,internal_controls,assets,Lack of Valuation Report and Ownership Documents
+Murang'a,386,financial_statements,financial_reporting,Variance Between the Statement of Receipts and Payments and Integrated Financial Management Information System (IFMIS) Vote Book
+Murang'a,387,financial_statements,pending_bills,Unreconciled Pending Bills Records
+Murang'a,388,financial_statements,projects,"Unsupported Expenditure on Hospitality, Supplies and Services"
+Murang'a,389,financial_statements,budget_execution,Budgetary Control and Performance
+Murang'a,390.1,lawfulness,staffing_compliance,Non-Compliance with Approved Staff Establishment
+Murang'a,390.2,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Murang'a,390.3,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of Basic Salary Rule
+Murang'a,390.4,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bill
+Murang'a,391,lawfulness,budget_execution,Failure to Adhere to Fiscal Responsibility Principles in Budget Allocation to the County Assembly
+Murang'a,392,lawfulness,cash_imprest_banking,Irregularities in Imprest Management
+Murang'a,393.1,lawfulness,projects,Poor Workmanship in the Construction of a Septic Tank
+Murang'a,393.2,lawfulness,projects,Project Complete but Not in Use - Mabae Dispensary
+Murang'a,394,lawfulness,statutory_deductions,Failure to Remit Donor Project Balances to the National Programme Account
+Murang'a,395,lawfulness,prior_year_matters,Failure to Implement Audit Recommendations
+Murang'a,396,internal_controls,assets,Lack of Asset Disposal Plan
+Kiambu,397,financial_statements,wage_bill_payroll,Payment of Salary Outside the Payroll System
+Kiambu,398,financial_statements,unsupported_expenditure,Irregular Payments of Use of Goods and Services
+Kiambu,399,financial_statements,financial_reporting,Misclassification of Expenditure - Acquisition of Assets
+Kiambu,400,financial_statements,procurement,Irregular Procurement of Supply and Delivery of Pharmaceuticals and Drugs
+Kiambu,401,financial_statements,unsupported_expenditure,Irregular Payment of Pending Bill
+Kiambu,402,financial_statements,budget_execution,Budgetary Control and Performance
+Kiambu,403,financial_statements,financial_reporting,High Rate of Contingent Liabilities
+Kiambu,404,financial_statements,prior_year_matters,Unresolved Prior Year Audit Issues
+Kiambu,405.1,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principles
+Kiambu,405.2,lawfulness,statutory_deductions,Late Remittance of Statutory Deductions
+Kiambu,405.3,lawfulness,wage_bill_payroll,Unapproved Payroll Data
+Kiambu,405.4,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Kiambu,405.5,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Basic Salary Rule
+Kiambu,405.6,lawfulness,staffing_compliance,Failure to Follow Career Progression Guidelines
+Kiambu,405.7,lawfulness,staffing_compliance,Employment of Revenue Officers on Casual Basis
+Kiambu,406.2,lawfulness,projects,Payment for Supply and Delivery of General Office Stationery
+Kiambu,406.3,lawfulness,procurement,Procurement of Repair and Maintenance of Motor Vehicles
+Kiambu,406.4,lawfulness,projects,Delay in the Construction of a Perimeter Wall at Ruiru Hospital
+Kiambu,406.5,lawfulness,procurement,Irregular Procurement of School Feeding Programme
+Kiambu,406.6,lawfulness,procurement,Award of Contract for Repairs and Servicing of Motor Vehicles
+Kiambu,406.7,lawfulness,assets,Inconsistencies in Repairs and Servicing of Motor Vehicles
+Kiambu,406.8,lawfulness,unsupported_expenditure,Irregularities in Partitioning of Boardroom
+Kiambu,406.9,lawfulness,procurement,Irregular Use of Quotation in Procurement of Goods and Services
+Kiambu,407,lawfulness,projects,Irregular Supply of Gravel to Burugu - Kinale Level 3 Hospital
+Kiambu,408,lawfulness,procurement,Irregular Award of Contracts
+Kiambu,409,lawfulness,procurement,Inconsistencies in Procurement Documents
+Kiambu,410,lawfulness,procurement,Irregular Variation of Contract
+Kiambu,411.1,lawfulness,procurement,Award of Contract for the Serialization of Oxygen Cylinders
+Kiambu,411.2,lawfulness,projects,Construction of Level III Health Facility in Gitothua Ward
+Kiambu,411.3,lawfulness,projects,Construction of Level IV Hospital at Gachororo
+Kiambu,411.4,lawfulness,procurement,Irregular Procurement of Refurbishment of Ambulances
+Kiambu,411.5,lawfulness,wage_bill_payroll,Overpayment on Rehabilitation Works at Gachika Dispensary
+Kiambu,412.1,lawfulness,projects,Proposed Construction of Model Twin ECDE Classroom with Offices and Toilet Block
+Kiambu,412.2,lawfulness,procurement,Unclear Terms of Agreements
+Kiambu,412.3,lawfulness,procurement,"Procurement, Supply and Delivery of Play Stations - Education"
+Kiambu,413.1,lawfulness,unsupported_expenditure,Advance Payments
+Kiambu,413.2,lawfulness,procurement,Procurement and Implementation of Ngoliba Water Project
+Kiambu,413.3,lawfulness,projects,Unsupported Supply and Delivery of Material
+Kiambu,413.4,lawfulness,procurement,"Direct Procurement of Chicks, Seedlings and Napier Grass"
+Kiambu,414,lawfulness,procurement,Non-Implementation of Annual Procurement Plan Reports
+Kiambu,415,lawfulness,cash_imprest_banking,Irregular Operation of Bank Accounts in Commercial Banks
+Kiambu,416.1,lawfulness,unsupported_expenditure,Irregular Expenditure
+Kiambu,416.2,lawfulness,governance_controls,Payment of Staff Training on Enterprise Resource Planning System
+Kiambu,417,lawfulness,other,Inconsistencies in Paying for Monthly Internet and Secure Network Solutions
+Kiambu,418.1,lawfulness,projects,Rehabilitation Works
+Kiambu,418.2,lawfulness,procurement,Signing of Contract
+Kiambu,419.1,lawfulness,projects,Payment for Construction and Rehabilitation of Kimunyu – Thirika Access Road
+Kiambu,419.2,lawfulness,projects,"Rehabilitation of Isiolo, Bamako Langata Roads"
+Kiambu,419.3,lawfulness,projects,"Supply, Installation and Commission of Streetlights"
+Kiambu,419.4,lawfulness,projects,"Construction of Workshop, Offices and Fencing at Kanyoni VTC"
+Kiambu,420,lawfulness,transfers_grants,Subscriptions to the Council of Governors
+Kiambu,421,lawfulness,budget_execution,Non-Compliance with the Law on Development Expenditure
+Kiambu,422,internal_controls,governance_controls,Lack of Information Communication Technology Policy and Steering Committee
+Kiambu,423,internal_controls,governance_controls,Lack of Independence of the Internal Audit Function
+Kiambu,424,internal_controls,governance_controls,Non-Compliance with Statutory Meeting Frequency by the Audit Committee
+Kiambu,425,internal_controls,revenue,Weaknesses in Garbage Collection Management
+Kiambu,426.1,internal_controls,assets,"Failure to Identify, Verify and Validate Assets of Defunct Local Authorities"
+Kiambu,426.2,internal_controls,assets,Lack of Assets Management Unit in the County Executive
+Kiambu,426.3,internal_controls,governance_controls,Lack of Fleet Management System
+Kiambu,426.4,internal_controls,assets,Land Without Ownership Documents
+Kiambu,427,internal_controls,procurement,Non-Implementation of E-Procurement System
+Turkana,428,financial_statements,assets,Non-Inclusion of Assets of Defunct Local Authorities
+Turkana,429,financial_statements,budget_execution,Budgetary Control and Performance
+Turkana,430,financial_statements,budget_execution,Under Absorption of Other Grants and Transfers
+Turkana,431,financial_statements,pending_bills,Pending Accounts Payables
+Turkana,432,financial_statements,budget_execution,Delay in Exchequer Releases
+Turkana,433,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Turkana,434,financial_statements,wage_bill_payroll,Non-Compliance with One-Third of Basic Salary Rule
+Turkana,435,financial_statements,staffing_compliance,"Non-Compliance with County Governments Act, 2012 and National Cohesion and Integration Act, 2008"
+Turkana,436,financial_statements,cash_imprest_banking,Unsurrendered Imprest
+Turkana,437,financial_statements,projects,Idle Cash in Bank for County Aggregation and Industrial Park
+Turkana,438,financial_statements,projects,Purchase and Installation of High Mast Lighting within Lodwar Municipality
+Turkana,439,financial_statements,projects,Incomplete Construction of Naakot Outpatient Dispensary
+Turkana,440,financial_statements,projects,Incomplete Construction of Nasura Dispensary
+Turkana,441,financial_statements,projects,Delay in Supply and Installation of Reverse Osmosis Plant
+Turkana,442,financial_statements,projects,Incomplete Construction of Gate and Fencing at Kakuma Stadium
+Turkana,443,financial_statements,projects,Delay in Settlement of Legal Cases
+Turkana,444.1,financial_statements,projects,Stalled Completion of Kataboi Eco Lodge
+Turkana,444.2,financial_statements,projects,Stalled Construction of Plastic Re-Use Facility
+Turkana,444.3,financial_statements,projects,Construction of Kalokol Resource Centre
+Turkana,444.4,financial_statements,projects,Delay in Completion of Turkana County Headquarters Building
+Turkana,444.5,financial_statements,projects,Stalled Proposed Construction of Governor’s Residence
+Turkana,444.6,financial_statements,projects,Stalled Construction of Modern Business Centre Located in Lodwar Municipality
+Turkana,445,financial_statements,projects,Project Implementation Status
+Turkana,446,internal_controls,assets,Lack of Non-Current Assets Register
+Turkana,447.1,internal_controls,governance_controls,Weaknesses in Information and Communication Technology Controls
+Turkana,447.2,internal_controls,governance_controls,Physical and Environmental Weaknesses over the ICT and E-government Controls
+West Pokot,448,financial_statements,budget_execution,Inaccuracies in Exchequer Releases
+West Pokot,449,financial_statements,financial_reporting,Inaccuracies in Transfers to Other Government Entities
+West Pokot,450,financial_statements,revenue,Unsupported Own Source Revenue
+West Pokot,451,financial_statements,budget_execution,Budgetary Control and Performance
+West Pokot,452,financial_statements,pending_bills,Pending Accounts Payables
+West Pokot,453,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+West Pokot,454,lawfulness,projects,Completed but Unutilized Projects
+West Pokot,455,lawfulness,projects,Stalled Construction of a Male Ward at Kacheliba Sub-county Hospital
+West Pokot,456,lawfulness,projects,Stalled Completion of Pkopoch Tourist Hotel and Hospitality Development Centre
+West Pokot,457,lawfulness,projects,Stalled Completion of Ladies Hostel at Chesta Teachers Training College
+West Pokot,458,lawfulness,projects,Stalled Completion of Education Administration Office Block in Kapenguria
+West Pokot,459,lawfulness,projects,Delay in Completion of Construction of Governor’s Office Complex
+West Pokot,460,lawfulness,procurement,Partial Implementation of the E-Procurement System
+West Pokot,461,lawfulness,wage_bill_payroll,Non-Compliance with Law on Fiscal Responsibility Relating to Wage Bill
+West Pokot,462,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Basic Salary Rule
+West Pokot,463,lawfulness,procurement,Failure to Publish and Publicize Tenders and Contracts
+West Pokot,464,lawfulness,budget_execution,Irregular Commitment of Funds
+West Pokot,465,lawfulness,staffing_compliance,Non-Compliance with Law on Staff Ethnic Composition
+West Pokot,466,internal_controls,other,Lack of Valuation Roll
+West Pokot,467,internal_controls,governance_controls,Internal and External Performance Appraisal on the Internal Audit Department
+West Pokot,468,internal_controls,governance_controls,Lack of Enforcement of Internal Audit Recommendations
+Samburu,469,financial_statements,financial_reporting,Inaccuracies in Cash and Cash Equivalents
+Samburu,470,financial_statements,budget_execution,Budgetary Control and Performance
+Samburu,471,financial_statements,budget_execution,Late Exchequer Releases
+Samburu,472,financial_statements,pending_bills,Pending Bills Not Paid as First Charge
+Samburu,473,financial_statements,prior_year_matters,Unresolved Prior Year Audit Matters
+Samburu,474.1,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibilities on Wage Bill
+Samburu,474.2,lawfulness,staffing_compliance,Irregular Staff Recruitment
+Samburu,474.3,lawfulness,wage_bill_payroll,Salaries Paid Outside Integrated Payroll and Personnel Database System
+Samburu,474.4,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Samburu,474.5,lawfulness,staffing_compliance,Non-Compliance with Guidelines on Acting Positions
+Samburu,474.6,lawfulness,staffing_compliance,Irregular Engagement of Casuals
+Samburu,474.7,lawfulness,statutory_deductions,Non-Remittance of Statutory Deductions
+Samburu,475.1,lawfulness,staffing_compliance,Inadequacies in the Use of Framework Contracting
+Samburu,475.2,lawfulness,unsupported_expenditure,Irregular in the Management of Training Expenses
+Samburu,475.3,lawfulness,transfers_grants,Irregular Payments to Council of Governors and Frontier Counties Development Council
+Samburu,475.4,lawfulness,unsupported_expenditure,Irregular Supply of Learning and Playing Materials to ECDE Schools
+Samburu,475.5,lawfulness,budget_execution,Irregular Late Commitments
+Samburu,476.1,lawfulness,transfers_grants,Emergency Fund
+Samburu,476.2,lawfulness,other,Municipality of Maralal
+Samburu,477.1,lawfulness,projects,Stalled Construction of Inpatient Block at Samburu County Referral Hospital
+Samburu,477.2.1,lawfulness,unsupported_expenditure,Irregular Fencing Works
+Samburu,477.2.2,lawfulness,budget_execution,Insufficient Budgetary Allocation for the Construction of Latrines
+Samburu,477.3,lawfulness,projects,Stalled Construction of Governor’s Official Residence
+Samburu,477.4,lawfulness,projects,Inadequate Inspection of Roads Project
+Samburu,477.5,lawfulness,projects,Delayed Utilization of Maralal Municipality Retail Market
+Samburu,477.6,lawfulness,projects,Irregular Implementation of Water Projects
+Samburu,477.7,lawfulness,procurement,Irregular Procurement of Breeding Stock
+Samburu,477.8,lawfulness,procurement,Irregular Procurement of Mobile Phones and Laptops
+Samburu,478,lawfulness,projects,Unutilized Projects
+Samburu,479,lawfulness,cash_imprest_banking,Long Outstanding Imprests
+Samburu,480,lawfulness,budget_execution,Irregular Commitments of Equalization Funds
+Samburu,481,internal_controls,governance_controls,Lack of Risk Management Policy
+Samburu,482,internal_controls,governance_controls,Weaknesses in Internal Audit
+Trans Nzoia,483,financial_statements,financial_reporting,Unsupported Cash and Cash Equivalents
+Trans Nzoia,484,financial_statements,budget_execution,Inaccuracies in Exchequer Releases
+Trans Nzoia,485,financial_statements,wage_bill_payroll,Inaccuracies in Compensation of Employees
+Trans Nzoia,486,financial_statements,unsupported_expenditure,Unsupported Acquisition of Assets
+Trans Nzoia,487,financial_statements,budget_execution,Budgetary Control and Performance
+Trans Nzoia,488,financial_statements,pending_bills,Pending Accounts Payables
+Trans Nzoia,489,lawfulness,financial_reporting,Non-Submission of Financial Statements for Audit
+Trans Nzoia,490,lawfulness,revenue,Irregular Termination of the County Revenue Collection System
+Trans Nzoia,491.1,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bills
+Trans Nzoia,491.2,lawfulness,unsupported_expenditure,Irregular Hiring of Temporary Employees
+Trans Nzoia,491.3,lawfulness,statutory_deductions,Non-Remittance of Statutory Dues
+Trans Nzoia,491.4,lawfulness,staffing_compliance,Irregular Recruitment of New Staff
+Trans Nzoia,491.5,lawfulness,wage_bill_payroll,Non-Compliance with One-Third Rule of Basic Salary
+Trans Nzoia,491.6,lawfulness,staffing_compliance,Non-Compliance with the Law on Staff Ethnic Composition
+Trans Nzoia,491.7,lawfulness,staffing_compliance,Non-Compliance with Law on Persons with Disabilities Reservations
+Trans Nzoia,492,lawfulness,budget_execution,Non-Compliance with Effective Citizen Participation in Budgeting
+Trans Nzoia,493,lawfulness,unsupported_expenditure,Irregular Award of Legal Services
+Trans Nzoia,494,lawfulness,unsupported_expenditure,Avoidable Expenditure on Interest Payments
+Trans Nzoia,495,lawfulness,other,Poor Implementation of School Feeding Program
+Trans Nzoia,496,lawfulness,projects,Incomplete Construction of the County’s Headquarters
+Trans Nzoia,497.1,lawfulness,projects,Incomplete Construction of Main Works
+Trans Nzoia,497.2,lawfulness,projects,Incomplete Construction of External Ancillary Works
+Trans Nzoia,498,lawfulness,projects,Delayed Completion of Construction of County Aggregation and Industrial Park
+Trans Nzoia,499,lawfulness,projects,Irregularities in the Construction of Mitume Fresh Produce Market
+Trans Nzoia,500,lawfulness,projects,Delayed Completion of the Construction of a Multi-Storey Business Complex
+Trans Nzoia,501,lawfulness,projects,Slow implementation of Rehabilitation and Modernization of Kenyatta Stadium
+Trans Nzoia,502,lawfulness,projects,Stalled Construction of Trans Nzoia Teaching and Referral Hospital
+Trans Nzoia,503,lawfulness,projects,Poor Implementation of the Matumbei - Kimothoni Water Project in Matumbei Ward
+Trans Nzoia,504,lawfulness,other,Unused Early Childhood Development Education Classrooms
+Trans Nzoia,505,lawfulness,projects,Poor Implementation of the Pipeline Extension at Kokwo - Khalwenge Water Project
+Trans Nzoia,506,lawfulness,projects,Poor Implementation of Pipeline Extension and Stalled Borehole at Mitume Usafi Estate
+Trans Nzoia,507,internal_controls,revenue,Inefficiencies in the New County Revenue Software Collection System
+Trans Nzoia,508,internal_controls,governance_controls,Lack of Risk Management Policy
+Trans Nzoia,509,internal_controls,assets,Lack of Fixed Assets Register
+Trans Nzoia,510,internal_controls,assets,Unrecorded Purchases of Land
+Trans Nzoia,511,internal_controls,governance_controls,Lack of Management Responses to Internal Audit Reports
+Uasin Gishu,512,financial_statements,financial_reporting,Variances Between Financial Statements Balances and IFMIS Reports
+Uasin Gishu,513.1,financial_statements,cash_imprest_banking,Unsupported Imprest Issued for Training
+Uasin Gishu,513.2,financial_statements,cash_imprest_banking,Unsupported Imprest for Medical Activities
+Uasin Gishu,513.3,financial_statements,projects,Unsupported Imprest Issued to Department of Roads
+Uasin Gishu,514,financial_statements,projects,Unsupported Health Expenses for Commissioning of Mama Rachel Maternity Hospital
+Uasin Gishu,515,financial_statements,unsupported_expenditure,"Unsupported Fuel, Oil and Lubricants"
+Uasin Gishu,516,financial_statements,financial_reporting,Unsupported and Misclassified Expenditure on Foreign Travel
+Uasin Gishu,517,financial_statements,pending_bills,Anomalies in Pending Bills
+Uasin Gishu,518,financial_statements,budget_execution,Budgetary Control and Performance
+Uasin Gishu,519,financial_statements,prior_year_matters,Unresolved Prior Years Audit Matters
+Uasin Gishu,520.1,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Uasin Gishu,520.2,lawfulness,staffing_compliance,Irregularities in Recruitment of Employees
+Uasin Gishu,520.3,lawfulness,wage_bill_payroll,Irregular Payment of Special House Allowance
+Uasin Gishu,520.4,lawfulness,wage_bill_payroll,Irregular Payment of Acting Allowance
+Uasin Gishu,520.5,lawfulness,wage_bill_payroll,Non-Compliance with a Third Rule on Salary Deductions
+Uasin Gishu,520.6,lawfulness,wage_bill_payroll,Payment of Early Childhood Development Education Teachers Outside IPPD
+Uasin Gishu,521.1,lawfulness,procurement,Irregular Procurement of Employee Insurance Covers
+Uasin Gishu,521.2,lawfulness,wage_bill_payroll,Unsupported Payment of Staff Medical Insurance Cover
+Uasin Gishu,522,lawfulness,other,Anomalies in Information Communication Technology Equipment
+Uasin Gishu,523.1,lawfulness,other,Late Disbursement of Funds to the Qualifying Health Facilities
+Uasin Gishu,523.2,lawfulness,other,Failure to Disburse Funds to the Facilities
+Uasin Gishu,523.3,lawfulness,financial_reporting,Outstanding Balances not Disbursed
+Uasin Gishu,523.4,lawfulness,other,Failure to Prepare Facility Quarterly Returns
+Uasin Gishu,524,lawfulness,procurement,Irregular Outsourcing of Consultancy Services
+Uasin Gishu,525.1,lawfulness,projects,Ziwa Sub-County Hospital
+Uasin Gishu,525.2,lawfulness,projects,Turbo Health Centre
+Uasin Gishu,525.3,lawfulness,projects,Ziwa Level (V) Hospital
+Uasin Gishu,525.4,lawfulness,projects,Renovation of Uasin Gishu District Hospital
+Uasin Gishu,526,lawfulness,projects,Irregularities in Construction of Civil Works Road Projects
+Uasin Gishu,527,lawfulness,projects,Irregularities in Rehabilitation of Civil Works
+Uasin Gishu,528,lawfulness,projects,Irregularities in Construction and Civil Works
+Uasin Gishu,529,lawfulness,projects,Prolonged Delays in Upgrading of 64 Stadium
+Uasin Gishu,530,lawfulness,procurement,Irregularities in Procurement of Mobile Phone and Laptop
+Uasin Gishu,531,lawfulness,projects,Irregular Extension of Consultancy Services in the Upgrading of 64 - Stadium
+Uasin Gishu,532,lawfulness,assets,Anomalies in Acquisition of Land
+Uasin Gishu,533,lawfulness,projects,Stalled Construction of Chebororwa Agricultural Training Centre Produce Stores
+Uasin Gishu,534,lawfulness,projects,Irregularities in Issuance of Certificates of Completion
+Uasin Gishu,535,lawfulness,other,Anomalies in Equipping the County Call Centre
+Uasin Gishu,536,lawfulness,unsupported_expenditure,Irregularities in the Purchase of Certified Seeds
+Uasin Gishu,537,lawfulness,unsupported_expenditure,Avoidable Legal Expenditure
+Uasin Gishu,538,internal_controls,other,Lack of Operational Secondary Power Backup
+Uasin Gishu,539,internal_controls,assets,Control Weaknesses in Assets Management
+Uasin Gishu,540,internal_controls,staffing_compliance,Deficiencies in Human Resource Management
+Uasin Gishu,541,internal_controls,governance_controls,Weaknesses in Information Communication Technology (ICT) Internal Control Environment
+Uasin Gishu,542,internal_controls,governance_controls,Lack of Risk Management Policy
+Uasin Gishu,543,internal_controls,governance_controls,Deficiencies in Operations of Audit Committee and Internal Audit
+Uasin Gishu,544,internal_controls,other,Lack of Updated Register for Information Communication Technology Assets
+Elgeyo/Marakwet,545,financial_statements,financial_reporting,Variances Between Financial Statements and IFMIS Records
+Elgeyo/Marakwet,546,financial_statements,financial_reporting,Unsupported Health Facilities Operational Bank Balances
+Elgeyo/Marakwet,547,financial_statements,pending_bills,Unsupported Pending Bills
+Elgeyo/Marakwet,548,financial_statements,unsupported_expenditure,Unsupported Expenditure on Legal Services
+Elgeyo/Marakwet,549,financial_statements,budget_execution,Budgetary Control and Performance
+Elgeyo/Marakwet,550,financial_statements,prior_year_matters,Unresolved Prior Year Audit Matters
+Elgeyo/Marakwet,551,lawfulness,budget_execution,Failure to Establish a County Budget and Economic Forum
+Elgeyo/Marakwet,552,lawfulness,budget_execution,Excessive Budgetary Allocation to the County Assembly
+Elgeyo/Marakwet,553,lawfulness,governance_controls,Failure to Operationalize the Office of the County Attorney
+Elgeyo/Marakwet,554,lawfulness,staffing_compliance,"Failure to Adhere to the National Cohesion and Integration Act, 2008"
+Elgeyo/Marakwet,555,lawfulness,financial_reporting,Non-submission of Financial Statements for Level 4 Hospitals
+Elgeyo/Marakwet,556,lawfulness,governance_controls,"Conflict of Laws - The Elgeyo/Marakwet Equitable Development Act, 2015"
+Elgeyo/Marakwet,557,lawfulness,transfers_grants,Conflict of Interest by Members of County Assembly on the County Executive Functions
+Elgeyo/Marakwet,558,lawfulness,projects,Partial Funding of Projects
+Elgeyo/Marakwet,559,lawfulness,wage_bill_payroll,Non-Compliance with the Fiscal Responsibility on Wage Bill
+Elgeyo/Marakwet,560,lawfulness,projects,Stalled Proposed Maintenance of Chepkerengoi Road in Sengwer Ward
+Elgeyo/Marakwet,561,lawfulness,transfers_grants,Irregular Funding of National Government Functions
+Elgeyo/Marakwet,562,lawfulness,unsupported_expenditure,Irregular Payment of College Fees for Medical Training Students
+Elgeyo/Marakwet,563.1,lawfulness,projects,Completed Projects not in Use
+Elgeyo/Marakwet,563.2,lawfulness,projects,Completed Projects with Poor Workmanship
+Elgeyo/Marakwet,563.3,lawfulness,projects,Abandoned/Stalled Projects
+Elgeyo/Marakwet,563.4,lawfulness,projects,Projects Without Ownership Documents
+Elgeyo/Marakwet,564,lawfulness,wage_bill_payroll,Non-Adherence to One Third Pay Policy
+Elgeyo/Marakwet,565.1,lawfulness,other,Lack of Conceptual Framework of Program
+Elgeyo/Marakwet,565.2,lawfulness,projects,Projects Funded Without Assessment
+Elgeyo/Marakwet,565.3,lawfulness,other,Lack of Capacity Building for Program
+Elgeyo/Marakwet,565.4,lawfulness,other,Absence of a Well Laid Monitoring and Evaluation Framework
+Elgeyo/Marakwet,565.5,lawfulness,projects,Failure to Follow up on Funded Projects
+Elgeyo/Marakwet,566,internal_controls,staffing_compliance,Understaffing of Internal Audit Department
+Elgeyo/Marakwet,567.1,internal_controls,other,Operational Weaknesses
+Elgeyo/Marakwet,567.2,internal_controls,governance_controls,Appointment of the Audit Committee and Workplans
+Elgeyo/Marakwet,567.3,internal_controls,governance_controls,Quality Review and Capacity Building of Audit Committee
+Elgeyo/Marakwet,567.4,internal_controls,governance_controls,Failure to Review Audit Reports by the Audit Committee
+Elgeyo/Marakwet,568,internal_controls,governance_controls,Information and Communication Technology Controls and Data Environment
+Nandi,569,financial_statements,financial_reporting,Inaccuracies in Financial Statements
+Nandi,570,financial_statements,wage_bill_payroll,Un-Reconciled Salary Arrears Payments
+Nandi,571,financial_statements,transfers_grants,Unsupported Transfers to Youth Operation Account
+Nandi,572,financial_statements,financial_reporting,Unsupported Cash and Cash Equivalents
+Nandi,573,financial_statements,financial_reporting,Voided Payments and Purchase Orders in IFMIS
+Nandi,574,financial_statements,financial_reporting,Inaccuracies in Imprests and Advances
+Nandi,575,financial_statements,financial_reporting,Unexplained Variances with Prior Year Comparative Amounts
+Nandi,576,financial_statements,pending_bills,Payment of Pending Bills Not Previously Disclosed
+Nandi,577,financial_statements,budget_execution,Budgetary Control and Performance
+Nandi,578,financial_statements,prior_year_matters,Unresolved Prior Years Audit Matters
+Nandi,579,lawfulness,financial_reporting,Non-Compliance with the Public Sector Accounting Standards Board Reporting Template
+Nandi,580.1,lawfulness,other,Employees with No Personal Files
+Nandi,580.2,lawfulness,wage_bill_payroll,Employees on Payroll Beyond the Mandatory Retirement Age
+Nandi,580.3,lawfulness,staffing_compliance,Irregular Appointment and Promotion of Senior Officers
+Nandi,580.4,lawfulness,staffing_compliance,Unprocedural Hiring of Casual Workers
+Nandi,580.5,lawfulness,wage_bill_payroll,Staff Paid in Both IPPD and Manual Payrolls
+Nandi,580.6,lawfulness,wage_bill_payroll,Payment of Salaries Outside IPPD
+Nandi,580.7,lawfulness,wage_bill_payroll,"Failure to Provide IPPD Payroll for September, 2023"
+Nandi,580.8,lawfulness,wage_bill_payroll,Un-authorized Payment of Allowances
+Nandi,580.9,lawfulness,wage_bill_payroll,Un-authorized Payment of Hardship Allowance
+Nandi,580.10,lawfulness,statutory_deductions,Non-Remittance of Payroll Deductions
+Nandi,580.11,lawfulness,wage_bill_payroll,Irregular Payment of Emergency Call Allowance
+Nandi,580.12,lawfulness,wage_bill_payroll,Irregular Payment of Monthly Salary to Administration Police Officers
+Nandi,580.13,lawfulness,wage_bill_payroll,Failure to Comply with One-Third Rule on Basic Pay
+Nandi,580.14,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Nandi,581.1,lawfulness,unsupported_expenditure,Irregular Foreign Travel Expenses on Caucus Meetings
+Nandi,581.2,lawfulness,statutory_deductions,Failure to Remit National Industrial Training Authority (NITA) Training Levy
+Nandi,581.3,lawfulness,governance_controls,Lack of Policy on Car Hire Services
+Nandi,581.4,lawfulness,transfers_grants,Irregular Subscriptions to Council of Governors
+Nandi,581.5,lawfulness,procurement,Outsourcing of Legal Services
+Nandi,581.6,lawfulness,procurement,Irregularities in Procurement of Fuel and Lubricants
+Nandi,582,lawfulness,projects,Ineligible Expenditure Under Kenya Informal Settlement Improvement Project (KISIP 2)
+Nandi,583.1,lawfulness,projects,Irregularities in Construction of Nandi County Aggregation and Industrial Park
+Nandi,583.2,lawfulness,projects,Delay in Completion of Construction of Avocado Aggregation Center
+Nandi,583.3,lawfulness,projects,Irregularities in Proposed Construction of Perimeter Wall and External Works for the New Governor’s Office
+Nandi,583.4,lawfulness,projects,Irregularities in Construction of Nandi Cooperative Creameries Kabiyet Phase III
+Nandi,583.5,lawfulness,projects,Incomplete Proposed Constuction of Modern Atheletic Training Camp in Kabsabet
+Nandi,583.6,lawfulness,projects,Stalled Proposed Completion Works at Kapsengere Hospital Phase II
+Nandi,583.7,lawfulness,projects,Unsupported Construction of Kobujoi Sub-County Hospital
+Nandi,583.8,lawfulness,projects,Delay in Construction of Mother and Child Hospital at County Referral
+Nandi,583.9,lawfulness,projects,Incomplete Construction of the Governor’s Office Building - Nandi County Headquarters
+Nandi,583.10,lawfulness,procurement,"Unconfirmed Variation for the Proposed Construction of a Fresh Produce Market at Jua Kali Area, Kapsabet Town"
+Nandi,583.11,lawfulness,projects,Delay in Completion Works Phase II for Chepterwai Sub-County Hospital
+Nandi,583.12,lawfulness,projects,Delay in Operationalization of Kenya Devolution Support Project (KDSP) Funded Coffee Mill Project
+Nandi,583.13,lawfulness,projects,Delay in Operationalization of Nandi County Textile and Apparel Unit
+Nandi,583.14,lawfulness,projects,Unconfirmed Fuel Expenses on Road Works by County Machinery
+Nandi,583.15,lawfulness,other,Unconfirmed Purchase of Office Furniture and General Equipment
+Nandi,584,lawfulness,projects,Unconfirmed Roads Projects
+Nandi,585,lawfulness,financial_reporting,Unsubmitted Financial Statements for Level-Four Hospitals
+Nandi,586,internal_controls,assets,Lack of Updated Fixed Assets Register and Non-Disposal of Obsolete Assets
+Nandi,587,internal_controls,other,Failure to Develop Organizational Chart
+Nandi,588,internal_controls,revenue,Weak Controls in the Processing of Payments
+Nandi,589,internal_controls,governance_controls,Lack of Independent Internal Audit Function
+Nandi,590,internal_controls,governance_controls,Lack of Audit Committee Quarterly Meetings
+Baringo,591,financial_statements,financial_reporting,Inaccurate Non-Current Assets
+Baringo,592,financial_statements,financial_reporting,Variances Between the Financial Statements and Integrated Financial Management Information System Reports
+Baringo,593,financial_statements,assets,Unsupported Routine Maintenance of Vehicles and Other Transport Equipment Expenditure
+Baringo,594,financial_statements,cash_imprest_banking,Unreported Bank Accounts
+Baringo,595,financial_statements,projects,Unauthorized and Unutilized Water Projects
+Baringo,596,financial_statements,unsupported_expenditure,Unsupported Legal Expenses
+Baringo,597,financial_statements,budget_execution,Budgetary Control and Performance
+Baringo,598,financial_statements,pending_bills,Unreconciled Pending Bills
+Baringo,599,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Baringo,600,lawfulness,financial_reporting,Non-Compliance with the Public Sector Accounting Standards Board Requirements
+Baringo,601,lawfulness,other,Implementation of Recommendations by Legislative Committees
+Baringo,602,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of the Basic Salary Rule
+Baringo,603,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility - Wage Bill
+Baringo,604,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Baringo,605,lawfulness,staffing_compliance,Irregular Engagement of Casual Employees
+Baringo,606,lawfulness,projects,Irregular Contract on Construction of Market Sheds and Stalls at Kapsoo
+Baringo,607,lawfulness,projects,Irregular Contract on Installation of Floodlights
+Baringo,608,lawfulness,projects,Stalled or Delayed Health Projects
+Baringo,609,lawfulness,projects,Delayed Implementation of Infrastructure Projects
+Baringo,610,lawfulness,projects,Incomplete Roads Projects Implementation Status Reports
+Baringo,611,lawfulness,projects,Incomplete Referral Hospital Surgical Block
+Baringo,612,lawfulness,procurement,"Unsupported Procurement of Certified Seeds, Breeding Stock and Live Animals"
+Baringo,613,lawfulness,other,Non-Compliance with the Climate Regulations
+Baringo,614,lawfulness,financial_reporting,Unclaimed Deposits
+Baringo,615,internal_controls,governance_controls,Internal Audit Function and Audit Committee Control Weaknesses
+Laikipia,616,financial_statements,unsupported_expenditure,"Unsupported Payments on Supply of Fuel, Oil and Lubricants"
+Laikipia,617,financial_statements,financial_reporting,Variances on Basic Wages for Temporary Employees
+Laikipia,618,financial_statements,staffing_compliance,Misclassification of Expenditure - Casual Workers
+Laikipia,619,financial_statements,budget_execution,Budgetary Control and Performance
+Laikipia,620,financial_statements,budget_execution,Late Exchequer Releases
+Laikipia,621,financial_statements,prior_year_matters,Unresolved Prior-Year Issues
+Laikipia,622,lawfulness,financial_reporting,Failure to Prepare and Submit Financial Statements for Level 4 Hospitals
+Laikipia,623.1,lawfulness,unsupported_expenditure,Over-Expenditure on Temporary Employees’ Wages
+Laikipia,623.2,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bill
+Laikipia,623.3,lawfulness,wage_bill_payroll,Non-Compliance with a Third of Basic Salary Rule
+Laikipia,623.4,lawfulness,staffing_compliance,Non-Compliance with Regulation and Guidelines on Acting Positions
+Laikipia,623.5,lawfulness,staffing_compliance,Non-Compliance to the Law on Staff Ethnic Composition
+Laikipia,624,lawfulness,procurement,Irregularities in the Procurement and Delivery of Dialysis Equipment
+Laikipia,625,lawfulness,procurement,Irregularities in Procurement and Payment for ICT Equipment
+Laikipia,626,lawfulness,procurement,Irregular Procurement of Internet Services
+Laikipia,627,lawfulness,transfers_grants,Irregular Payment to the Council of Governors
+Laikipia,628,lawfulness,wage_bill_payroll,Irregular Payment of Allowances
+Laikipia,629,lawfulness,projects,Unsupported Expenditure on the Supply and Delivery of Tyres
+Laikipia,630,lawfulness,pending_bills,Pending Bills Not Paid as First Charge
+Laikipia,631,lawfulness,budget_execution,Irregular Commitments for Supply of Goods and Services
+Laikipia,632,lawfulness,statutory_deductions,Unremitted Statutory Deductions
+Laikipia,633,lawfulness,procurement,Failure to Utilize Fully on the E-Procurement Platform
+Laikipia,634.1,internal_controls,governance_controls,Ineffective Internal Audit Department
+Laikipia,634.2,internal_controls,governance_controls,Action on Internal and External Audit Reports by the Audit Committee
+Laikipia,635,internal_controls,wage_bill_payroll,Payment of Staff Outside the Integrated Personnel and Payroll Database
+Laikipia,636.1,internal_controls,assets,Lack of Land and Buildings’ Register
+Laikipia,636.2,internal_controls,assets,Failure to Tag Assets
+Laikipia,636.3,internal_controls,assets,Non-disposal of Obsolete and Unserviceable Assets
+Laikipia,636.4,internal_controls,assets,Lack of Ownership Documents and Failure to Maintain Asset Register in the Prescribed Format
+Nakuru,637,financial_statements,financial_reporting,Undisclosed Decrease in Retention Money
+Nakuru,638,financial_statements,wage_bill_payroll,Inaccuracies in the Compensation of Employees
+Nakuru,639.1,financial_statements,unsupported_expenditure,Unsupported Expenditure on Domestic Travel and Subsistence
+Nakuru,639.2,financial_statements,unsupported_expenditure,Unsupported Training Expenses
+Nakuru,640.1,financial_statements,financial_reporting,Misclassification of Foreign Travel and Subsistence Expenditure
+Nakuru,640.2,financial_statements,financial_reporting,Misclassification of Routine Maintenance-Other Assets Expenditure
+Nakuru,640.3,financial_statements,financial_reporting,Misclassification Purchase of Office Furniture and General Equipment Expenses
+Nakuru,640.4,financial_statements,financial_reporting,Unconfirmed Cash and Bank Balances
+Nakuru,640.5,financial_statements,financial_reporting,Inaccuracies In the Summary of Non-Current Assets Register
+Nakuru,641,financial_statements,financial_reporting,Voided Transactions
+Nakuru,642,financial_statements,unsupported_expenditure,Unsupported Legal Fees
+Nakuru,643,financial_statements,budget_execution,Budgetary Control and Performance
+Nakuru,644,financial_statements,pending_bills,Authenticity of Pending Bills
+Nakuru,645,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Nakuru,646,lawfulness,projects,Project Implementation
+Nakuru,647,lawfulness,financial_reporting,Failure to Disclose Contingent Liabilities
+Nakuru,648,lawfulness,projects,Delay in the Construction of Treasury Headquarters
+Nakuru,649,lawfulness,assets,Acquisition of Land by the Department of Lands
+Nakuru,650,lawfulness,projects,Project Verification - Department of Water and Irrigation
+Nakuru,651,lawfulness,projects,"Implementation of Contracts – Department of Youth, Gender, Sports and Social Services"
+Nakuru,652.1,lawfulness,projects,Menengai and Kiamaina Water Project
+Nakuru,652.2,lawfulness,projects,Rapland Water Project
+Nakuru,653,lawfulness,projects,Lack of Feasibility Study for the Construction of County Aggregation and Industrial Park
+Nakuru,654,lawfulness,projects,Failure to Utilize Completed Projects
+Nakuru,655,lawfulness,procurement,Irregular Procurement of Drugs and Medical Supplies
+Nakuru,656,lawfulness,projects,Proposed Construction of Outpatient Block at Njoro Level 4 Hospital
+Nakuru,657,lawfulness,wage_bill_payroll,Irregular Payment of Salaries Outside the Integrated Payroll and Personnel Database
+Nakuru,658,lawfulness,staffing_compliance,Non-Compliance with Law on Recruitment of Staff Living with Disabilities
+Nakuru,659,lawfulness,staffing_compliance,Irregular Engagement of Casuals
+Nakuru,660,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Nakuru,661,lawfulness,wage_bill_payroll,Payroll Deductions in Excess of Two-thirds of Basic Pay
+Nakuru,662,lawfulness,cash_imprest_banking,Irregular Operation of Accounts in Commercial Banks
+Nakuru,663,lawfulness,staffing_compliance,Retention of Employees Beyond the Mandatory Retirement Age
+Nakuru,664,lawfulness,assets,Assets Without Ownership Documents
+Nakuru,665,lawfulness,projects,"Supply, Installation and Commissioning of the Revenue Management System"
+Nakuru,666,lawfulness,projects,Construction of High-Altitude Training Facility Keringet Sports Center
+Nakuru,667,lawfulness,staffing_compliance,Failure to Establish Departmental Training Committees
+Nakuru,668,lawfulness,wage_bill_payroll,Compensation of Employees Beyond the Set Threshold
+Nakuru,669,internal_controls,governance_controls,Lack of a Fraud Policy
+Nakuru,670,internal_controls,governance_controls,Non-Establishment of an Audit Committee
+Nakuru,671,internal_controls,governance_controls,Lack of Risk and Disaster Management Policy
+Nakuru,672,internal_controls,other,Non-Compliance with Climate Change Regulations
+Nakuru,673,internal_controls,assets,Lack of an Inventory Management System for the Health Stores
+Nakuru,674,internal_controls,projects,Closure of Nakuru War Memorial Hospital
+Narok,675,financial_statements,pending_bills,Inaccuracies in Pending Accounts Payable
+Narok,676,financial_statements,assets,Unsupported Expenditure on Tagging of Rhinos
+Narok,677,financial_statements,budget_execution,Unsupported Reallocation of Expenditure
+Narok,678,financial_statements,unsupported_expenditure,Unsupported Payments to Contractors
+Narok,679,financial_statements,budget_execution,Budgetary Control and Performance
+Narok,680,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Narok,681,lawfulness,unsupported_expenditure,Unapproved Legal Fees
+Narok,682,lawfulness,projects,Irregular Funding of National Government Projects
+Narok,683,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of Basic Salary Rule
+Narok,684,lawfulness,staffing_compliance,Irregular Recruitment of Staff
+Narok,685,lawfulness,unsupported_expenditure,Irregular Secondment of Employees
+Narok,686,lawfulness,staffing_compliance,Non-Compliance with the Law on Staff Ethnic Composition
+Narok,687,lawfulness,procurement,Non-Reservation of Procurements to Disadvantaged Groups
+Narok,688,lawfulness,unsupported_expenditure,Irregular Hire of Ambulance Services
+Narok,689,lawfulness,projects,Delayed Completion of Narok County Referral Hospital Block and New Narok County Medical School
+Narok,690,lawfulness,projects,Supply and Delivery of Earth Moving Equipment and Machinery
+Narok,691,lawfulness,budget_execution,Lack of Effective Citizen Participation in Planning and Budgeting
+Narok,692,lawfulness,transfers_grants,Failure to Establish County Climate Change Fund
+Narok,693,lawfulness,statutory_deductions,Unremitted Retirement Benefits Contributions
+Narok,694,lawfulness,transfers_grants,Irregular Payments to Council of Governors
+Narok,695,lawfulness,unsupported_expenditure,Payment of Avoidable Interests
+Narok,696,lawfulness,transfers_grants,Irregular Transfer of Funds to Narok Kajiado Economic Block
+Narok,697,lawfulness,statutory_deductions,Irregular Grants to Narok Water and Sanitation Company Limited
+Narok,698,lawfulness,cash_imprest_banking,Irregular Operation of Accounts in Commercial Banks
+Narok,699,internal_controls,wage_bill_payroll,Payment of Salaries Through Manual System
+Narok,700,internal_controls,governance_controls,Lack of an Audit Committee and Effective Internal Audit Function
+Narok,701,internal_controls,governance_controls,Lack of Updated Register of Assets for ICT Equipment
+Narok,702,internal_controls,governance_controls,Lack of Fraud and Risk Management Strategies
+Narok,703,internal_controls,governance_controls,Weak Information and Communication Technology Controls
+Narok,704,internal_controls,other,Failure to Recover Advanced Payment from Contractor
+Narok,705,internal_controls,assets,Obsolete and Unserviceable Assets
+Kajiado,706,financial_statements,wage_bill_payroll,Variances Between the Compensation of Employees Amount and Payroll
+Kajiado,707,financial_statements,unsupported_expenditure,Unsupported Prior Year Adjustment
+Kajiado,708,financial_statements,budget_execution,Budgetary Control and Performance
+Kajiado,709,financial_statements,pending_bills,Non-Disclosure of Pending Bills
+Kajiado,710,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kajiado,711,lawfulness,unsupported_expenditure,Unsupported Contractual Services
+Kajiado,712,lawfulness,unsupported_expenditure,Irregular Payment of Transaction Fee and Commission
+Kajiado,713,lawfulness,financial_reporting,Unexplained Voided Transactions
+Kajiado,714.1,lawfulness,projects,Baraka Sixers Road
+Kajiado,714.2,lawfulness,projects,Construction of Olkatetema Footbridge
+Kajiado,714.3,lawfulness,projects,Construction of Acacia Feeder Road
+Kajiado,714.4,lawfulness,projects,Construction of Green Valley-Parkview SDA Road
+Kajiado,714.5,lawfulness,other,Nkaimurunya Primary School
+Kajiado,715,lawfulness,other,"Non-Operationalization of Municipalities of Kajiado, Ngong and Kitengela"
+Kajiado,716,lawfulness,revenue,Long Outstanding Revenue
+Kajiado,717,lawfulness,unsupported_expenditure,Irregular Payment of Legal Expenses
+Kajiado,718,lawfulness,wage_bill_payroll,Non-Compliance with the Law on Fiscal Responsibility on Wage Bill
+Kajiado,719,lawfulness,staffing_compliance,Non-Compliance with the Laws on Staff Ethnic and Persons Living with Disability
+Kajiado,720,lawfulness,staffing_compliance,Lack of an Approved Staff Establishment
+Kajiado,721,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third of Basic Salary Rule
+Kajiado,722,lawfulness,assets,Payment for Undelivered Motor Vehicle
+Kajiado,723,internal_controls,governance_controls,Expiry of the Term of Audit Committee
+Kajiado,724,internal_controls,governance_controls,Lack of Information Communication Technology and Data Recovery Policies
+Kajiado,725,internal_controls,projects,Incomplete Summary of Non-Current Asset Register
+Kajiado,726,internal_controls,governance_controls,Lack of Risk Management Policy and a Business Continuity Plan
+Kericho,727,financial_statements,financial_reporting,Variance Between Financial Statements and IFMIS Payment Details
+Kericho,728,financial_statements,unsupported_expenditure,Unsupported Foreign Travel and Subsistence
+Kericho,729,financial_statements,assets,Unsupported Payments for Insurance Services
+Kericho,730,financial_statements,financial_reporting,Unsupported Deposits and Retentions
+Kericho,731,financial_statements,wage_bill_payroll,Unsupported Domestic Travel and Subsistence Allowance
+Kericho,732,financial_statements,revenue,Non-Collection of Own Source Revenue
+Kericho,733,financial_statements,budget_execution,Budgetary Control and Performance
+Kericho,734,financial_statements,pending_bills,Long Outstanding Pending Accounts Payables
+Kericho,735,financial_statements,pending_bills,Inaccuracies in Pending Accounts Payables
+Kericho,736,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kericho,737.1,lawfulness,projects,Stalled Construction and Equipping of Theatre at Ainamoi Health Centre
+Kericho,737.2,lawfulness,projects,Stalled Modern Market at Sondu
+Kericho,737.3,lawfulness,projects,Delay in Completion of Kapkures Water Supply Project – Strategic Intervention Project for the Financial Year 2018/2019
+Kericho,738,lawfulness,budget_execution,Non-Compliance with Requirements for Reallocation of Development Appropriations
+Kericho,739,lawfulness,other,Failure to Construct Governor and Deputy Governor’s Houses
+Kericho,740,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principles – Wage Bill
+Kericho,741,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Kericho,742,lawfulness,staffing_compliance,Non-Compliance with the Law on People with Disability
+Kericho,743,lawfulness,wage_bill_payroll,Non-Adherence to the One-Third Basic Salary Rule
+Kericho,744,lawfulness,projects,Irregularities in Construction of the Kericho County Aggregated Industrial Park
+Kericho,745,lawfulness,projects,Failure to Submit a List of Ongoing Projects
+Kericho,746,lawfulness,budget_execution,Misclassification of Economic Items in The Approved Budget
+Kericho,747,lawfulness,procurement,Failure to Undertake Procurement through E-procurement
+Kericho,748,internal_controls,staffing_compliance,Failure to Prepare Human Resource Plan
+Kericho,749,internal_controls,governance_controls,Lack of Information and Communication Technology and Strategic Plan
+Bomet,750,financial_statements,financial_reporting,Unexplained Voided Transactions
+Bomet,751,financial_statements,financial_reporting,Inaccuracies in Acquisition of Strategic Stocks and Commodities
+Bomet,752,financial_statements,budget_execution,Budgetary Control and Performance
+Bomet,753,financial_statements,pending_bills,Failure to Settle Long Outstanding Pending Bills
+Bomet,754,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Bomet,755.1,lawfulness,projects,Routine Maintenance of Magiger-Kakelei-Cheramgoi Road
+Bomet,755.2,lawfulness,projects,Construction of Kiswahili-Njerian Bridge
+Bomet,755.3,lawfulness,projects,Construction Works at Nyatembe-Tilanik Road
+Bomet,755.4,lawfulness,projects,Routine Maintenance of Mochieket Road
+Bomet,756,lawfulness,projects,Rehabilitation of Zero-Two Steel Foot Bridge at Ndaraweta
+Bomet,757,lawfulness,revenue,Chebunyo Dairy Milk Processing Plant
+Bomet,758.1,lawfulness,assets,Irregular Acquisition of Land
+Bomet,758.2,lawfulness,assets,Avoidable Expenditure on Acquisition of Land
+Bomet,759,lawfulness,projects,Unutilised Project - Lelaitich Sweet Potatoes Co-operative Processing Plant
+Bomet,760,lawfulness,projects,Stalled Completion of Fresh Produce Pack House
+Bomet,761.1,lawfulness,projects,"Delayed Completion of Dr. Laboso Memorial, Mother and Child Wellness Centre"
+Bomet,761.2,lawfulness,projects,Stalled Project - Completion of Sigor Theatre
+Bomet,762.1,lawfulness,projects,Irregular Contracts on Construction of Water Works and Water Pans
+Bomet,762.2,lawfulness,procurement,Irregular Award of Contracts for Provision Pipeline Works
+Bomet,762.3,lawfulness,procurement,Irregular Contract Variation
+Bomet,763.1,lawfulness,other,Civil Case No. 1 of 2019 in the High Court of Bomet
+Bomet,763.2,lawfulness,other,ELRC Case No. E019 OF 2023 in Kericho
+Bomet,763.3,lawfulness,other,Nakuru Court of Appeal Taxation No.20 of 2018
+Bomet,763.4,lawfulness,unsupported_expenditure,Long Outstanding Legal Cases
+Bomet,764.1,lawfulness,procurement,"Procurement of Crawler Excavators, Motor Graders and Drum Roller"
+Bomet,764.2,lawfulness,procurement,Procurement of Tippers and a Prime Mover
+Bomet,764.3,lawfulness,other,Purchase of Farm Implements
+Bomet,764.4,lawfulness,unsupported_expenditure,Irregular Expenditure on Purchase of Heavy Equipment
+Bomet,765,lawfulness,projects,Abandoned Construction of Governor’s Residence
+Bomet,766,lawfulness,projects,Poor Workmanship in Construction of Kapletundo Ward Office
+Bomet,767.1,lawfulness,wage_bill_payroll,Payment of Salaries in Shared Bank Accounts
+Bomet,767.2,lawfulness,other,Unexplained Change in Job Groups
+Bomet,767.3,lawfulness,wage_bill_payroll,Irregular Payment of Special House Allowance
+Bomet,767.4,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility on Wage Bill
+Bomet,767.5,lawfulness,staffing_compliance,Non-Compliance with Law on Mandatory Retirement
+Bomet,767.6,lawfulness,wage_bill_payroll,Employees Earning Less than One-Third of Basic Salary
+Bomet,768,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principle on Development Budget
+Bomet,769,internal_controls,assets,"Weakness in Requisition, Receipt and Issuance of Medical Drugs"
+Bomet,770,internal_controls,governance_controls,Internal Control Weakness
+Kakamega,771,financial_statements,financial_reporting,Unreconciled Transfers to Other Government Entities
+Kakamega,772,financial_statements,unsupported_expenditure,Unsupported Advance Payments to Contractors
+Kakamega,773.1,financial_statements,unsupported_expenditure,Unsupported Unpresented Cheques
+Kakamega,773.2,financial_statements,other,Receipts in Cash Book not Recorded in Bank Statements
+Kakamega,774,financial_statements,cash_imprest_banking,Unconfirmed Outstanding Imprests and Advances Balance
+Kakamega,775,financial_statements,financial_reporting,Unsupported Deposits and Retentions
+Kakamega,776,financial_statements,budget_execution,Budgetary Control and Performance
+Kakamega,777,financial_statements,pending_bills,Pending Accounts Payable
+Kakamega,778,financial_statements,prior_year_matters,Unresolved Prior Year matters
+Kakamega,779.1,lawfulness,staffing_compliance,Non-Compliance with Law on Ethnic Composition of Staff
+Kakamega,779.2,lawfulness,wage_bill_payroll,High Wage Bill Above Allowed Threshold
+Kakamega,779.3,lawfulness,wage_bill_payroll,Non-Adherence to the One-third Basic Salary Rule
+Kakamega,780.1,lawfulness,projects,Long Outstanding Projects
+Kakamega,780.2,lawfulness,projects,Renovation Works at Mumias Slaughter House
+Kakamega,780.3,lawfulness,projects,Implementation of Road Projects
+Kakamega,780.4,lawfulness,projects,Rehabilitation of Kilimani Secondary School Water Supply
+Kakamega,780.5,lawfulness,projects,Completion of Construction of St. Monica Mungoma Water Supply Project
+Kakamega,780.6,lawfulness,projects,Completion of Nandamaywa Community Water Project
+Kakamega,780.7,lawfulness,projects,Milk Processing Plant Project
+Kakamega,780.8,lawfulness,projects,"Supply, Installation, Delivery and Commission of an Electronic Board Management System (e-cabinet)"
+Kakamega,781,lawfulness,procurement,Lack of Ownership Documents and Lease Agreement for Aggregation Center Land
+Kakamega,782,lawfulness,procurement,Unexplained Procurement of Improved Chicks
+Kakamega,783,lawfulness,procurement,Unexplained Procurement of Fertilizers
+Kakamega,784,lawfulness,assets,Lack of an Updated Fixed Assets Register
+Kakamega,785,lawfulness,financial_reporting,Failure to Prepare and Submit Financial Statements of Hospitals for Audit
+Kakamega,786,internal_controls,governance_controls,"There were no material issues noted on the effectiveness of internal control, risk"
+Vihiga,787,financial_statements,wage_bill_payroll,Non-Disclosure of Commission Earned from Payroll Services Rendered
+Vihiga,788,financial_statements,revenue,Transactions in System Payments but not Processed in Payment Details
+Vihiga,789,financial_statements,financial_reporting,Inaccuracies in Transfer to Other Government Agencies
+Vihiga,790,financial_statements,financial_reporting,Long Accounts Receivables Outstanding Imprests
+Vihiga,791,financial_statements,budget_execution,Budgetary Control and Performance
+Vihiga,792,financial_statements,budget_execution,Late Exchequer Releases
+Vihiga,793,financial_statements,pending_bills,Pending Bills
+Vihiga,794,financial_statements,prior_year_matters,Unresolved Prior year Matters
+Vihiga,795,lawfulness,projects,Irregularities in the Construction of Modern Funeral Home
+Vihiga,796,lawfulness,projects,Delays in Completion of the Governor’s and Deputy Governor’s Residences
+Vihiga,797,lawfulness,procurement,Irregular Procurement of Motor Vehicle Insurance
+Vihiga,798,lawfulness,projects,Stalled Construction of Eco-Toilet
+Vihiga,799,lawfulness,projects,Irregularities in the Proposed Construction and Completion of Hospital Plaza
+Vihiga,800,lawfulness,procurement,Irregularities in Procurement of Non-Perishable Foodstuffs
+Vihiga,801.1,lawfulness,revenue,Lack of Cost-Benefit Analysis of the Revenue Automation System
+Vihiga,801.2,lawfulness,revenue,Pending Works by Vendor on Revenue Automation System
+Vihiga,801.3,lawfulness,other,Lack of Optimal Utilization Point of Sale Machines
+Vihiga,802,lawfulness,pending_bills,Accumulated Pending Bills Relating to Legal Costs
+Vihiga,803,lawfulness,other,Non-Compliance to Climate Change Regulations
+Vihiga,804,lawfulness,transfers_grants,Irregular Payment to Council of Governors
+Vihiga,805,lawfulness,staffing_compliance,"Non-Compliance with the Persons Living with Disabilities Act, 2013"
+Vihiga,806,lawfulness,wage_bill_payroll,Non-Compliance with Law on Fiscal Responsibility on Wage Bill
+Vihiga,807,lawfulness,budget_execution,Non-Achievement of Annual Development Plan and Budget Targets
+Vihiga,808,internal_controls,financial_reporting,Weak Controls over IFMIS Payments Module
+Vihiga,809.1,internal_controls,assets,Stores Management
+Vihiga,809.2,internal_controls,assets,Expired Medical Drugs
+Vihiga,810,internal_controls,cash_imprest_banking,Dormant Bank Account
+Vihiga,811,internal_controls,projects,Delay in Implementing Information Technology Internal Controls System
+Vihiga,812,internal_controls,governance_controls,Lack of Fully Operational Audit Committee
+Bungoma,813,financial_statements,wage_bill_payroll,Unreconciled Variance on Compensation of Employees
+Bungoma,814,financial_statements,financial_reporting,Unreconciled Variances on Transfers to Other Government Entities
+Bungoma,815,financial_statements,transfers_grants,Unaccounted for Other Grants and Transfers
+Bungoma,816,financial_statements,cash_imprest_banking,Unsupported Outstanding Imprests and Advances
+Bungoma,817,financial_statements,unsupported_expenditure,Unsupported Prior Year Adjustments
+Bungoma,818,financial_statements,budget_execution,Budgetary Control and Performance
+Bungoma,819.1,financial_statements,pending_bills,Increase in Pending Accounts Payable
+Bungoma,819.2,financial_statements,pending_bills,Unreconciled Electricity Pending Bills
+Bungoma,819.3,financial_statements,pending_bills,Unreconciled Lapfund Pending Bills
+Bungoma,820,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Bungoma,821.1,lawfulness,wage_bill_payroll,Non-Adherence to One-third Basic Salary Rule
+Bungoma,821.2,lawfulness,staffing_compliance,Lack of Ethnic Diversity in Staff Recruitments
+Bungoma,821.3,lawfulness,wage_bill_payroll,Excessive Wage Bill
+Bungoma,821.4,lawfulness,other,Engagement of Temporary Workers
+Bungoma,821.5,lawfulness,other,Employees on Long-Term Probation
+Bungoma,821.6,lawfulness,staffing_compliance,Lack of an Approved Staff Establishment
+Bungoma,822,lawfulness,procurement,Irregularities in Procurement and Award of Contracts
+Bungoma,823,lawfulness,other,Failure to Sell Fertilizers at Subsidized Price
+Bungoma,824,lawfulness,projects,Irregularities in Construction of Ward Administrator Offices
+Bungoma,825,lawfulness,projects,Delays in Construction of a Metallic Stand at Mbakalo Stadium
+Bungoma,826,lawfulness,projects,Irregularities in Completion of Masinde Muliro Stadium
+Bungoma,827,lawfulness,projects,Irregularities in the Construction of Kanduyi-Sang’alo Junction to Dual Carriage
+Bungoma,828,lawfulness,projects,Irregularities in the Construction of Misikhu – Naitiri – Brigedier Road
+Bungoma,829,lawfulness,other,Failure to Transfer Functions to Kimilili and Bungoma Municipalities
+Bungoma,830,internal_controls,governance_controls,Lack of a Risk Management Policy
+Bungoma,831,internal_controls,governance_controls,Lack of an ICT Policy
+Bungoma,832,internal_controls,projects,Failure to Provide Project Implementation Status Report
+Bungoma,833.1,internal_controls,governance_controls,Lack of Performance Appraisal of the Internal Audit Function
+Bungoma,833.2,internal_controls,governance_controls,Failure to Act on Internal Audit Reports
+Busia,834,financial_statements,wage_bill_payroll,Unsupported Expenditure on Daily Subsistence Allowance
+Busia,835,financial_statements,unsupported_expenditure,Unsupported Expenditure on Foreign Travel
+Busia,836,financial_statements,projects,"Unsupported Expenditure on Hospitality, Supplies and Services"
+Busia,837,financial_statements,financial_reporting,Unexplained Variances on Other Grants and Transfers and Transfers to Other Government Entities
+Busia,838,financial_statements,financial_reporting,Misclassified Expenditure - Other Grants and Transfers
+Busia,839,financial_statements,assets,Lack of Ownership Documents and Number Plates for Tractors
+Busia,840,financial_statements,pending_bills,Unreconciled Pending Accounts Payable
+Busia,841,financial_statements,financial_reporting,Voided Transactions
+Busia,842,financial_statements,budget_execution,Budgetary Control and Performance
+Busia,843,financial_statements,prior_year_matters,Unresolved Prior Year matters
+Busia,844,lawfulness,projects,Project Implementation Status Report
+Busia,845.1,lawfulness,projects,Incomplete Administration Block at Onyunyur Vocational Training Centre
+Busia,845.2,lawfulness,projects,Delay in Completion of the Construction of County Aggregation and Industrial Park
+Busia,845.3,lawfulness,projects,Incomplete Construction of Musirira Box Culvert
+Busia,846.1,lawfulness,projects,Construction of Maternity and Placenta Pit
+Busia,846.2,lawfulness,projects,Incomplete Disaster Management Center
+Busia,846.3,lawfulness,other,Disaster Management Center at Busia Town – Phase II
+Busia,846.4,lawfulness,projects,Stalled Construction - Trailer Park
+Busia,847,lawfulness,projects,Unsupported Construction of Designated Parking Areas
+Busia,848,lawfulness,projects,Incomplete Renovation of Busia Stadium
+Busia,849,lawfulness,unsupported_expenditure,Unsupported Re-organization of Busia Town
+Busia,850,lawfulness,projects,Abandoned Project - Modern Filleting Room
+Busia,851,lawfulness,budget_execution,Excess Budgetary Allocation to the County Assembly
+Busia,852,lawfulness,cash_imprest_banking,Unsurrendered Outstanding Imprest and Advances
+Busia,853,lawfulness,other,Unfavourable Contract Agreement Terms
+Busia,854,lawfulness,projects,Failure to Install Hospital Management System at Subcounty Hospitals
+Busia,855,lawfulness,procurement,Irregular Procurement of Consultancy Services for Busia County Referral Hospital
+Busia,856,lawfulness,procurement,Unsupported Procurement of Consultancy Services on ICU Unit at Busia County Referral Hospital
+Busia,857,lawfulness,unsupported_expenditure,Irregularities in Purchase of Refrigerated Truck
+Busia,858,lawfulness,procurement,Irregular Award of Tenders to Private Law Firms
+Busia,859,lawfulness,financial_reporting,Failure to Prepare and Submit Financial Statements of Municipalities and Hospitals
+Busia,860.1,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Busia,860.2,lawfulness,wage_bill_payroll,High Wage Bill Above Allowed Threshold
+Busia,860.3,lawfulness,wage_bill_payroll,Non-Compliance with the One-Third Basic Salary Rule
+Busia,860.4,lawfulness,staffing_compliance,Irregular Engagement of Staff Above Mandatory Retirement Age
+Busia,860.5,lawfulness,unsupported_expenditure,Irregular Appointment of County Attorney
+Busia,860.6,lawfulness,wage_bill_payroll,Staff Salary Payment Outside Integrated Payroll and Personnel Database
+Busia,861,lawfulness,governance_controls,Unexplained Development and Implementation of Climate Change Policies
+Busia,862,internal_controls,staffing_compliance,Operating Without an Approved Staff Establishment
+Busia,863,internal_controls,assets,Lack of WIBA Insurance Policy for Employees
+Busia,864,internal_controls,assets,Lack of Updated Fixed Assets Register
+Siaya,865,financial_statements,wage_bill_payroll,Unsupported Compensation of Employees
+Siaya,866.1,financial_statements,wage_bill_payroll,Excess and Unsupported Payment of Domestic Travel and Subsistence Allowance
+Siaya,866.2,financial_statements,unsupported_expenditure,Unsupported Hiring of Transport Companies
+Siaya,866.3,financial_statements,unsupported_expenditure,Unsupported Payments to the County Executive
+Siaya,866.4,financial_statements,wage_bill_payroll,Irregular Payment of Sitting Allowances to Members of County Assembly
+Siaya,866.5,financial_statements,unsupported_expenditure,Unsupported Training Expenses
+Siaya,866.6,financial_statements,unsupported_expenditure,Unsupported Legal Fees
+Siaya,867.1,financial_statements,financial_reporting,Unreconciled Variances Between IFMIS Records and Financial Statements
+Siaya,867.2,financial_statements,other,Payments to Companies Reflected as Transfers
+Siaya,868,financial_statements,financial_reporting,Inaccuracies in Bank Balances
+Siaya,869,financial_statements,unsupported_expenditure,Unsupported Acquisition of Assets
+Siaya,870,financial_statements,financial_reporting,Non-Adherence to End of Period Cut-Off Procedures
+Siaya,871,financial_statements,financial_reporting,Unexplained Voided Transactions
+Siaya,872,financial_statements,budget_execution,Budgetary Control and Performance
+Siaya,873,financial_statements,pending_bills,Pending Bills
+Siaya,874,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Siaya,875,lawfulness,wage_bill_payroll,Failure to Construct Governor’s Residence and Irregular Rental Allowance
+Siaya,876,lawfulness,wage_bill_payroll,Failure to Pay Full Premium on Staff Medical Insurance
+Siaya,877,lawfulness,wage_bill_payroll,Non-Compliance with One-Third of Basic Salary Rule
+Siaya,878,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Siaya,879,lawfulness,cash_imprest_banking,Irregularities in Imprest Management
+Siaya,880,lawfulness,other,Failure to Implement Recommendations of the County Legislative Oversight Committee
+Siaya,881,lawfulness,assets,Failure to Insure the County Executive Buildings
+Siaya,882,lawfulness,transfers_grants,Irregular Payments to Council of Governors and Lake Region Economic Bloc
+Siaya,883.1,lawfulness,projects,Delay in Installation of the Three-Phase Electricity Power at the Siaya Stadium
+Siaya,883.2,lawfulness,projects,Non-Installation of Stadium VIP Seats
+Siaya,883.3,lawfulness,projects,Delay in Construction of Perimeter Wall at Migwena Sports Cultural Center
+Siaya,883.4,lawfulness,projects,"Delay in Completion of Proposed Washroom, Gravelling Works, Waterworks, Powerhouse and Electrification"
+Siaya,883.5,lawfulness,projects,Irregular Escalation of Project Cost and Delay in Construction of Stadium
+Siaya,883.6,lawfulness,projects,Delay in Construction of County Aggregation and Industrial Parks
+Siaya,883.7,lawfulness,projects,Incomplete Construction of Yala Cattle Ring in Yala Township Ward
+Siaya,883.8,lawfulness,projects,Construction of Four (4) Door Flushable Toilets and Four (4) Bathrooms at Akala Health Centre
+Siaya,883.9,lawfulness,projects,Idle Equipment-X-Ray Machine at Got Agulu Hospital
+Siaya,884,internal_controls,governance_controls,Failure to Prepare a Risk Assessment Report
+Kisumu,885,financial_statements,wage_bill_payroll,Inaccuracies in Compensation of Employees
+Kisumu,886.1,financial_statements,wage_bill_payroll,Unsupported Domestic Subsistence Allowances
+Kisumu,886.2,financial_statements,unsupported_expenditure,Unaccounted for Fuel
+Kisumu,886.3,financial_statements,unsupported_expenditure,Unsupported Legal Expenses
+Kisumu,887,financial_statements,financial_reporting,Variances in Transfers to Other Government Agencies
+Kisumu,888,financial_statements,financial_reporting,Inaccuracies in Cash and Cash Equivalents
+Kisumu,889,financial_statements,financial_reporting,Unsupported Contingent Liability
+Kisumu,890,financial_statements,financial_reporting,Unexplained Voided IFMIS Transactions
+Kisumu,891,financial_statements,unsupported_expenditure,Irregular Payment of Social Security Benefits
+Kisumu,892,financial_statements,pending_bills,Irregularities in Pending Bills
+Kisumu,893,financial_statements,budget_execution,Budgetary Control and Performance
+Kisumu,894,financial_statements,prior_year_matters,Unresolved Prior year Matters
+Kisumu,895,financial_statements,other,Audit of Performance Information
+Kisumu,896,lawfulness,financial_reporting,Failure to Submit Financial Statement by County Entities
+Kisumu,897,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Wage Bill
+Kisumu,898,lawfulness,transfers_grants,Irregular Payments to Members of County Assembly and Staff
+Kisumu,899,lawfulness,wage_bill_payroll,Irregular Payment to Machine Based Staff Allowances
+Kisumu,900,lawfulness,procurement,Irregularities in Procurement
+Kisumu,901,lawfulness,procurement,Procurement Using Un-Prequalified Suppliers
+Kisumu,902,lawfulness,projects,Lack of Market Survey Reports
+Kisumu,903,lawfulness,projects,Delay in Execution of Consultancy Services on HR Manual
+Kisumu,904,lawfulness,projects,Delay in Execution of Consultancy Services on Training Policy
+Kisumu,905,lawfulness,procurement,Unsupported Procurement of Proposed Completion of Pap Konam Agriculture Training College
+Kisumu,906,lawfulness,procurement,Irregular Procurement of Energy Efficient Streetlights and High Masts
+Kisumu,907,lawfulness,procurement,Irregular Procurement from Service Providers
+Kisumu,908,lawfulness,unsupported_expenditure,Unsupported Framework Agreements
+Kisumu,909,lawfulness,other,Poor Contracts Administration
+Kisumu,910,lawfulness,projects,Unutilized Idle Health Facilities
+Kisumu,911,lawfulness,projects,Delay in Implementation of Contracts
+Kisumu,912,lawfulness,budget_execution,Late Commitment for Supply of Goods and Services
+Kisumu,913,lawfulness,unsupported_expenditure,Irregular Termination of Contracts
+Kisumu,914,lawfulness,revenue,Irregularities in Automation of County Revenue Management System
+Kisumu,915.1,lawfulness,staffing_compliance,Irregular Promotion of County Executive Staff
+Kisumu,915.2,lawfulness,wage_bill_payroll,Payment of Salaries Outside the Integrated Payroll and Personnel Database
+Kisumu,915.3,lawfulness,staffing_compliance,Retention of Staff Beyond Mandatory Retirement Age
+Kisumu,915.4,lawfulness,wage_bill_payroll,Non-Compliance with One-Third of Basic Salary Rule
+Kisumu,915.5,lawfulness,staffing_compliance,Employees on Acting Capacity Beyond Stipulated Period
+Kisumu,915.6,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Kisumu,915.7,lawfulness,staffing_compliance,Unsupported Staff Recruitment
+Kisumu,916,lawfulness,cash_imprest_banking,Irregularities in Imprests Management
+Kisumu,917,lawfulness,wage_bill_payroll,Overdrawn Salary Bank Account
+Kisumu,918,lawfulness,unsupported_expenditure,Unauthorized Inter-Accounts Transfers
+Kisumu,919,lawfulness,projects,Irregularities in Construction of Governor’s Residence
+Kisumu,920,internal_controls,other,Management of Hired Car Services
+Kisumu,921,internal_controls,governance_controls,Weaknesses in Internal Audit Function
+Kisumu,922,internal_controls,governance_controls,Lack of Risk Management Policy
+Kisumu,923.1,internal_controls,staffing_compliance,Lack of an Annual Recruitment Plan
+Kisumu,923.2,internal_controls,staffing_compliance,Lack of Human Resource Plans and Policies
+Homa Bay,924,financial_statements,financial_reporting,Unexplained Variance in Transfers from County Revenue Fund
+Homa Bay,925,financial_statements,financial_reporting,Misclassification of Expenditure in Use of Goods and Services
+Homa Bay,926,financial_statements,wage_bill_payroll,Unsupported Payments on Non-Practicing Allowances
+Homa Bay,927,financial_statements,budget_execution,Budgetary Control and Performance
+Homa Bay,928,financial_statements,pending_bills,Pending Accounts Payable
+Homa Bay,929,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Homa Bay,930,financial_statements,financial_reporting,County Preparedness to Transition to Accrual Basis of Accounting
+Homa Bay,931.1,lawfulness,staffing_compliance,Employees on Acting Capacity for Prolonged Durations
+Homa Bay,931.2,lawfulness,wage_bill_payroll,Non-Adherence to One-Third of Basic Salary Rule
+Homa Bay,931.3,lawfulness,governance_controls,"Non-Compliance with the County Governments Act, 2012"
+Homa Bay,932.1,lawfulness,wage_bill_payroll,Payment for Undelivered Consultancy Services - Payroll and Personnel Census
+Homa Bay,932.2,lawfulness,budget_execution,Unauthorized Budget Reallocations
+Homa Bay,932.3,lawfulness,projects,Delayed Proposed Construction of County Aggregation and Industrial Park
+Homa Bay,932.4,lawfulness,projects,Unutilized Water in Sombro Earth Dam
+Homa Bay,932.5,lawfulness,projects,Idle Projects - Solar Pump Kits and Farm Ponds
+Homa Bay,932.6,lawfulness,other,Demolition of the Arujo Animal Feeds Milling Plant (Structure) in Arunjo Ward
+Homa Bay,932.7,lawfulness,procurement,Irregular Procurement of Construction of JNC B2 - Lake Front Access Road Phase 1 and 2
+Homa Bay,933.1,lawfulness,projects,Incomplete Landscaping and Drive Way Works at Kigoto Milling Plant
+Homa Bay,933.2,lawfulness,projects,Incomplete Work at Kigoto Water Project
+Homa Bay,933.3,lawfulness,projects,Incomplete Fencing and Construction of Gate at Kigoto Maize Milling Plant
+Homa Bay,933.4,lawfulness,projects,Incomplete Works at Kigoto Maize Milling Plant
+Homa Bay,934,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principle on Development
+Homa Bay,935,lawfulness,wage_bill_payroll,Non-Compliance with the Fiscal Responsibility Principle on Wage Bill
+Homa Bay,936,lawfulness,unsupported_expenditure,Unsupported Payments on Legal Expenses
+Homa Bay,937,lawfulness,financial_reporting,Non-Submission Municipalities’ Financial Statements
+Homa Bay,938,lawfulness,financial_reporting,Late Submission of Financial Statements for Sub-County Hospitals
+Homa Bay,939,lawfulness,financial_reporting,Failure to Prepare Financial Statements for Financing Locally-Led Climate Action Program
+Homa Bay,940,lawfulness,other,Failure to Submit of Climate Change Progress Reports
+Homa Bay,941,internal_controls,cash_imprest_banking,Employees with Duplicate Bank Account Numbers
+Homa Bay,942,internal_controls,staffing_compliance,Lack of Approved Organization Structure and Human Resource Management Instruments
+Homa Bay,943,internal_controls,other,Weaknesses in Engagement of Community Health Promoters
+Homa Bay,944,internal_controls,governance_controls,Failure to Establish an Audit Committee
+Homa Bay,945,internal_controls,governance_controls,Lack of Information Communication Technology Policy
+Homa Bay,946,internal_controls,assets,Lack of an Assets Register
+Migori,947,financial_statements,unsupported_expenditure,Unsupported Expenditure on Wages
+Migori,948,financial_statements,unsupported_expenditure,Unsupported Legal Expenses
+Migori,949,financial_statements,assets,Land Acquired without Title Deed
+Migori,950,financial_statements,budget_execution,Budgetary Control and Performance
+Migori,951,financial_statements,budget_execution,Late Exchequer Releases
+Migori,952,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Migori,953,financial_statements,financial_reporting,County Executive Preparedness to Transition to Accrual Accounting
+Migori,954,lawfulness,financial_reporting,Non-Compliance with the Public Sector Accounting Standards Board Reporting Framework
+Migori,955,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principle on Development Expenditure
+Migori,956,lawfulness,pending_bills,Pending Accounts Payables
+Migori,957.1,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Wage Bill
+Migori,957.2,lawfulness,staffing_compliance,Delayed Confirmation in Employment
+Migori,957.3,lawfulness,staffing_compliance,"Non-Compliance with National Cohesion and Integration Act, 2008"
+Migori,957.4,lawfulness,wage_bill_payroll,Non-Compliance with One-Third Rule
+Migori,958,lawfulness,procurement,Non-Compliance with Access to Government Procurement Opportunities
+Migori,959,lawfulness,transfers_grants,Irregular Payments to the Council of Governors
+Migori,960,lawfulness,transfers_grants,Irregular Payment to the Lake Region Economic Bloc
+Migori,961,lawfulness,transfers_grants,Irregular Award of County Scholarship Programmes
+Migori,962.1,lawfulness,projects,Inadequate Allocation of Funds for the Maintenance of Osiri-Macalder- Migori-Migori Slaughter-Magina-Nyasare Ochieng Orwa Primary Road
+Migori,962.2,lawfulness,procurement,Unexplained Contract Variations and Delayed Project Completion
+Migori,962.3,lawfulness,projects,"Delays in Supply, Installation and Commissioning of Containers Fish Collection Centre (Cold Rooms)"
+Migori,962.4.1,lawfulness,projects,Construction of Kwiriba Market Shed
+Migori,962.4.2,lawfulness,projects,Completion of Masaba Market Shed
+Migori,962.4.3,lawfulness,projects,Partial Completion of Midoti Market Shed
+Migori,962.4.4,lawfulness,projects,Other Incomplete Market Sheds
+Migori,962.5,lawfulness,projects,Un-Utilized Market Sheds and Waterborne Washroom
+Migori,962.6,lawfulness,projects,Incomplete Rehabilitation of Kaknene Dam
+Migori,962.7,lawfulness,projects,Un-Utilized Ablution Block Project at Rongo Sub-County Hospital
+Migori,962.8,lawfulness,projects,Incomplete Face-lifting Awendo Sub-County Hospital
+Migori,962.9,lawfulness,projects,Incomplete Construction of Maternity Block at Olasi Dispensary
+Migori,962.10,lawfulness,projects,Incomplete Construction of Buembu Dispensary
+Migori,962.11,lawfulness,projects,Incomplete Construction of Nyamware Dispensary
+Migori,962.12,lawfulness,projects,Un-Utilized Projects in Rongo Sub-county Hospital and Migori County Referral Hospital
+Migori,962.13,lawfulness,projects,Incomplete Construction of Bongu Raga Water Project
+Migori,963,internal_controls,other,Job Designations not Defined by the County Executive
+Migori,964,internal_controls,wage_bill_payroll,Lack of Segregation of Duties in the Processing of Payments of Salary Arrears
+Migori,965,internal_controls,other,Failure to Customize Schemes of Service to Suit the County Executive
+Migori,966,internal_controls,governance_controls,Under Staffing of County Attorney’s Office
+Kisii,967,financial_statements,financial_reporting,Unexplained Voided Transactions
+Kisii,968,financial_statements,financial_reporting,Non-Adherence to Year End Cut-Off Procedures
+Kisii,969,financial_statements,unsupported_expenditure,Unsupported Expenditure on Use of Goods and Services
+Kisii,970,financial_statements,unsupported_expenditure,Unsupported Legal Expenses
+Kisii,971,financial_statements,budget_execution,Budgetary Control and Performance
+Kisii,972,financial_statements,pending_bills,Pending Accounts Payables
+Kisii,973,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Kisii,974,lawfulness,unsupported_expenditure,Irregular Expenditure on Emergency Items for COVID-19 Pandemic
+Kisii,975.1,lawfulness,budget_execution,Development Expenditure
+Kisii,975.2,lawfulness,wage_bill_payroll,Wage Bill
+Kisii,976.1,lawfulness,other,Under-Payment of Staff
+Kisii,976.2,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Kisii,976.3,lawfulness,wage_bill_payroll,Non-Compliance with One-Third of Basic Salary Rule
+Kisii,976.4,lawfulness,wage_bill_payroll,Irregular Earnings of Salary by the County Attorney
+Kisii,976.5,lawfulness,staffing_compliance,Irregular Recruitment of Staff
+Kisii,976.6,lawfulness,other,Long Outstanding Disciplinary Cases
+Kisii,977,lawfulness,unsupported_expenditure,Irregular Advance Payment for Fuel
+Kisii,978.1,lawfulness,projects,Unutilized Market Facilities
+Kisii,978.2,lawfulness,financial_reporting,Irregular Payment of Retention Money
+Kisii,978.3,lawfulness,other,Over-payment for Printing and Supply of Assorted Materials
+Kisii,978.4,lawfulness,projects,Incomplete Projects - Department of Roads and Public Works
+Kisii,978.5,lawfulness,procurement,Irregular Procurement of Cleaning Services
+Kisii,978.6,lawfulness,procurement,Irregular Procurement of Insurance Services
+Kisii,978.7,lawfulness,projects,Upgrading of Mosocho Market Health Centre
+Kisii,978.8,lawfulness,projects,Installation of Generator at Gusii Stadium Office
+Kisii,978.9,lawfulness,projects,Funding of Idle Projects
+Kisii,978.10,lawfulness,other,Payment for Works not Done
+Kisii,978.11,lawfulness,projects,Proposed Levelling of Marani Stadium
+Kisii,978.12.1,lawfulness,other,Expression for Interest
+Kisii,978.12.2,lawfulness,procurement,Lease and Rental Obligations
+Kisii,978.13,lawfulness,projects,Unutilized ECDE Classrooms
+Kisii,978.14,lawfulness,projects,Project Implementation Status - Department of Education
+Kisii,978.15,lawfulness,projects,Project Implementation Status - Department of Lands
+Kisii,978.16,lawfulness,projects,Project Implementation Status – Department of Culture
+Kisii,978.17,lawfulness,projects,Construction of County Aggregation and Industrial Park
+Kisii,978.18,lawfulness,projects,Failure to Perform Project Handover and Acceptance after Completion
+Kisii,978.19,lawfulness,other,Renovations done in Unoccupied House
+Kisii,978.20,lawfulness,projects,Irregular Advance Payment in Construction of New County Headquarters
+Kisii,978.21,lawfulness,projects,Delayed Alteration and Renovations of Governor's Office
+Kisii,978.22,lawfulness,projects,Delayed Installation of Metro Optical Cable at Governor's Office
+Kisii,978.23,lawfulness,procurement,Irregular Procurement of Fuel
+Kisii,978.24,lawfulness,unsupported_expenditure,Irregular Acquisition of Software
+Kisii,978.25,lawfulness,projects,Funding of Unutilized Road
+Kisii,978.26,lawfulness,projects,Lack of Title Deeds for Land Parcels Occupied by Projects
+Kisii,979,lawfulness,statutory_deductions,Failure to Remit Retirement Contributions
+Kisii,980,lawfulness,unsupported_expenditure,Irregularity in Security a Bank Loan
+Kisii,981,lawfulness,other,Sustainability of Climate Change Initiatives
+Kisii,982,lawfulness,cash_imprest_banking,Irregularities in Imprest Management
+Kisii,983.1,lawfulness,other,Ogembo Municipality
+Kisii,984.1,internal_controls,governance_controls,Manual Invoicing
+Kisii,984.2,internal_controls,revenue,Uncollected Revenue of Property Rates
+Kisii,984.3,internal_controls,revenue,Ineffective Revenue Collection Systems
+Kisii,984.4,internal_controls,procurement,Uncollected Revenue from Land Lease
+Kisii,984.5,internal_controls,revenue,Anomalies in the Revenue Collection System
+Kisii,985,internal_controls,governance_controls,Weak Information Technology Internal Controls
+Kisii,986,internal_controls,governance_controls,Weaknesses in Internal Audit Function and Audit Committee
+Kisii,987,internal_controls,staffing_compliance,Lack of an Approved Staff Establishment and Organogram
+Kisii,988,internal_controls,staffing_compliance,Staff Acting Without Formal Appointment
+Kisii,989,internal_controls,budget_execution,Adjustments in Supplementary Budget
+Nyamira,990,financial_statements,statutory_deductions,Compensation of Employees - Variance Between Bank Remittance Records and Payroll
+Nyamira,991,financial_statements,projects,"Unsupported Expenditure on Research Studies, Project Preparation Design"
+Nyamira,992,financial_statements,financial_reporting,Unsupported Cash and Cash Equivalents
+Nyamira,993,financial_statements,budget_execution,Budgetary Control and Performance
+Nyamira,994,financial_statements,statutory_deductions,Undisclosed and Unremitted Pension Contributions
+Nyamira,995,financial_statements,pending_bills,Pending Bills
+Nyamira,996,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Nyamira,997,lawfulness,budget_execution,Non-Compliance with the Law on Minimum Development Expenditure
+Nyamira,998.1,lawfulness,wage_bill_payroll,Non-Compliance with Fiscal Responsibility Principle on Wage Bill
+Nyamira,998.2,lawfulness,staffing_compliance,"Non-Compliance with the National Cohesion and Integration Act, 2008"
+Nyamira,998.3,lawfulness,wage_bill_payroll,Non-Compliance with One-Third Rule on Basic Salary Rule
+Nyamira,998.4,lawfulness,staffing_compliance,Delay in Confirmation of Staff in Employment
+Nyamira,999,lawfulness,transfers_grants,Irregular Transfers to the County Assembly
+Nyamira,1000,lawfulness,other,Lack of Training Needs Assessment
+Nyamira,1001.1,lawfulness,projects,Delayed Completion of Nyamira County Headquarters
+Nyamira,1001.2,lawfulness,projects,Termination of Contract for Construction
+Nyamira,1001.3,lawfulness,projects,Delayed Completion of Twin Staff House at Motagara Health Centre
+Nyamira,1001.4,lawfulness,projects,Delayed Completion of Twin Staff House at Nyakeore Health Centre
+Nyamira,1001.5,lawfulness,projects,Delayed Completion of Twin Staff House at Kahawa Health Centre
+Nyamira,1001.6,lawfulness,projects,Delayed Completion of Twin Staff House at Emenyenche Health Centre
+Nyamira,1001.7,lawfulness,projects,Delayed Completion of Outpatient Department and Inpatient Wards at Ekerenyo Sub-county Hospital
+Nyamira,1001.8,lawfulness,projects,Delayed Completion of Construction of Eye Hospital at Nyamwetureko
+Nyamira,1001.9,lawfulness,projects,Termination of Contract for Construction of Inpatient Block at Manga Sub- County
+Nyamira,1001.10,lawfulness,projects,Delayed Implementation of the Development of Nyamira County Spatial Plan
+Nyamira,1001.11,lawfulness,projects,Delayed Finalization of Nyamira County Valuation Roll
+Nyamira,1001.12,lawfulness,projects,Delayed Completion of Tinga Ekoro Water Supply Project
+Nyamira,1002,lawfulness,assets,Grounded Motor Vehicles and Machinery
+Nyamira,1003,internal_controls,governance_controls,Failure to Hold Statutory Audit Committee Meetings
+Nairobi City,1004,financial_statements,wage_bill_payroll,Inaccuracies in Compensation of Employees
+Nairobi City,1005,financial_statements,financial_reporting,Discrepancies in Cash and Cash Equivalents
+Nairobi City,1006,financial_statements,other,Double Payments in Bank Statements
+Nairobi City,1007.1,financial_statements,pending_bills,Misstatement of Accounts Payables
+Nairobi City,1007.2,financial_statements,financial_reporting,Unreconciled Related Entities Balances
+Nairobi City,1007.3,financial_statements,pending_bills,Long Outstanding Pending Accounts Payables
+Nairobi City,1007.4,financial_statements,pending_bills,Undisclosed Pending Bills
+Nairobi City,1008.1,financial_statements,other,Under-Performance
+Nairobi City,1008.2,financial_statements,budget_execution,Over-Commitments
+Nairobi City,1008.3,financial_statements,budget_execution,Low Absorption of Development Expenditure
+Nairobi City,1009,financial_statements,financial_reporting,Contingent Liabilities
+Nairobi City,1010.1,financial_statements,pending_bills,Failure to Settle Pending Bills
+Nairobi City,1010.2,financial_statements,unsupported_expenditure,Pending Legal Costs
+Nairobi City,1011,financial_statements,prior_year_matters,Unresolved Prior Year Matters
+Nairobi City,1012.1,lawfulness,other,Lack of Substantive County Secretary
+Nairobi City,1012.2,lawfulness,staffing_compliance,Irregular Engagement of Casual Workers
+Nairobi City,1012.3,lawfulness,unsupported_expenditure,Irregular Payments to Nairobi Metropolitan Services Staff
+Nairobi City,1012.4,lawfulness,wage_bill_payroll,Irregular Payment of Salary to Dismissed Staff
+Nairobi City,1012.5,lawfulness,staffing_compliance,Irregular Recruitment of County Staff
+Nairobi City,1012.6,lawfulness,statutory_deductions,Late Remittance of Staff Deductions
+Nairobi City,1012.7.1,lawfulness,cash_imprest_banking,Employees Sharing Bank Accounts
+Nairobi City,1012.7.2,lawfulness,other,Duplicate Names
+Nairobi City,1012.7.3,lawfulness,wage_bill_payroll,Officers Active in the Payroll with No Pay
+Nairobi City,1012.7.4,lawfulness,statutory_deductions,Officers Whose Bank Remittances were Higher than their Net Pay
+Nairobi City,1012.7.5,lawfulness,wage_bill_payroll,Officers Paid Gross Salaries Higher than the SRC Recommendation
+Nairobi City,1012.7.6,lawfulness,other,Officers not Deducted Pay As You Earn
+Nairobi City,1012.7.7,lawfulness,wage_bill_payroll,Variances between IPPD Payroll Computation and Payment Vouchers
+Nairobi City,1012.7.8,lawfulness,wage_bill_payroll,Irregular Payment of Stipend and Salaries
+Nairobi City,1012.7.9,lawfulness,wage_bill_payroll,Irregular Alteration of Employees’ Details in IPPD
+Nairobi City,1012.8,lawfulness,unsupported_expenditure,Irregular Payment of Arrears
+Nairobi City,1012.9,lawfulness,wage_bill_payroll,Irregular Payment of Transport Allowances
+Nairobi City,1012.10,lawfulness,staffing_compliance,Non-Compliance with Law on Mandatory Retirement
+Nairobi City,1012.11,lawfulness,statutory_deductions,Non-Remittance of Statutory Dues
+Nairobi City,1012.12,lawfulness,budget_execution,Non-Compliance with Fiscal Responsibility Principles
+Nairobi City,1013,lawfulness,unsupported_expenditure,Avoidable Interest and Penalties
+Nairobi City,1014.1,lawfulness,transfers_grants,Lack of Bursary and Scholarship Applications and Vetting
+Nairobi City,1014.2,lawfulness,transfers_grants,Lack of Acknowledgement for Bursary Disbursements
+Nairobi City,1015,lawfulness,financial_reporting,Failure to Prepare and Submit Separate Fund Financial Statements
+Nairobi City,1016.1,lawfulness,other,"Provision of Work Injury Benefit Act (WIBA), Group Personal Accident and Employer Liability"
+Nairobi City,1016.2,lawfulness,wage_bill_payroll,Provision of Comprehensive Medical Insurance Cover
+Nairobi City,1016.3,lawfulness,assets,Provision of General Insurance Services
+Nairobi City,1016.4,lawfulness,procurement,Irregular Direct Procurement of Insurance Cover
+Nairobi City,1017.1,lawfulness,assets,Ratio of Vehicles Against Available Drivers
+Nairobi City,1017.2,lawfulness,assets,Grounded Vehicles
+Nairobi City,1017.3,lawfulness,assets,Motor Vehicles held in Private Garages
+Nairobi City,1017.4,lawfulness,procurement,Irregular Procurement of Motor Vehicle Prime Mover
+Nairobi City,1018,lawfulness,projects,Delayed Payment of Taxes
+Nairobi City,1019,lawfulness,procurement,Irregular Procurement of Services
+Nairobi City,1020.1,lawfulness,other,Non-Compliance with Contract Terms
+Nairobi City,1020.2,lawfulness,other,Unconfirmed Work Hours for Hire of Machinery at Dandora Dumpsite
+Nairobi City,1021,lawfulness,unsupported_expenditure,Irregular Purchase of Office Equipment
+Nairobi City,1022,lawfulness,procurement,Irregular Procurement of Garbage Skips and Skip Loaders with Complementary Skips
+Nairobi City,1023,lawfulness,unsupported_expenditure,Irregular Payment for Consultancy for Development of the County Tourism Policy
+Nairobi City,1024,lawfulness,procurement,Irregular Procurement for Consultancy Service for Sub-Sector Strategic Plan
+Nairobi City,1025,lawfulness,assets,Anomalies in Routine Maintenance of Motor Vehicles
+Nairobi City,1026.1,lawfulness,projects,Payment for Stalled Construction of Perimeter Wall in Mji wa Huruma
+Nairobi City,1026.2,lawfulness,projects,"Rehabilitation of Lot 13 Roads in Eastleigh Area, Nairobi (Athumani, Kipande, Mwende Road, Blue Estate and Kitui Village)"
+Nairobi City,1026.3,lawfulness,projects,Irregular Payment for Rehabilitation of Roads in Industrial Area
+Nairobi City,1027,lawfulness,procurement,Irregular Award of Tenders for Construction and Civil Works Projects
+Nairobi City,1028.1,lawfulness,projects,Supply and Delivery of Aluminium Round Conductors
+Nairobi City,1028.2,lawfulness,projects,Supply and Delivery of Assorted Electrical Materials for Street Lighting
+Nairobi City,1029.1,lawfulness,projects,Supply and Delivery of Quarry Chips
+Nairobi City,1029.2,lawfulness,projects,Supply and Delivery of Crusher and K160
+Nairobi City,1029.3,lawfulness,projects,Supply and Delivery of Asphalt Plant Accessories
+Nairobi City,1029.4,lawfulness,procurement,Irregular Procurement of Bitumen
+Nairobi City,1030,lawfulness,procurement,Irregular Procurement of Renovation of County Flats in Uhuru Estate
+Nairobi City,1031,lawfulness,projects,Payment for Construction of ECDE Centre at Ngunyumu Primary School
+Nairobi City,1032,lawfulness,procurement,Irregular Procurement of Events Management Services
+Nairobi City,1033.1,lawfulness,unsupported_expenditure,Anomalies in Provision of Legal Services
+Nairobi City,1033.2,lawfulness,other,Unfair Award of Cases and Payment to Advocates
+Nairobi City,1033.3,lawfulness,other,Long Outstanding Court Payments
+Nairobi City,1034.1,lawfulness,projects,Construction of Governor’s Residence
+Nairobi City,1034.2,lawfulness,wage_bill_payroll,Failure to Construct Deputy Governor’s Residence and Irregular Rental House Allowance
+Nairobi City,1035.1,lawfulness,unsupported_expenditure,Irregular Payments to Dishi Na County Implementor
+Nairobi City,1035.2,lawfulness,procurement,Irregular Procurement of Proposed Construction of Central Kitchen
+Nairobi City,1036,lawfulness,procurement,Irregular Procurement for Construction of Market
+Nairobi City,1037.1,lawfulness,budget_execution,Procurements Above the Budgeted Amount
+Nairobi City,1037.2,lawfulness,projects,Supply and Delivery of Non-Pharmaceuticals
+Nairobi City,1037.3,lawfulness,projects,Supply and Delivery of Health Products for Mutuini Hospital
+Nairobi City,1037.4,lawfulness,projects,Supply and Delivery of Non-Pharmaceuticals and Linen for Health Facilities
+Nairobi City,1038,lawfulness,procurement,"Procurement and Payment for Fuel, Oil and Lubricants"
+Nairobi City,1039,lawfulness,projects,Construction of Gikomba Fire Station
+Nairobi City,1040,lawfulness,procurement,Irregular Procurements in Affordable Housing Projects
+Nairobi City,1041,lawfulness,procurement,Irregular Procurement for Completion Works of a Modern OPD Complex at Mutuini Hospital
+Nairobi City,1042.1,lawfulness,projects,Stalled Rehabilitation of Desert Play Ground in California Ward
+Nairobi City,1042.2,lawfulness,projects,Stalled Construction of Social Hall at Kahawa West Ward
+Nairobi City,1042.3,lawfulness,projects,Other Stalled Projects
+Nairobi City,1043,lawfulness,staffing_compliance,Irregular Expenditure under Framework Contracting on Purchase of Food and Non-food Items
+Nairobi City,1044.1,lawfulness,projects,Dandora Stadium
+Nairobi City,1044.2,lawfulness,other,Renovation of Huruma Estate
+Nairobi City,1044.3,lawfulness,projects,Rehabilitation of Joe Kadenge City Stadium
+Nairobi City,1044.4,lawfulness,other,Renovation of Uhuru Estate
+Nairobi City,1044.5,lawfulness,projects,Construction of Jericho Playground Perimeter Wall
+Nairobi City,1044.6,lawfulness,projects,Rehabilitation of Joseph Kangethe/Woodley Stadium
+Nairobi City,1045,internal_controls,financial_reporting,Lack of Preparedness to Transition to IPSAS Accrual
+Nairobi City,1046,internal_controls,staffing_compliance,Lack of Human Resource Manual and Policies
+Nairobi City,1047.1,internal_controls,assets,Lack of Ownership Documents
+Nairobi City,1047.2,internal_controls,projects,Incomplete Assets Register
+Nairobi City,1048.1,internal_controls,projects,Anomalies in Nanyuki Road Stores
+Nairobi City,1048.2,internal_controls,assets,Management of Asphalt Plant Store
+Nairobi City,1048.3,internal_controls,assets,Weaknesses in General Store

@@ -1,7 +1,7 @@
 # To do
 
 ## Week 1: data and the structural layer
-- [x] Parser for the County Executives volume: 47 counties, 1,685 findings, no gaps in the paragraph numbering (2023/24)
+- [x] Parser for the County Executives volume: 47 counties, 1,714 findings (paragraphs numbered up to three levels, e.g. 202.6.1), no gaps in the paragraph numbering (2023/24)
 - [x] Tests for the parser
 - [ ] Download the earlier volumes by hand (2022/23, 2021/22, 2020/21 County Executives; at least one County Assemblies volume) and parse them. Fix whatever breaks in the older layouts.
 - [x] Spot-check 30 random findings against the PDF (`python -m audit.spotcheck`, seed 1; results in `data/spotcheck-county-executives-2023-24-seed1.csv`). Counties, sections, pages and amounts were right in 30/30. Titles were cut short in 4/30 when they wrapped onto a second line; fixed by reading bold text from the PDF, and a guard stops bold table headers joining a title. Now 30/30.
@@ -9,7 +9,8 @@
 - [ ] Read FinAuditing, AuditFraudBench and AuditWen in full. Search again for public-sector audit + LLM work, especially in Africa (Nigeria, South Africa and Ghana publish similar reports).
 
 ## Week 2: the target schema and a gold test set
-- [ ] Define the category list from the reports themselves (e.g. unsupported expenditure, pending bills, stalled projects, procurement, payroll, unremitted deductions, revenue, assets without ownership documents). Draft it from the 1,685 titles, then check it on a sample.
+- [x] Draft the category list from the titles: 15 categories + other, in [docs/categories.md](docs/categories.md), with rules for hard cases. Keyword baseline (`python -m audit.categories`): 5% left as other, about 85% right on a hand-read sample of 40.
+- [ ] Labelling pilot: label 50 findings from the full text with the guide; settle the open questions (climate change, legal liabilities, municipalities); freeze the categories as v1.0 before labelling the test set.
 - [ ] Fields per finding: category, amount in question (not just any amount mentioned), law or regulation cited, department, and whether it repeats from a prior year.
 - [ ] Hand-label about 300 findings across at least 15 counties as the test set. Write the labelling rules down before starting, then label a second time a week later to measure your own consistency.
 

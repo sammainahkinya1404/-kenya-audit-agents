@@ -21,9 +21,9 @@ PARTS = [  # (pattern, part); first match wins
     (re.compile(r"^REPORT ON (THE )?EFFECTIVENESS OF INTERNAL CONTROLS", re.I), "internal_controls"),
 ]
 SUBSECTION = re.compile(r"^(Basis for (Qualified |Adverse |Disclaimer of )?(Opinion|Conclusion)|Emphasis of Matters?|Other Matters?|Key Audit Matters?)$", re.I)
-HEADING = re.compile(r"^(\d{1,4})\.(\d{1,2})?\.?\s+([A-Z(].*)$")
+HEADING = re.compile(r"^(\d{1,4})((?:\.\d{1,2}){0,2})\.?\s+([A-Z(].*)$")  # 639. / 639.1 / 639.1.2
 AMOUNT = re.compile(r"Kshs?\.?\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)", re.I)
-BARE_NUMBER = re.compile(r"^\d{1,4}\.(\d{1,2})?\.?$")
+BARE_NUMBER = re.compile(r"^\d{1,4}(\.\d{1,2}){0,2}\.?$")
 DANGLING = re.compile(r"(\b(and|of|for|the|in|on|to|at|by|with|from)|[-–,&])$", re.I)
 
 
@@ -98,7 +98,7 @@ def parse_pages(pages, source=""):
                     last_top = top
                 cur = {"source": source, "entity": entity["name"], "entity_type": entity["type"],
                        "county_no": entity["number"], "part": part, "subsection": subsection,
-                       "para": f"{top}.{sub}" if sub else str(top), "parent": str(top) if sub else None,
+                       "para": f"{top}{sub}", "parent": f"{top}{sub}".rsplit(".", 1)[0] if sub else None,
                        "title": title.strip(), "pages": [pno], "lines": []}
                 i += 1
                 continue

@@ -14,6 +14,8 @@ Irregularities in the Use of Goods and
 Services
 638.1 Unsupported Training Expenses
 An amount of Kshs.93,316,938 was not supported.
+638.1.1 Engagement of Excess Advisors
+Three advisors were engaged.
 1. this numbered list item is not a heading
 326
 """
@@ -32,7 +34,8 @@ class ParseTest(unittest.TestCase):
         self.f = parse_pages([PAGE1, PAGE2], source="t.pdf")
 
     def test_paragraphs_and_titles(self):
-        self.assertEqual([r["para"] for r in self.f], ["637", "638", "638.1", "639"])
+        self.assertEqual([r["para"] for r in self.f], ["637", "638", "638.1", "638.1.1", "639"])
+        self.assertEqual(self.f[3]["parent"], "638.1")
         self.assertEqual(self.f[1]["title"], "Irregularities in the Use of Goods and Services")
         self.assertEqual(self.f[2]["parent"], "638")
 
@@ -40,14 +43,14 @@ class ParseTest(unittest.TestCase):
         r = self.f[0]
         self.assertEqual((r["entity"], r["entity_type"], r["county_no"]), ("Murang'a", "executive", 21))
         self.assertEqual((r["part"], r["subsection"]), ("financial_statements", "Basis for Qualified Opinion"))
-        self.assertEqual(self.f[3]["part"], "lawfulness")
+        self.assertEqual(self.f[4]["part"], "lawfulness")
 
     def test_amounts_pages_and_noise(self):
         self.assertEqual(self.f[0]["amounts_kshs"], [104985718.0])
-        self.assertEqual(self.f[2]["pages"], [1, 2])
-        self.assertIn("list item", self.f[2]["text"])
-        self.assertNotIn("326", self.f[2]["text"])
-        self.assertIn("2020. The year", self.f[3]["text"])
+        self.assertEqual(self.f[3]["pages"], [1, 2])
+        self.assertIn("list item", self.f[3]["text"])
+        self.assertNotIn("326", self.f[3]["text"])
+        self.assertIn("2020. The year", self.f[4]["text"])
 
 
 class BoldTitleTest(unittest.TestCase):

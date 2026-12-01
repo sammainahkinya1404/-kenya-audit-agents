@@ -41,9 +41,10 @@ back to the report.
 
 | Volume | Pages | Counties | Findings | Financial statements | Lawfulness | Internal controls |
 |---|---|---|---|---|---|---|
-| County Executives 2023/24 | 555 | 47 | 1,685 | 425 | 1,059 | 201 |
+| County Executives 2023/24 | 555 | 47 | 1,714 | 428 | 1,085 | 201 |
 
-The parsed findings are in `data/findings/` (JSON Lines, one finding per line).
+The parsed findings are in `data/findings/` (JSON Lines, one finding per line). Spot-checks against the PDF:
+`data/spotcheck-*.csv`. Draft finding categories and the labelling guide: [docs/categories.md](docs/categories.md).
 
 ## Setup
 

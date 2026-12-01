@@ -48,7 +48,7 @@ def main(argv=None):
         r = rows[idx]
         first, last = r["pages"][0] - 1, r["pages"][-1] - 1
         span = " ".join(pages[first:last + 1]).replace(" ", "")
-        heading = any(re.match(rf"^{re.escape(r['para'])}\.?\s", l) or l == f"{r['para']}." for l in raw_lines[first])
+        heading = any(re.match(rf"^{re.escape(r['para'])}\.?\s", l) or l.rstrip(".") == r["para"] for l in raw_lines[first])
         # the county header for a finding can sit on the same page, before it
         entity = by_page[first] == r["entity"] or (first > 0 and by_page[first - 1] == r["entity"])
         amounts = all(f"{v:,.0f}".replace(",", "") in span.replace(",", "") for v in r["amounts_kshs"])
@@ -67,6 +67,8 @@ def main(argv=None):
         print("  checks: " + "  ".join(f"{k}={'ok' if v else 'FAIL'}" for k, v in checks.items()))
 
     dest = ROOT / "data" / f"spotcheck-{stem}-seed{a.seed}.csv"
+    if dest.exists():  # a saved spot-check holds hand-written verdicts; never overwrite it
+        dest = ROOT / "data" / f"spotcheck-{stem}-seed{a.seed}-rerun.csv"
     with open(dest, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, list(out[0]))
         w.writeheader()
