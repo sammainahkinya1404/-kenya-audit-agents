@@ -156,7 +156,8 @@ def pdf_pages(doc):
 
 def _name(s):
     """MURANG'A -> Murang'a, NAIROBI CITY -> Nairobi City, TAITA/TAVETA -> Taita/Taveta"""
-    return re.sub(r"[A-Za-z]+('[A-Za-z]+)?", lambda w: w.group(0).capitalize(), s.strip())
+    s = s.strip().replace("’", "'").replace("`", "'")  # older volumes write MURANG’A with a curly apostrophe
+    return re.sub(r"[A-Za-z]+('[A-Za-z]+)?", lambda w: w.group(0).capitalize(), s)
 
 
 def _plausible(m, last_top):

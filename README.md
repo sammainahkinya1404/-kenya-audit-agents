@@ -65,6 +65,20 @@ python -m audit.fetch           # downloads what it can, lists what to save by h
 python -m audit.parse data/raw/county-executives-2023-24.pdf
 ```
 
+## Findings explorer (web app)
+
+`web/` is a single-page app for searching every finding by county, year, section, category or keyword. Each
+finding shows its full text with the amounts highlighted, a citation, a link to its page in the report, and
+similar findings for the same county in other years. Filters and the open finding are kept in the address, so
+a link to one finding can be shared.
+
+```bash
+python -m audit.export_web                 # rebuild web/data.json after parsing new volumes
+python -m http.server 8000 --directory web # then open http://localhost:8000
+```
+
+It is static files only, so it can be hosted on Netlify or GitHub Pages as is.
+
 ## A note on publishing results
 
 These are findings by the Auditor-General, not proven wrongdoing, and many are later resolved before the County
