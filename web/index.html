@@ -112,6 +112,8 @@ async function init() {
   ['q', 'vol', 'county', 'part', 'cat'].forEach(id => $(id).addEventListener('input', () => { shown = PAGE; open = null; render(); save(); }));
   $('more').onclick = () => { shown += PAGE; render(); };
   load(); render();
+  // a shared link opened while the page is already open only changes the hash; apply it
+  addEventListener('hashchange', () => { ['q', 'vol', 'county', 'part', 'cat'].forEach(id => $(id).value = ''); open = null; shown = PAGE; load(); render(); document.querySelector('.card.is-open')?.scrollIntoView({ block: 'start' }); });
   if (open) setTimeout(() => document.querySelector('.card.is-open')?.scrollIntoView({ block: 'start' }), 0);
 }
 

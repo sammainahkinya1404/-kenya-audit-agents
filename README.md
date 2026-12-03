@@ -77,7 +77,8 @@ python -m audit.export_web                 # rebuild web/data.json after parsing
 python -m http.server 8000 --directory web # then open http://localhost:8000
 ```
 
-It is static files only, so it can be hosted on Netlify or GitHub Pages as is.
+It is static files only. The live copy is at https://sammainah.com/audit/ (in the portfolio repo under `audit/`,
+with the site's analytics and link-preview tags added). After rebuilding `web/data.json`, copy it there too.
 
 ## A note on publishing results
 
