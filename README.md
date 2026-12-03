@@ -11,11 +11,13 @@ This project builds and evaluates agents that turn these reports into a structur
 small enough to run on an ordinary laptop with no GPU and no paid API. A county assembly or newsroom can run it
 on its own machine.
 
-**Why this is new.** Audit benchmarks for language models exist for corporate filings: XBRL
-([FinAuditing](https://arxiv.org/abs/2510.08886)), and 10-K reports and fraud cases
-([AuditFraudBench](https://arxiv.org/pdf/2606.08345)). [AuditWen](https://arxiv.org/abs/2410.10873) fine-tunes a
-model for Chinese audit tasks and notes there is no established audit benchmark. None of them work on
-public-sector audit reports, African sources, or models that run locally.
+**What is new.** Extracting findings from public audit reports has been tried before: with classical NLP on
+Mexican state audit reports ([Beltran, 2023](https://www.cambridge.org/core/journals/data-and-policy/article/fiscal-data-in-text-information-extraction-from-audit-reports-using-natural-language-processing/F4CAA159BD8C5C71873D85FCF1E4AA96)),
+and with a cloud LLM on Brazilian municipal audits, where malformed output made more than half the reports
+unusable ([Cuerrier, 2025](https://reflexion.hec.ca/docs/memoires/cuerrier_joel_m2025.pdf)). What doesn't exist:
+a hand-labelled benchmark for audit findings, models that run locally rather than through a paid API, checks
+that every amount is traced to the report, and any text-based work on an African audit office. See
+[docs/related-work.md](docs/related-work.md).
 
 ## Research questions
 
@@ -42,6 +44,12 @@ back to the report.
 | Volume | Pages | Counties | Findings | Financial statements | Lawfulness | Internal controls |
 |---|---|---|---|---|---|---|
 | County Executives 2023/24 | 555 | 47 | 1,714 | 428 | 1,085 | 201 |
+| County Executives 2021/22 | 546 | 47 | 1,707 | 671 | 878 | 158 |
+| County Assemblies 2022/23 | 219 | 47 | 620 | 251 | 272 | 97 |
+
+Each volume was spot-checked on a random 30 findings against the PDF (`data/spotcheck-*.csv`). The older
+volumes needed the parser to cope with the reports' own typos ("REPRORT", "LAWFULESS") and headings broken
+into one word per line. Paragraphs that say "There were no material issues" are kept but flagged `no_issue`.
 
 The parsed findings are in `data/findings/` (JSON Lines, one finding per line). Spot-checks against the PDF:
 `data/spotcheck-*.csv`. Draft finding categories and the labelling guide: [docs/categories.md](docs/categories.md).

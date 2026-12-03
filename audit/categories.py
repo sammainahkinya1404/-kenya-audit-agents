@@ -59,7 +59,7 @@ def classify(title):
 def leaves(findings):
     """Findings whose content is not split into sub-paragraphs (the parent heading of 639.1, 639.2 is dropped)."""
     parents = {(r["entity"], r["parent"]) for r in findings if r["parent"]}
-    return [r for r in findings if (r["entity"], r["para"]) not in parents]
+    return [r for r in findings if (r["entity"], r["para"]) not in parents and not r.get("no_issue")]
 
 
 def main(argv=None):

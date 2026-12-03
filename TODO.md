@@ -3,10 +3,12 @@
 ## Week 1: data and the structural layer
 - [x] Parser for the County Executives volume: 47 counties, 1,714 findings (paragraphs numbered up to three levels, e.g. 202.6.1), no gaps in the paragraph numbering (2023/24)
 - [x] Tests for the parser
-- [ ] Download the earlier volumes by hand (2022/23, 2021/22, 2020/21 County Executives; at least one County Assemblies volume) and parse them. Fix whatever breaks in the older layouts.
+- [x] County Executives 2021/22 and County Assemblies 2022/23 (mirrors on the Nairobi City County Assembly site): parsed, spot-checked 30/30 each. Fixed: typos in section headings, headings split one word per line, "Basis of Conclusion", a date line read as a heading, "no material issues" paragraphs.
+- [ ] Download in a browser (oagkenya.go.ke blocks scripts; links in sources.csv): County Executives 2022/23, 2020/21, 2019/20; County Assemblies 2023/24. Then parse and spot-check each. With 2019/20 to 2023/24 we have five consecutive years for following findings over time.
 - [x] Spot-check 30 random findings against the PDF (`python -m audit.spotcheck`, seed 1; results in `data/spotcheck-county-executives-2023-24-seed1.csv`). Counties, sections, pages and amounts were right in 30/30. Titles were cut short in 4/30 when they wrapped onto a second line; fixed by reading bold text from the PDF, and a guard stops bold table headers joining a title. Now 30/30.
 - [x] Fresh sample after the fix (seed 2, not used for fixing): 30/30 correct on title, county, section, pages and amounts. 0 errors in 30. With a sample this size the true error rate could still be up to about 10% (rule of three), so check again when labelling the gold set.
-- [ ] Read FinAuditing, AuditFraudBench and AuditWen in full. Search again for public-sector audit + LLM work, especially in Africa (Nigeria, South Africa and Ghana publish similar reports).
+- [x] First related-work search ([docs/related-work.md](docs/related-work.md)). Found two close prior works (Mexico 2023, Brazil 2025), so the README's novelty claim was corrected.
+- [ ] Read in full: Beltran (2023) and its repository, the rest of Cuerrier (2025), the OECD (2026) chapter on text analytics, FinAuditing.
 
 ## Week 2: the target schema and a gold test set
 - [x] Draft the category list from the titles: 15 categories + other, in [docs/categories.md](docs/categories.md), with rules for hard cases. Keyword baseline (`python -m audit.categories`): 5% left as other, about 85% right on a hand-read sample of 40.

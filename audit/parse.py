@@ -16,14 +16,16 @@ FINDINGS = ROOT / "data" / "findings"
 
 ENTITY = re.compile(r"^COUNTY (EXECUTIVE|ASSEMBLY) OF (.+?)\s*[-–]?\s*NO\.?\s*(\d+)\s*$", re.I)
 PARTS = [  # (pattern, part); first match wins
-    (re.compile(r"^REPORT ON (THE )?FINANCIAL STATEMENTS?$", re.I), "financial_statements"),
-    (re.compile(r"^REPORT ON LAWFULNESS", re.I), "lawfulness"),
-    (re.compile(r"^REPORT ON (THE )?EFFECTIVENESS OF INTERNAL CONTROLS", re.I), "internal_controls"),
+    # tolerant of the reports' own typos: "REPRORT ON THE FINANCIAL STATEMENTS", "REPORT ON LAWFULESS"
+    (re.compile(r"^REP\w{0,2}RT ON (THE )?FINANCIAL STATEMENTS?$", re.I), "financial_statements"),
+    (re.compile(r"^REP\w{0,2}RT ON (THE )?LAWFU", re.I), "lawfulness"),
+    (re.compile(r"^REP\w{0,2}RT ON (THE )?EFFECTIVENESS OF INTERNAL", re.I), "internal_controls"),
 ]
-SUBSECTION = re.compile(r"^(Basis for (Qualified |Adverse |Disclaimer of )?(Opinion|Conclusion)|Emphasis of Matters?|Other Matters?|Key Audit Matters?)$", re.I)
-HEADING = re.compile(r"^(\d{1,4})((?:\.\d{1,2}){0,2})\.?\s+([A-Z(].*)$")  # 639. / 639.1 / 639.1.2
+SUBSECTION = re.compile(r"^(Basis (for|of) (Qualified |Adverse |Disclaimer of )?(Opinion|Conclusion)|Emphasis of Matters?|Other Matters?|Key Audit Matters?)$", re.I)
+HEADING = re.compile(r"^(\d{1,4})(?:((?:\.\d{1,2}){1,2})\.?|\.)\s+([A-Z(].*)$")  # "639." / "639.1" / "639.1.2"; "30 June" is not one
 AMOUNT = re.compile(r"Kshs?\.?\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)", re.I)
 BARE_NUMBER = re.compile(r"^\d{1,4}(\.\d{1,2}){0,2}\.?$")
+NO_ISSUE = re.compile(r"^There (were|was) no (material|significant|reportable) (issues?|matters?)", re.I)
 DANGLING = re.compile(r"(\b(and|of|for|the|in|on|to|at|by|with|from)|[-–,&])$", re.I)
 
 
@@ -42,6 +44,8 @@ def parse_pages(pages, source=""):
         if cur:
             cur["text"] = " ".join(cur.pop("lines")).strip()
             cur["amounts_kshs"] = [float(a.replace(",", "")) for a in AMOUNT.findall(cur["title"] + " " + cur["text"])]
+            # "There were no material issues noted ..." is a numbered paragraph, but it reports no finding
+            cur["no_issue"] = bool(NO_ISSUE.match(cur["title"]))
             findings.append(cur)
         cur = None
 
@@ -73,11 +77,11 @@ def parse_pages(pages, source=""):
                 part = subsection = last_top = None
                 i += 1
                 continue
-            hit = next((p for rx, p in PARTS if rx.match(line)), None)
+            hit, used = _part(lines, i)
             if hit:
                 close()
                 part, subsection = hit, None
-                i += 1
+                i += used
                 continue
             if SUBSECTION.match(line):
                 close()
@@ -85,8 +89,9 @@ def parse_pages(pages, source=""):
                 i += 1
                 continue
             m = HEADING.match(line)
+            # not checked against bold: "786. There were no material issues" has a bold number and a plain sentence
             if m and entity and _plausible(m, last_top):
-                top, sub, title = int(m.group(1)), m.group(2), m.group(3)
+                top, sub, title = int(m.group(1)), m.group(2) or "", m.group(3)
                 # a long heading wraps onto the next line: with the PDF's bold flags, the next line belongs to the
                 # title if it is bold too; with plain text, if the title ends mid-phrase ("... and")
                 while i + 1 < len(lines) and not _starts_something(lines[i + 1]) and (
@@ -109,6 +114,22 @@ def parse_pages(pages, source=""):
             i += 1
     close()
     return findings
+
+
+def _part(lines, i):
+    """(part, lines used) if a report-part heading starts at line i. Justified headings are sometimes broken into
+    one word per line ("REPORT" / "ON" / "EFFECTIVENESS" ...), so capital-letter lines are joined first."""
+    joined = lines[i]
+    if joined != joined.upper():  # part headings are in capitals; "Report on Lawfulness ..." mid-sentence is body text
+        return None, 0
+    for used in range(1, 13):
+        hit = next((p for rx, p in PARTS if rx.match(joined)), None)
+        if hit:
+            return hit, used
+        if i + used >= len(lines) or not lines[i].startswith("REP") or lines[i + used] != lines[i + used].upper():
+            break
+        joined += " " + lines[i + used]
+    return None, 0
 
 
 def _starts_something(line):

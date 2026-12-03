@@ -22,6 +22,7 @@ Three advisors were engaged.
 PAGE2 = """
 327
 continued text on the next page.
+30 June, 2024. A line starting with a date is not a heading
 REPORT ON LAWFULNESS AND EFFECTIVENESS IN THE USE OF PUBLIC
 Basis for Conclusion
 639. Delay in Implementation of Projects
@@ -50,6 +51,7 @@ class ParseTest(unittest.TestCase):
         self.assertEqual(self.f[3]["pages"], [1, 2])
         self.assertIn("list item", self.f[3]["text"])
         self.assertNotIn("326", self.f[3]["text"])
+        self.assertIn("30 June, 2024. A line", self.f[3]["text"])
         self.assertIn("2020. The year", self.f[4]["text"])
 
 
@@ -68,6 +70,34 @@ class BoldTitleTest(unittest.TestCase):
         self.assertTrue(f[0]["text"].startswith("Included"))
         self.assertEqual(f[1]["title"], "Variances between the Statement of Cashflows and IFMIS Reports")
         self.assertTrue(f[1]["text"].startswith("Item"))
+
+
+class VariantsTest(unittest.TestCase):
+    def test_typos_and_split_headings(self):
+        page = """COUNTY ASSEMBLY OF SAMBURU - NO.25
+REPRORT ON THE FINANCIAL STATEMENTS
+1. Unsupported Expenditure
+Text.
+REPORT ON LAWFULESS AND EFFECTIVENESS IN USE OF PUBLIC RESOURCES
+Basis of Conclusion
+2. Lack of an Audit Committee
+Text mentioning the
+Report on Effectiveness of Internal Control, Risk Management and Governance in a sentence.
+REPORT
+ON
+EFFECTIVENESS
+OF
+INTERNAL
+CONTROLS, RISK
+MANAGEMENT AND GOVERNANCE
+Basis for Conclusion
+3. Understaffing of Internal Audit
+Text."""
+        f = parse_pages([page])
+        self.assertEqual([r["part"] for r in f], ["financial_statements", "lawfulness", "internal_controls"])
+        self.assertEqual(f[1]["subsection"], "Basis of Conclusion")
+        self.assertIn("in a sentence", f[1]["text"])
+        self.assertEqual(f[1]["entity_type"], "assembly")
 
 
 if __name__ == "__main__":

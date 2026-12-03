@@ -1,0 +1,31 @@
+﻿idx,entity,para,part,pages,title,heading,amounts,end,n_amounts,verdict,notes
+2,True,3,financial_statements,15,Budgetary Control and Performance,True,True,True,6,correct,
+9,True,10,lawfulness,18,Over Commitment of Salaries,True,True,True,0,correct,
+22,True,23,financial_statements,23,Pending Bills,True,True,True,1,correct,
+26,True,25.2,lawfulness,23-24,Irregularities of Human Resource Management Practices,True,True,True,0,correct,
+29,True,28,lawfulness,24,Failure to Adhere to Budget Timelines,True,True,True,0,correct,
+31,True,30,internal_controls,25,"Lack of Organizational Strategic, Disaster Recovery and IT Strategic Plans",True,True,True,0,correct,
+64,True,56,lawfulness,36,Compensation of Employees,True,True,True,0,correct,content is in sub-paragraphs
+96,True,75,financial_statements,45,Unresolved Prior Year Matters,True,True,True,0,correct,
+104,True,80,internal_controls,47,Lack of an Audit Committee,True,True,True,0,correct,
+120,True,96,internal_controls,52-53,Inadequate Internal Audit Arrangements and Facilitation,True,True,True,0,correct,
+137,True,111,lawfulness,59,Employees Earning Below a Third of Their Basic Salary,True,True,True,0,correct,
+214,True,181,lawfulness,84,Delayed Projects Completion,True,True,True,0,correct,
+221,True,186,financial_statements,88,Irregular Rent and Rates,True,True,True,5,correct,
+234,True,197,lawfulness,91-92,Non-Compliance with the One Third of Basic Salary Rule,True,True,True,0,correct,
+261,True,222,lawfulness,100,Irregular Procurement,True,True,True,0,correct,content is in sub-paragraphs
+272,True,223.2,lawfulness,103,Wasteful Expenditure in Relation to Motor Vehicle Compensation,True,True,True,4,correct,
+325,True,266,internal_controls,120,Understaffing of Internal Audit Department,True,True,True,0,correct,was filed under financial statements until the split-heading fix
+388,True,322,lawfulness,142,Non-Compliance with the One-Third of Basic Salary Rule,True,True,True,0,correct,
+390,True,324,lawfulness,142,Irregular Payments,True,True,True,3,correct,
+399,True,333,financial_statements,145,Pending Bills,True,True,True,1,correct,
+432,True,364,financial_statements,155-156,Unsupported Foreign Travel and Subsistence Expenditure,True,True,True,3,correct,
+443,True,375,lawfulness,159,Irregular Payment of Salaries Outside the Integrated Payroll and Personnel Database (IPPD) System,True,True,True,0,correct,
+456,True,384,lawfulness,162-163,Irregular Salary Incremental Credits to Staff,True,True,True,1,correct,
+460,True,388,lawfulness,163-164,Failure to Withhold VAT on Consultancy Services,True,True,True,3,correct,
+483,True,411,financial_statements,172,There were no material issues noted during the audit of the financial statements.,True,True,True,0,correct,"""no material issues"" paragraph, flagged no_issue and left out of labelling"
+499,True,425,lawfulness,177,Delayed Project Implementation,True,True,True,3,correct,
+507,True,433,financial_statements,180,Unconfirmed Travel and Subsistence Allowance,True,True,True,7,correct,
+554,True,464.2,lawfulness,193,Non-Compliance with Laws on Imprest Management,True,True,True,6,correct,
+582,True,490.1,financial_statements,203,Unsupported Reconciling Items,True,True,True,6,correct,
+605,True,512,financial_statements,210,Unsupported Domestic Travel and Subsistence,True,True,True,4,correct,

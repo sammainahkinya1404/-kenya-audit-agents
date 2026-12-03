@@ -55,7 +55,7 @@ def main(argv=None):
         tail = r["text"][-40:].replace(" ", "")
         has_subparas = any(x["parent"] == r["para"] and x["entity"] == r["entity"] for x in rows)
         # a heading whose content is all in sub-paragraphs (639 -> 639.1, 639.2) legitimately has no text
-        end = (tail in pages[last].replace(" ", "")) if tail else has_subparas
+        end = (tail in pages[last].replace(" ", "")) if tail else (has_subparas or r.get("no_issue", False))
         checks = {"heading": heading, "entity": entity, "amounts": amounts, "end": end}
         out.append({"idx": idx, "entity": r["entity"], "para": r["para"], "part": r["part"],
                     "pages": "-".join(map(str, r["pages"])), "title": r["title"], **checks,
